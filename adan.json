@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T11:01:56.510772+00:00",
+  "fetchedAt": "2026-12-01T18:41:06.447691+00:00",
   "source": "https://adanola.com/products.json?limit=50",
   "count": 50,
   "products": [
@@ -10,7 +10,7 @@
       "body_html": "<p>Our Oversized Sweatshirt, featuring an oversized silhouette is easy to dress up or down. Clean-cut from our 100% <meta charset=\"utf-8\"><span>Organic C</span>otton Fleece-back fabric and features an Applique Patch Varsity Logo. To get the laid-back athleisure look, style with the matching sweatpants, perfect for lounging or coffee dates.<br></p>\n<p class=\"p1\"> </p>\n<p><meta charset=\"utf-8\"><span>→ 100% Organic Cotton Fleece-back</span><br><span>→ 420gsm medium weight</span><br><meta charset=\"utf-8\"><span>→ Applique Adanola Sport varsity logo</span><span> </span><br></p>\n<p> </p>\n<p class=\"descriptionLeft\">Take good care of me:<br>→ Wash inside out, on a gentle setting<br>→ Wash cold<br>→ Wash by hand if possible<br>→ Do not tumble dry or dry at high temperatures<br>→ Lay flat to dry<br>→ Reshape while damp<br>→ Do not overload washing machine<br>→ Ironing once dry will help regain softness of fabric<span style=\"font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;\"> <br></span><br></p>\n<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"><em><span> <span>Please note that our coffee bean sweats may vary in colour very slightly to any of your previously purchased Adanola, this is due to the continual production of this fabric.</span></span></em></p>",
       "published_at": "2026-11-27T20:45:26+00:00",
       "created_at": "2025-10-22T17:36:56+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Sweatshirts",
       "tags": [
@@ -45,7 +45,7 @@
           "position": 1,
           "product_id": 15567727526261,
           "created_at": "2025-10-22T17:36:56+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56140120064373,
@@ -64,7 +64,7 @@
           "position": 2,
           "product_id": 15567727526261,
           "created_at": "2025-10-22T17:36:56+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56140120097141,
@@ -83,7 +83,7 @@
           "position": 3,
           "product_id": 15567727526261,
           "created_at": "2025-10-22T17:36:56+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56140120129909,
@@ -102,7 +102,7 @@
           "position": 4,
           "product_id": 15567727526261,
           "created_at": "2025-10-22T17:36:56+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56140120162677,
@@ -114,14 +114,14 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "50.00",
           "grams": 705,
           "compare_at_price": null,
           "position": 5,
           "product_id": 15567727526261,
           "created_at": "2025-10-22T17:36:56+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56140120195445,
@@ -140,7 +140,7 @@
           "position": 6,
           "product_id": 15567727526261,
           "created_at": "2025-10-22T17:36:56+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56140120228213,
@@ -159,7 +159,7 @@
           "position": 7,
           "product_id": 15567727526261,
           "created_at": "2025-10-22T17:36:56+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56140120260981,
@@ -178,7 +178,7 @@
           "position": 8,
           "product_id": 15567727526261,
           "created_at": "2025-10-22T17:36:56+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -251,7 +251,7 @@
       "body_html": "<p><meta charset=\"utf-8\"><span>The Funnel Neck Sweatshirt is a wardrobe staple. This half-zip style is perfect for cooling down after your favourite gym class. Made from 100% organic loopback cotton, it delivers a soft, breathable feel ideal for warmer seasons. It features an oversized fit, dropped shoulders, and a retro Adanola Sport logo on the chest.</span></p> <p><br></p>\n<p><meta charset=\"utf-8\"><span><meta charset=\"utf-8\">→ 100% Organic Cotton<br><meta charset=\"utf-8\">→ Lightweight - 380GSM<br><meta charset=\"utf-8\">→ Loopback<br><meta charset=\"utf-8\">→ Funnel neck<br><meta charset=\"utf-8\">→ Classic red screen-printed Retro AS branding on chest left hand-side<br><meta charset=\"utf-8\">→ Zip pocket detail on side seams</span></p>\n<p><br></p>\n<p><span>How to care for your organic cotton sweats.</span></p>\n<p><span>Our new organic cotton is a natural fibre and should be washed with care:</span></p>\n<p><span>→ W<span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">ash cold, on a gentle setting - do not wash on a hot cycle as the natural fibres will warp and reduce in size</span></span><span><br></span><span>→ <span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">Avoid using fabric conditioner - it clogs the pores causing the fabric to lose their natural softness</span><br>→ Gently reshape when wet<br>→ L<span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">ay flat to dry &amp; make sure to remove from the washer promptly</span><br>→ Iron on a warm temp to remove any creases</span></p>",
       "published_at": "2026-11-27T10:34:46+00:00",
       "created_at": "2025-12-03T17:31:47+00:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Sweatshirts",
       "tags": [
@@ -288,7 +288,7 @@
           "position": 1,
           "product_id": 15656277344629,
           "created_at": "2025-12-03T17:31:47+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56430238761333,
@@ -307,7 +307,7 @@
           "position": 2,
           "product_id": 15656277344629,
           "created_at": "2025-12-03T17:31:47+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56430238794101,
@@ -326,7 +326,7 @@
           "position": 3,
           "product_id": 15656277344629,
           "created_at": "2025-12-03T17:31:47+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56430238826869,
@@ -345,7 +345,7 @@
           "position": 4,
           "product_id": 15656277344629,
           "created_at": "2025-12-03T17:31:47+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56430238859637,
@@ -364,7 +364,7 @@
           "position": 5,
           "product_id": 15656277344629,
           "created_at": "2025-12-03T17:31:47+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56430238892405,
@@ -383,7 +383,7 @@
           "position": 6,
           "product_id": 15656277344629,
           "created_at": "2025-12-03T17:31:47+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56430238925173,
@@ -402,7 +402,7 @@
           "position": 7,
           "product_id": 15656277344629,
           "created_at": "2025-12-03T17:31:47+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56430238957941,
@@ -421,7 +421,7 @@
           "position": 8,
           "product_id": 15656277344629,
           "created_at": "2025-12-03T17:31:47+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -494,7 +494,7 @@
       "body_html": "<div>\n<p>Our Straight Leg Sweatpants are perfect for lounging or on the go, you’ll find yourself reaching for these sweatpants over and over again. These sweatpants are cut from 100% Organic Cotton, with a flexible drawstring waistband for maximum comfort and features a screen printed logo with a marshmallow white side stripe.</p>\n<p> </p>\n<meta charset=\"utf-8\">\n<p><span>→ 100% Organic Cotton Fleece-back 420GSM <br>→ Straight leg fit<br>→ External contrast drawstrings<br><meta charset=\"utf-8\">→ Side stripe in marshmallow white<br>→ Marshmallow white screen-printed 90s sport logo on left leg<br></span></p>\n<p> </p>\n<p><span></span><span><span><meta charset=\"utf-8\">Length guide:<br>→ Regular – 78cm inseam. The original length.<br>→ Tall - 83cm inseam. Perfect for those 5'8+</span></span></p>\n<p> </p>\n<p><span>How to care for your organic cotton sweats.</span></p>\n<p><span>Our new organic cotton is a natural fibre and should be washed with care:</span></p>\n<p><span>→ W<span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">ash cold, on a gentle setting - do not wash on a hot cycle as the natural fibres will warp and reduce in size</span></span><span><br></span><span>→ <span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">Avoid using fabric conditioner - it clogs the pores causing the fabric to lose their natural softness</span><br>→ Gently reshape when wet<br>→ L<span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">ay flat to dry &amp; make sure to remove from the washer promptly</span><br>→ Iron on a warm temp to remove any creases</span></p>\n</div>",
       "published_at": "2026-11-27T10:34:45+00:00",
       "created_at": "2025-06-17T16:34:15+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Sweatpants",
       "tags": [
@@ -528,7 +528,7 @@
           "position": 1,
           "product_id": 15049739731317,
           "created_at": "2025-06-17T16:34:15+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55504117956981,
@@ -547,7 +547,7 @@
           "position": 2,
           "product_id": 15049739731317,
           "created_at": "2025-06-17T16:34:15+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55504117989749,
@@ -566,7 +566,7 @@
           "position": 3,
           "product_id": 15049739731317,
           "created_at": "2025-06-17T16:34:15+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55504118022517,
@@ -585,7 +585,7 @@
           "position": 4,
           "product_id": 15049739731317,
           "created_at": "2025-06-17T16:34:15+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55504118055285,
@@ -604,7 +604,7 @@
           "position": 5,
           "product_id": 15049739731317,
           "created_at": "2025-06-17T16:34:15+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55504118088053,
@@ -623,7 +623,7 @@
           "position": 6,
           "product_id": 15049739731317,
           "created_at": "2025-06-17T16:34:15+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55504118120821,
@@ -642,7 +642,7 @@
           "position": 7,
           "product_id": 15049739731317,
           "created_at": "2025-06-17T16:34:15+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55504118153589,
@@ -661,7 +661,7 @@
           "position": 8,
           "product_id": 15049739731317,
           "created_at": "2025-06-17T16:34:15+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55504118186357,
@@ -680,7 +680,7 @@
           "position": 9,
           "product_id": 15049739731317,
           "created_at": "2025-06-17T16:34:15+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55504118219125,
@@ -699,7 +699,7 @@
           "position": 10,
           "product_id": 15049739731317,
           "created_at": "2025-06-17T16:34:15+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55504118251893,
@@ -718,7 +718,7 @@
           "position": 11,
           "product_id": 15049739731317,
           "created_at": "2025-06-17T16:34:15+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55504118284661,
@@ -737,7 +737,7 @@
           "position": 12,
           "product_id": 15049739731317,
           "created_at": "2025-06-17T16:34:15+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55504118317429,
@@ -756,7 +756,7 @@
           "position": 13,
           "product_id": 15049739731317,
           "created_at": "2025-06-17T16:34:15+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55504118350197,
@@ -775,7 +775,7 @@
           "position": 14,
           "product_id": 15049739731317,
           "created_at": "2025-06-17T16:34:15+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55504118382965,
@@ -794,7 +794,7 @@
           "position": 15,
           "product_id": 15049739731317,
           "created_at": "2025-06-17T16:34:16+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55504118415733,
@@ -813,7 +813,7 @@
           "position": 16,
           "product_id": 15049739731317,
           "created_at": "2025-06-17T16:34:16+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -894,7 +894,7 @@
       "body_html": "<div>\n<h4 class=\"descriptionLeft\"><b class=\"productTitleInner\">Details</b></h4>\n<p><meta charset=\"utf-8\"><span>The Ribbed Racer Bra is the perfect everyday bra. It features a flattering racerback design, while the branded underband provides a supportive fit. Created with slow, easy days in mind. Pair with the matching shorts for a complete look.</span></p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ 95% Cotton, 5% Elastane<br></span><meta charset=\"utf-8\"><span>→ Branded elasticated tape waist</span><br><meta charset=\"utf-8\">→ Ribbed jersey fabric<br><meta charset=\"utf-8\">→ Scoop neck<br><meta charset=\"utf-8\"><span>→ Racer back<br></span></p>\n</div>\n<p> </p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>\n<div><br></div>\n<div><br></div>",
       "published_at": "2026-11-27T10:34:43+00:00",
       "created_at": "2025-05-15T16:02:56+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Intimates",
       "tags": [
@@ -925,7 +925,7 @@
           "position": 1,
           "product_id": 15021453934965,
           "created_at": "2025-05-15T16:02:56+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55380632011125,
@@ -944,7 +944,7 @@
           "position": 2,
           "product_id": 15021453934965,
           "created_at": "2025-05-15T16:02:56+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55380632043893,
@@ -963,7 +963,7 @@
           "position": 3,
           "product_id": 15021453934965,
           "created_at": "2025-05-15T16:02:56+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -1031,7 +1031,7 @@
       "body_html": "<h4 class=\"descriptionLeft\"><b class=\"productTitleInner\">Details</b></h4>\n<p><meta charset=\"utf-8\"><span>Our Sweatpants are perfect for your casual days or on the go, you’ll find yourself reaching for them over and over again. Made from 100% Organic Cotton Fleece-back fabric for cosy days. Pair your Sweatpants with the matching Peaks Oversized Hoodie, or Navy Blue Ultimate for an active style.</span></p>\n<p data-mce-fragment=\"1\"> </p>\n<p><meta charset=\"utf-8\"><span>→ 100% Organic Cotton Fleece-back</span><br data-mce-fragment=\"1\"><span>→ 420GSM medium weight</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">→ Marshmallow White screen-printed logo on left side leg</span><span data-mce-fragment=\"1\"><br data-mce-fragment=\"1\"></span><span>→ Hidden inside drawstring</span><br><span>→ One back and two side pockets</span><br></p>\n<p> </p>\n<p>Take good care of me:<br data-mce-fragment=\"1\">→ Wash inside out, on a gentle setting<br data-mce-fragment=\"1\">→ Wash cold<br data-mce-fragment=\"1\">→ Wash by hand if possible<br data-mce-fragment=\"1\">→ Do not tumble dry or dry at high temperatures<br data-mce-fragment=\"1\">→ Lay flat to dry<br data-mce-fragment=\"1\">→ Reshape while damp<br data-mce-fragment=\"1\">→ Do not overload washing machine<br data-mce-fragment=\"1\">→ Ironing once dry will help regain softness of fabric<span style=\"font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;\"><br data-mce-fragment=\"1\"></span></p>\n<div><br></div>",
       "published_at": "2026-11-27T10:34:42+00:00",
       "created_at": "2025-05-01T14:32:08+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Sweatpants",
       "tags": [
@@ -1067,7 +1067,7 @@
           "position": 1,
           "product_id": 15011930046837,
           "created_at": "2025-05-01T14:32:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55339391189365,
@@ -1086,7 +1086,7 @@
           "position": 2,
           "product_id": 15011930046837,
           "created_at": "2025-05-01T14:32:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55339391222133,
@@ -1105,7 +1105,7 @@
           "position": 3,
           "product_id": 15011930046837,
           "created_at": "2025-05-01T14:32:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55339391254901,
@@ -1124,7 +1124,7 @@
           "position": 4,
           "product_id": 15011930046837,
           "created_at": "2025-05-01T14:32:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55339391287669,
@@ -1143,7 +1143,7 @@
           "position": 5,
           "product_id": 15011930046837,
           "created_at": "2025-05-01T14:32:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55339391320437,
@@ -1162,7 +1162,7 @@
           "position": 6,
           "product_id": 15011930046837,
           "created_at": "2025-05-01T14:32:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55339391353205,
@@ -1181,7 +1181,7 @@
           "position": 7,
           "product_id": 15011930046837,
           "created_at": "2025-05-01T14:32:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55339391385973,
@@ -1200,7 +1200,7 @@
           "position": 8,
           "product_id": 15011930046837,
           "created_at": "2025-05-01T14:32:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -1306,7 +1306,7 @@
       "body_html": "<h4 class=\"descriptionLeft\"><b class=\"productTitleInner\">Details</b></h4>\n<p class=\"p1\">The laid-back essential we all need in our wardrobe. The Oversized Hoodie features a roomy pouch pocket and a screen-printed graphic on the front and back of the hoodie. Cut from 100% Organic Cotton Fleece-back fabric, perfect for cooler weather or for cosy days.</p>\n<p class=\"p1\"> </p>\n<p><meta charset=\"utf-8\"><span>→ 100% Organic Cotton Fleece-back<br><meta charset=\"utf-8\">→ 3-piece hood fit<br><meta charset=\"utf-8\">→ Small screen-printed on front chest left hand side<br><meta charset=\"utf-8\">→ Large screen-printed logo on centre back </span><br><meta charset=\"utf-8\"><span>→ 420GSM medium weight</span><br></p>\n<p> </p>\n<p><span>How to care for your organic cotton sweats.</span></p>\n<p><span>Our new organic cotton is a natural fibre and should be washed with care:</span></p>\n<p><span>→ W<span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">ash cold, on a gentle setting, inside out - do not wash on a hot cycle as the natural fibres will warp and reduce in size</span></span><span><br></span><span>→ <span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">Avoid using fabric conditioner - it clogs the pores causing the fabric to lose their natural softness</span><br>→ Gently reshape when wet<br>→ L<span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">ay flat to dry &amp; make sure to remove from the washer promptly</span><br>→ Iron on a warm temp to remove any creases</span></p>\n<p> </p>\n<div><br></div>\n<div><br></div>",
       "published_at": "2026-11-27T10:34:40+00:00",
       "created_at": "2025-05-01T14:03:28+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Hoodies",
       "tags": [
@@ -1345,7 +1345,7 @@
           "position": 1,
           "product_id": 15011914121589,
           "created_at": "2025-05-01T14:03:28+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55339340792181,
@@ -1364,7 +1364,7 @@
           "position": 2,
           "product_id": 15011914121589,
           "created_at": "2025-05-01T14:03:28+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55339340824949,
@@ -1383,7 +1383,7 @@
           "position": 3,
           "product_id": 15011914121589,
           "created_at": "2025-05-01T14:03:28+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55339340857717,
@@ -1402,7 +1402,7 @@
           "position": 4,
           "product_id": 15011914121589,
           "created_at": "2025-05-01T14:03:28+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55339340890485,
@@ -1421,7 +1421,7 @@
           "position": 5,
           "product_id": 15011914121589,
           "created_at": "2025-05-01T14:03:28+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55339340923253,
@@ -1440,7 +1440,7 @@
           "position": 6,
           "product_id": 15011914121589,
           "created_at": "2025-05-01T14:03:28+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55339340956021,
@@ -1459,7 +1459,7 @@
           "position": 7,
           "product_id": 15011914121589,
           "created_at": "2025-05-01T14:03:28+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55339340988789,
@@ -1478,7 +1478,7 @@
           "position": 8,
           "product_id": 15011914121589,
           "created_at": "2025-05-01T14:03:28+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -1584,7 +1584,7 @@
       "body_html": "<div>\n<h4 class=\"descriptionLeft\"><b class=\"productTitleInner\">Details</b></h4>\n<p><meta charset=\"utf-8\"><span>New Outerwear has landed. Brave the cold in the Matte Puffer Jacket in Fern Green. Crafted from a water-resistant matte fabric. Featuring the Adanola logo on the front and branded button fastening, it’s the perfect addition to your transitional wardrobe.</span></p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ 100% Polyester<br data-mce-fragment=\"1\"><meta charset=\"utf-8\">→ Water resistant</span><br data-mce-fragment=\"1\"><meta charset=\"utf-8\">→ Matte finish<br data-mce-fragment=\"1\"><meta charset=\"utf-8\">→ Branded buttons<span data-mce-fragment=\"1\"><br></span></p>\n</div>\n<p> </p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>\n<div><br></div>\n<div><br></div>",
       "published_at": "2026-11-27T10:34:39+00:00",
       "created_at": "2025-04-14T18:01:24+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Outerwear",
       "tags": [
@@ -1617,7 +1617,7 @@
           "position": 1,
           "product_id": 14994785075573,
           "created_at": "2025-04-14T18:01:24+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55265827651957,
@@ -1636,7 +1636,7 @@
           "position": 2,
           "product_id": 14994785075573,
           "created_at": "2025-04-14T18:01:24+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55265827684725,
@@ -1655,7 +1655,7 @@
           "position": 3,
           "product_id": 14994785075573,
           "created_at": "2025-04-14T18:01:24+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55265827717493,
@@ -1674,7 +1674,7 @@
           "position": 4,
           "product_id": 14994785075573,
           "created_at": "2025-04-14T18:01:24+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55265827750261,
@@ -1693,7 +1693,7 @@
           "position": 5,
           "product_id": 14994785075573,
           "created_at": "2025-04-14T18:01:24+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55265827783029,
@@ -1712,7 +1712,7 @@
           "position": 6,
           "product_id": 14994785075573,
           "created_at": "2025-04-14T18:01:24+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55265827815797,
@@ -1731,7 +1731,7 @@
           "position": 7,
           "product_id": 14994785075573,
           "created_at": "2025-04-14T18:01:24+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55265827848565,
@@ -1750,7 +1750,7 @@
           "position": 8,
           "product_id": 14994785075573,
           "created_at": "2025-04-14T18:01:24+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -1823,7 +1823,7 @@
       "body_html": "<div>\n<h4 class=\"descriptionLeft\"><b class=\"productTitleInner\">Details</b></h4>\n<p>Our new Varsity Loose Fit Full Zip Hoodie is crafted from a lightweight, fleece-back organic cotton. Designed with a loose, boxy fit and dropped shoulders, it offers an effortless silhouette. Pair it with matching sweatpants or leggings for a laid-back, casual look.</p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ 82% Organic Cotton, 18% Recycled Polyester<br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">285GSM Fleeceback</span><br><meta charset=\"utf-8\"><span>→ Loose fit - dropped shoulder<br>→ Varsity logo on left hand chest<br></span></p>\n</div>\n<p> </p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>",
       "published_at": "2026-11-27T10:34:37+00:00",
       "created_at": "2025-04-02T15:31:57+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Hoodies",
       "tags": [
@@ -1860,7 +1860,7 @@
           "position": 1,
           "product_id": 14983383187829,
           "created_at": "2025-04-02T15:31:57+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55220055572853,
@@ -1879,7 +1879,7 @@
           "position": 2,
           "product_id": 14983383187829,
           "created_at": "2025-04-02T15:31:57+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55220055605621,
@@ -1898,7 +1898,7 @@
           "position": 3,
           "product_id": 14983383187829,
           "created_at": "2025-04-02T15:31:57+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55220055638389,
@@ -1917,7 +1917,7 @@
           "position": 4,
           "product_id": 14983383187829,
           "created_at": "2025-04-02T15:31:57+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55220055671157,
@@ -1936,7 +1936,7 @@
           "position": 5,
           "product_id": 14983383187829,
           "created_at": "2025-04-02T15:31:57+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55220055703925,
@@ -1955,7 +1955,7 @@
           "position": 6,
           "product_id": 14983383187829,
           "created_at": "2025-04-02T15:31:57+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55220055736693,
@@ -1974,7 +1974,7 @@
           "position": 7,
           "product_id": 14983383187829,
           "created_at": "2025-04-02T15:31:57+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55220055769461,
@@ -1993,7 +1993,7 @@
           "position": 8,
           "product_id": 14983383187829,
           "created_at": "2025-04-02T15:31:57+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -2066,7 +2066,7 @@
       "body_html": "<div>\n<h4 class=\"descriptionLeft\">\n<b class=\"productTitleInner\"></b><br>\n</h4>\n<h4 class=\"descriptionLeft\"><b class=\"productTitleInner\">Details</b></h4>\n<p><meta charset=\"utf-8\"><span>Layering season is just around the corner. Our Cable Knit Hoodie will be a staple in your transitional wardrobe. It features a slouchy fit, branded metal tab on the chest, full zip opening and hood for additional comfort. Style yours with the matching Cable Knit Trousers.</span></p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ 25% Wool, 27% Viscose, 48% Nylon<br><meta charset=\"utf-8\">→ Chunky cable zip hoodie</span><br><meta charset=\"utf-8\">→ Slouchy fit<br><meta charset=\"utf-8\">→ Branded metal tab on left front chest<span><br></span></p>\n</div>\n<p> </p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>\n<div><br></div>\n<div><br></div>",
       "published_at": "2026-11-27T10:34:36+00:00",
       "created_at": "2025-03-11T16:35:59+00:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Knit Tops",
       "tags": [
@@ -2107,7 +2107,7 @@
           "position": 1,
           "product_id": 14966532768117,
           "created_at": "2025-03-11T16:35:59+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55152943497589,
@@ -2126,7 +2126,7 @@
           "position": 2,
           "product_id": 14966532768117,
           "created_at": "2025-03-11T16:35:59+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55152943530357,
@@ -2145,7 +2145,7 @@
           "position": 3,
           "product_id": 14966532768117,
           "created_at": "2025-03-11T16:35:59+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55152943563125,
@@ -2164,7 +2164,7 @@
           "position": 4,
           "product_id": 14966532768117,
           "created_at": "2025-03-11T16:35:59+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55152943595893,
@@ -2183,7 +2183,7 @@
           "position": 5,
           "product_id": 14966532768117,
           "created_at": "2025-03-11T16:35:59+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55152943628661,
@@ -2202,7 +2202,7 @@
           "position": 6,
           "product_id": 14966532768117,
           "created_at": "2025-03-11T16:35:59+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55152943661429,
@@ -2221,7 +2221,7 @@
           "position": 7,
           "product_id": 14966532768117,
           "created_at": "2025-03-11T16:35:59+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55152943694197,
@@ -2240,7 +2240,7 @@
           "position": 8,
           "product_id": 14966532768117,
           "created_at": "2025-03-11T16:35:59+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -2313,7 +2313,7 @@
       "body_html": "<div>\n<p><meta charset=\"utf-8\"><span>New Outerwear is in! Brave the cold in the Funnel Neck Puffer Jacket. Made from a quilted, water-resistant fabric. Featuring the Adanola logo on the front and branded button fastening. The Funnel Neck Puffer is the perfect addition to your transitional wardrobe. </span></p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ 100% Nylon 84GSM<br><meta charset=\"utf-8\">→ Water resistant</span><br><meta charset=\"utf-8\">→ Branded tonal poppers<br><meta charset=\"utf-8\">→ Branded tonal logo on front chest<br><meta charset=\"utf-8\"><span>→ Two way pockets and internal pockets<br></span></p>\n</div>\n<p> </p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>\n<div><br></div>\n<div><br></div>",
       "published_at": "2026-11-27T10:34:34+00:00",
       "created_at": "2025-03-11T16:34:49+00:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Outerwear",
       "tags": [
@@ -2347,7 +2347,7 @@
           "position": 1,
           "product_id": 14966532145525,
           "created_at": "2025-03-11T16:34:49+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55152939925877,
@@ -2366,7 +2366,7 @@
           "position": 2,
           "product_id": 14966532145525,
           "created_at": "2025-03-11T16:34:49+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55152939958645,
@@ -2385,7 +2385,7 @@
           "position": 3,
           "product_id": 14966532145525,
           "created_at": "2025-03-11T16:34:49+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55152939991413,
@@ -2404,7 +2404,7 @@
           "position": 4,
           "product_id": 14966532145525,
           "created_at": "2025-03-11T16:34:49+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55152940024181,
@@ -2423,7 +2423,7 @@
           "position": 5,
           "product_id": 14966532145525,
           "created_at": "2025-03-11T16:34:49+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55152940056949,
@@ -2442,7 +2442,7 @@
           "position": 6,
           "product_id": 14966532145525,
           "created_at": "2025-03-11T16:34:49+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55152940089717,
@@ -2461,7 +2461,7 @@
           "position": 7,
           "product_id": 14966532145525,
           "created_at": "2025-03-11T16:34:49+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55152940122485,
@@ -2480,7 +2480,7 @@
           "position": 8,
           "product_id": 14966532145525,
           "created_at": "2025-03-11T16:34:49+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -2553,7 +2553,7 @@
       "body_html": "<div>\n<h4 class=\"descriptionLeft\">\n<b class=\"productTitleInner\"></b><br>\n</h4>\n<h4 class=\"descriptionLeft\"><b class=\"productTitleInner\">Details</b></h4>\n<p><meta charset=\"utf-8\"><span>Meet the new Hooded Puffer Gilet, perfect for the colder seasons. This heavy weighted Gilet has been designed with generous padding, hood detail, branded zip and buttons. Style yours with your favourite activewear set.</span></p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ 100% Recycled Polyester<br data-mce-fragment=\"1\"><meta charset=\"utf-8\">→ Detachable hood detail</span><br data-mce-fragment=\"1\"><meta charset=\"utf-8\">→ Branded rubber puller<br data-mce-fragment=\"1\"><meta charset=\"utf-8\">→ Internal and external branded tonal poppers<br data-mce-fragment=\"1\"><meta charset=\"utf-8\"><span data-mce-fragment=\"1\">→ Branding on left side front chest<br></span></p>\n</div>\n<p> </p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>\n<div><br></div>\n<div><br></div>",
       "published_at": "2026-11-27T10:34:33+00:00",
       "created_at": "2025-01-22T13:02:35+00:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Outerwear",
       "tags": [
@@ -2584,7 +2584,7 @@
           "position": 1,
           "product_id": 14888231010677,
           "created_at": "2025-01-22T13:02:35+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54942250500469,
@@ -2603,7 +2603,7 @@
           "position": 2,
           "product_id": 14888231010677,
           "created_at": "2025-01-22T13:02:35+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54942250533237,
@@ -2622,7 +2622,7 @@
           "position": 3,
           "product_id": 14888231010677,
           "created_at": "2025-01-22T13:02:35+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54942250566005,
@@ -2641,7 +2641,7 @@
           "position": 4,
           "product_id": 14888231010677,
           "created_at": "2025-01-22T13:02:35+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54942250598773,
@@ -2660,7 +2660,7 @@
           "position": 5,
           "product_id": 14888231010677,
           "created_at": "2025-01-22T13:02:35+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54942250631541,
@@ -2679,7 +2679,7 @@
           "position": 6,
           "product_id": 14888231010677,
           "created_at": "2025-01-22T13:02:35+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54942250664309,
@@ -2698,7 +2698,7 @@
           "position": 7,
           "product_id": 14888231010677,
           "created_at": "2025-01-22T13:02:35+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -2770,7 +2770,7 @@
       "body_html": "<div>\n<h4 class=\"descriptionLeft\"><b class=\"productTitleInner\">Details</b></h4>\n<p><meta charset=\"utf-8\"><span>Meet the new Hooded Puffer Gilet, perfect for the colder seasons. This heavy weighted Gilet has been designed with generous padding, hood detail, branded zip and buttons. Style yours with your favourite activewear set.</span></p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ 100% Recycled Polyester<br data-mce-fragment=\"1\"><meta charset=\"utf-8\">→ Detachable hood detail</span><br data-mce-fragment=\"1\"><meta charset=\"utf-8\">→ Branded rubber puller<br data-mce-fragment=\"1\"><meta charset=\"utf-8\">→ Internal and external branded tonal poppers<br data-mce-fragment=\"1\"><meta charset=\"utf-8\"><span data-mce-fragment=\"1\">→ Branding on left side front chest<br></span></p>\n</div>\n<p> </p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>\n<div><br></div>\n<div><br></div>",
       "published_at": "2026-11-27T10:34:32+00:00",
       "created_at": "2025-01-22T13:02:24+00:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Outerwear",
       "tags": [
@@ -2803,7 +2803,7 @@
           "position": 1,
           "product_id": 14888230977909,
           "created_at": "2025-01-22T13:02:24+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54942250271093,
@@ -2822,7 +2822,7 @@
           "position": 2,
           "product_id": 14888230977909,
           "created_at": "2025-01-22T13:02:24+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54942250303861,
@@ -2841,7 +2841,7 @@
           "position": 3,
           "product_id": 14888230977909,
           "created_at": "2025-01-22T13:02:24+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54942250336629,
@@ -2860,7 +2860,7 @@
           "position": 4,
           "product_id": 14888230977909,
           "created_at": "2025-01-22T13:02:24+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54942250369397,
@@ -2879,7 +2879,7 @@
           "position": 5,
           "product_id": 14888230977909,
           "created_at": "2025-01-22T13:02:24+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54942250402165,
@@ -2898,7 +2898,7 @@
           "position": 6,
           "product_id": 14888230977909,
           "created_at": "2025-01-22T13:02:24+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54942250434933,
@@ -2917,7 +2917,7 @@
           "position": 7,
           "product_id": 14888230977909,
           "created_at": "2025-01-22T13:02:24+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -2989,7 +2989,7 @@
       "body_html": "<div data-mce-fragment=\"1\">\n<h4 data-mce-fragment=\"1\" class=\"descriptionLeft\"><b data-mce-fragment=\"1\" class=\"productTitleInner\">Details</b></h4>\n<p data-mce-fragment=\"1\" class=\"p1\"><span style=\"font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;\"> </span>Our Oversized Sweatshirt is made from a lightweight organic cotton loop-back fabric perfect for the transitioning season. It has an oversized fit, dropped shoulders and relaxed silhouette. Featuring a screen-printed graphic on the chest. Style yours with matching sweatpants or with leggings for an athleisure look.</p>\n<p data-mce-fragment=\"1\" class=\"p1\"> </p>\n<p data-mce-fragment=\"1\" class=\"p1\"><meta charset=\"utf-8\"><span data-mce-fragment=\"1\">→ <meta charset=\"utf-8\">100% Organic Cotton loop-back</span><br data-mce-fragment=\"1\">→ 420GSM medium weight<br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\"><meta charset=\"utf-8\">→ Screen-printed tonal Studio</span><span data-mce-fragment=\"1\"> graphic on left side front chest<br data-mce-fragment=\"1\">→ Oversized fit – dropped shoulders</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">→ 2X2 Rib at cuff &amp; hem</span><br data-mce-fragment=\"1\"></p>\n<p data-mce-fragment=\"1\"> </p>\n<p><span>How to care for your organic cotton sweats.</span></p>\n<p><span>Our new organic cotton is a natural fibre and should be washed with care:</span></p>\n<p><span>→ W<span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">ash cold, on a gentle setting<meta charset=\"utf-8\">, inside out - do not wash on a hot cycle as the natural fibres will warp and reduce in size</span></span><span><br></span><span>→ <span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">Avoid using fabric conditioner - it clogs the pores causing the fabric to lose their natural softness</span><br>→ Gently reshape when wet<br>→ L<span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">ay flat to dry &amp; make sure to remove from the washer promptly</span><br>→ Iron on a warm temp to remove any creases</span></p>\n</div>",
       "published_at": "2026-11-27T10:34:30+00:00",
       "created_at": "2025-01-10T15:01:52+00:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Sweatshirts",
       "tags": [
@@ -3023,7 +3023,7 @@
           "position": 1,
           "product_id": 14881136902517,
           "created_at": "2025-01-10T15:01:52+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54915056238965,
@@ -3042,7 +3042,7 @@
           "position": 2,
           "product_id": 14881136902517,
           "created_at": "2025-01-10T15:01:52+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54915056271733,
@@ -3061,7 +3061,7 @@
           "position": 3,
           "product_id": 14881136902517,
           "created_at": "2025-01-10T15:01:52+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54915056304501,
@@ -3080,7 +3080,7 @@
           "position": 4,
           "product_id": 14881136902517,
           "created_at": "2025-01-10T15:01:52+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54915056337269,
@@ -3099,7 +3099,7 @@
           "position": 5,
           "product_id": 14881136902517,
           "created_at": "2025-01-10T15:01:52+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54915056370037,
@@ -3118,7 +3118,7 @@
           "position": 6,
           "product_id": 14881136902517,
           "created_at": "2025-01-10T15:01:52+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54915056402805,
@@ -3137,7 +3137,7 @@
           "position": 7,
           "product_id": 14881136902517,
           "created_at": "2025-01-10T15:01:52+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -3209,7 +3209,7 @@
       "body_html": "<div>\n<meta charset=\"utf-8\">\n<h4 class=\"descriptionLeft\"><b class=\"productTitleInner\">Details</b></h4>\n<p><meta charset=\"utf-8\"><span>Our sweatpants are perfect for lounging or on the go, you’ll find yourself reaching for these sweatpants over and over again. These Sweatpants are cut from 100% organic cotton loop-back fabric, with a flexible drawstring waistband for maximum comfort and features a screen-printed graphic on the front left leg. We recommend sizing up for an oversized fit.</span></p>\n<p data-mce-fragment=\"1\"> </p>\n<p><meta charset=\"utf-8\"><span>→ 100% Organic Cotton loop-back</span><br data-mce-fragment=\"1\"><span>→ 420GSM medium weight</span><br data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">→ Screen-printed tonal Studio graphic on left leg </span><span data-mce-fragment=\"1\"> <br data-mce-fragment=\"1\"></span><span>→ Hidden inside drawstring</span><br><span>→ One back and two side pockets</span><br></p>\n<p> </p>\n<p data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">How to care for your organic cotton sweats.</span></p>\n<p data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">Our new organic cotton is a natural fibre and should be washed with care:</span></p>\n<p data-mce-fragment=\"1\"><span data-mce-fragment=\"1\">→ W<span class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\" dir=\"ltr\" data-mce-fragment=\"1\">ash cold, on a gentle setting, inside out - do not wash on a hot cycle as the natural fibres will warp and reduce in size</span></span><span data-mce-fragment=\"1\"><br data-mce-fragment=\"1\"></span><span data-mce-fragment=\"1\">→ <span class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\" dir=\"ltr\" data-mce-fragment=\"1\">Avoid using fabric conditioner - it clogs the pores causing the fabric to lose their natural softness</span><br data-mce-fragment=\"1\">→ Gently reshape when wet<br data-mce-fragment=\"1\">→ L<span class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\" dir=\"ltr\" data-mce-fragment=\"1\">ay flat to dry &amp; make sure to remove from the washer promptly</span><br data-mce-fragment=\"1\">→ Iron on a warm temp to remove any creases</span></p>\n</div>",
       "published_at": "2026-11-27T10:34:29+00:00",
       "created_at": "2025-01-10T15:01:46+00:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Sweatpants",
       "tags": [
@@ -3242,7 +3242,7 @@
           "position": 1,
           "product_id": 14881136836981,
           "created_at": "2025-01-10T15:01:46+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54915055944053,
@@ -3261,7 +3261,7 @@
           "position": 2,
           "product_id": 14881136836981,
           "created_at": "2025-01-10T15:01:46+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54915055976821,
@@ -3280,7 +3280,7 @@
           "position": 3,
           "product_id": 14881136836981,
           "created_at": "2025-01-10T15:01:46+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54915056009589,
@@ -3299,7 +3299,7 @@
           "position": 4,
           "product_id": 14881136836981,
           "created_at": "2025-01-10T15:01:46+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54915056042357,
@@ -3318,7 +3318,7 @@
           "position": 5,
           "product_id": 14881136836981,
           "created_at": "2025-01-10T15:01:46+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54915056075125,
@@ -3337,7 +3337,7 @@
           "position": 6,
           "product_id": 14881136836981,
           "created_at": "2025-01-10T15:01:46+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54915056107893,
@@ -3356,7 +3356,7 @@
           "position": 7,
           "product_id": 14881136836981,
           "created_at": "2025-01-10T15:01:46+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -3428,7 +3428,7 @@
       "body_html": "<div data-mce-fragment=\"1\">\n<h4 data-mce-fragment=\"1\" class=\"descriptionLeft\"><b data-mce-fragment=\"1\" class=\"productTitleInner\">Details</b></h4>\n<p>The Oversized Full Zip Sweatshirt makes a comfortable choice for chilled days. Made from a soft Organic Cotton Loop-back fabric. Featuring dropped shoulders, graphic logo, zip front and pockets. Style yours with shorts, perfect for running errands.<br data-mce-fragment=\"1\"><br></p>\n<p data-mce-fragment=\"1\" class=\"p1\"><span data-mce-fragment=\"1\">→ 100% Organic Cotton Loopback 420GSM<br data-mce-fragment=\"1\">→ Oversized fit - dropped shoulders<br data-mce-fragment=\"1\">→ Screen-printed graphic logo on front chest</span><br data-mce-fragment=\"1\"><meta charset=\"utf-8\"><span data-mce-fragment=\"1\">→ Full zip and front pockets</span><br data-mce-fragment=\"1\"></p>\n<p data-mce-fragment=\"1\" class=\"p1\"><br></p>\n<p><span>How to care for your organic cotton sweats.</span></p>\n<p><span>Our new organic cotton is a natural fibre and should be washed with care:</span></p>\n<p><span>→ W<span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">ash cold, on a gentle setting - do not wash on a hot cycle as the natural fibres will warp and reduce in size</span></span><span><br></span><span>→ <span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">Avoid using fabric conditioner - it clogs the pores causing the fabric to lose their natural softness</span><br>→ Gently reshape when wet<br>→ L<span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">ay flat to dry &amp; make sure to remove from the washer promptly</span><br>→ Iron on a warm temp to remove any creases</span></p>\n</div>",
       "published_at": "2026-11-27T10:34:27+00:00",
       "created_at": "2024-12-27T14:03:03+00:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Sweatshirts",
       "tags": [
@@ -3467,7 +3467,7 @@
           "position": 1,
           "product_id": 14876054585717,
           "created_at": "2024-12-27T14:03:03+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54897000874357,
@@ -3486,7 +3486,7 @@
           "position": 2,
           "product_id": 14876054585717,
           "created_at": "2024-12-27T14:03:03+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54897000907125,
@@ -3505,7 +3505,7 @@
           "position": 3,
           "product_id": 14876054585717,
           "created_at": "2024-12-27T14:03:03+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54897000939893,
@@ -3524,7 +3524,7 @@
           "position": 4,
           "product_id": 14876054585717,
           "created_at": "2024-12-27T14:03:03+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54897000972661,
@@ -3543,7 +3543,7 @@
           "position": 5,
           "product_id": 14876054585717,
           "created_at": "2024-12-27T14:03:03+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54897001005429,
@@ -3562,7 +3562,7 @@
           "position": 6,
           "product_id": 14876054585717,
           "created_at": "2024-12-27T14:03:03+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54897001038197,
@@ -3581,7 +3581,7 @@
           "position": 7,
           "product_id": 14876054585717,
           "created_at": "2024-12-27T14:03:03+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -3653,7 +3653,7 @@
       "body_html": "<div>\n<meta charset=\"utf-8\">\n<div>\n<meta charset=\"utf-8\">\n<p>Our Oversized Sweatshirt, featuring an oversized silhouette is easy to dress up or down. Clean-cut from our new 100% <meta charset=\"utf-8\"><span>Organic C</span>otton Loop-back fabric and features a screen printed Adanola Sport logo on the centre front. To get the laid-back athleisure look, style with the matching sweatpants, perfect for lounging or coffee dates.<br></p>\n<p class=\"p1\"> </p>\n<p><meta charset=\"utf-8\"><span>→ 100% Organic Cotton Loop-back</span><br><span>→ 420GSM medium-weight</span><br><meta charset=\"utf-8\"><span>→ Screen printed logo on front chest</span><span> </span><br></p>\n<p> </p>\n<p class=\"descriptionLeft\">Take good care of me:<br>→ Wash inside out, on a gentle setting<br>→ Wash cold<br>→ Wash by hand if possible<br>→ Do not tumble dry or dry at high temperatures<br>→ Lay flat to dry<br>→ Reshape while damp<br>→ Do not overload washing machine<br>→ Ironing once dry will help regain softness of fabric<span style=\"font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;\"> <br></span><br></p>\n<div><br></div>\n</div>\n</div>",
       "published_at": "2026-11-27T10:34:26+00:00",
       "created_at": "2024-12-20T17:07:34+00:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Sweatshirts",
       "tags": [
@@ -3692,7 +3692,7 @@
           "position": 1,
           "product_id": 14874007634293,
           "created_at": "2024-12-20T17:07:34+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54890122248565,
@@ -3711,7 +3711,7 @@
           "position": 2,
           "product_id": 14874007634293,
           "created_at": "2024-12-20T17:07:34+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54890122281333,
@@ -3730,7 +3730,7 @@
           "position": 3,
           "product_id": 14874007634293,
           "created_at": "2024-12-20T17:07:34+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54890122314101,
@@ -3749,7 +3749,7 @@
           "position": 4,
           "product_id": 14874007634293,
           "created_at": "2024-12-20T17:07:34+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54890122346869,
@@ -3768,7 +3768,7 @@
           "position": 5,
           "product_id": 14874007634293,
           "created_at": "2024-12-20T17:07:34+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54890122379637,
@@ -3787,7 +3787,7 @@
           "position": 6,
           "product_id": 14874007634293,
           "created_at": "2024-12-20T17:07:34+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 54890122412405,
@@ -3806,7 +3806,7 @@
           "position": 7,
           "product_id": 14874007634293,
           "created_at": "2024-12-20T17:07:34+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -3878,7 +3878,7 @@
       "body_html": "<div>\n<h4 class=\"descriptionLeft\">\n<b class=\"productTitleInner\"></b><br>\n</h4>\n<h4 class=\"descriptionLeft\"><b class=\"productTitleInner\">Details</b></h4>\n<p><meta charset=\"utf-8\"><span>Swim is in. The Cross Back Bikini Top is a beach essential. A sporty take on your average bikini. It features a cross back design and cut from a double layered fabric. For a complete look, style with the matching bottoms.</span></p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ <meta charset=\"utf-8\">75% Polyamide, 25% Elastane<br><meta charset=\"utf-8\">→ Soft hand feel</span><br><meta charset=\"utf-8\">→ Double layered<br><meta charset=\"utf-8\">→ Cross back design<span><br data-mce-fragment=\"1\">→<span data-mce-fragment=\"1\"> </span>Branding on front centre chest<br></span></p>\n</div>\n<p> </p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>\n<div><br></div>\n<div><br></div>",
       "published_at": "2026-11-27T10:34:24+00:00",
       "created_at": "2024-10-30T15:39:20+00:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Swimwear",
       "tags": [
@@ -3917,7 +3917,7 @@
           "position": 1,
           "product_id": 14790586696053,
           "created_at": "2024-10-30T15:39:20+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602694562165,
@@ -3936,7 +3936,7 @@
           "position": 2,
           "product_id": 14790586696053,
           "created_at": "2024-10-30T15:39:20+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602694594933,
@@ -3955,7 +3955,7 @@
           "position": 3,
           "product_id": 14790586696053,
           "created_at": "2024-10-30T15:39:20+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602694627701,
@@ -3974,7 +3974,7 @@
           "position": 4,
           "product_id": 14790586696053,
           "created_at": "2024-10-30T15:39:20+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602694660469,
@@ -3993,7 +3993,7 @@
           "position": 5,
           "product_id": 14790586696053,
           "created_at": "2024-10-30T15:39:20+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602694693237,
@@ -4012,7 +4012,7 @@
           "position": 6,
           "product_id": 14790586696053,
           "created_at": "2024-10-30T15:39:20+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602694726005,
@@ -4031,7 +4031,7 @@
           "position": 7,
           "product_id": 14790586696053,
           "created_at": "2024-10-30T15:39:20+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602694758773,
@@ -4050,7 +4050,7 @@
           "position": 8,
           "product_id": 14790586696053,
           "created_at": "2024-10-30T15:39:20+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -4145,7 +4145,7 @@
       "body_html": "<div>\n<p><meta charset=\"utf-8\"><span>Swim is in. These classic bikini briefs have a mid-rise waist with medium coverage. They're made from double layered soft fabric so you'll look and feel good throughout the day. Style yours with the matching top for a complete set.</span></p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ <meta charset=\"utf-8\">75% Polyamide, 25% Elastane<br><meta charset=\"utf-8\">→ Double layered</span><br><meta charset=\"utf-8\">→ Soft hand feel<br></p>\n</div>\n<p> </p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span data-teams=\"true\"><i><strong>Please note: Hygiene and our customers safety is super important to us, therefore, our Swimsuits are only eligible for a return if the hygiene sticker is intact and the product is unworn.</strong></i></span></p>",
       "published_at": "2026-11-27T10:34:23+00:00",
       "created_at": "2024-10-30T15:39:06+00:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Swimwear",
       "tags": [
@@ -4184,7 +4184,7 @@
           "position": 1,
           "product_id": 14790586663285,
           "created_at": "2024-10-30T15:39:07+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602694070645,
@@ -4203,7 +4203,7 @@
           "position": 2,
           "product_id": 14790586663285,
           "created_at": "2024-10-30T15:39:07+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602694103413,
@@ -4222,7 +4222,7 @@
           "position": 3,
           "product_id": 14790586663285,
           "created_at": "2024-10-30T15:39:07+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602694136181,
@@ -4241,7 +4241,7 @@
           "position": 4,
           "product_id": 14790586663285,
           "created_at": "2024-10-30T15:39:07+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602694168949,
@@ -4260,7 +4260,7 @@
           "position": 5,
           "product_id": 14790586663285,
           "created_at": "2024-10-30T15:39:07+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602694201717,
@@ -4279,7 +4279,7 @@
           "position": 6,
           "product_id": 14790586663285,
           "created_at": "2024-10-30T15:39:07+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602694234485,
@@ -4298,7 +4298,7 @@
           "position": 7,
           "product_id": 14790586663285,
           "created_at": "2024-10-30T15:39:07+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602694267253,
@@ -4317,7 +4317,7 @@
           "position": 8,
           "product_id": 14790586663285,
           "created_at": "2024-10-30T15:39:07+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -4401,7 +4401,7 @@
       "body_html": "<div>\n<p><meta charset=\"utf-8\"><span>SWIM IS IN. A new style has landed. Introducing the Contrast Bikini Bottoms. A timeless style that you will wear on repeat. They are double lined with contrast detail and printed branding. Complete your look with the matching top.</span></p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ <meta charset=\"utf-8\">75% Polyamide, 25% Elastane<br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Double layered</span><br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Soft hand feel<span><br></span></p>\n</div>\n<p> </p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span data-teams=\"true\"><i><strong>Please note: Hygiene and our customers safety is super important to us, therefore, our Swimsuits are only eligible for a return if the hygiene sticker is intact and the product is unworn.</strong></i></span></p>",
       "published_at": "2026-11-27T10:34:22+00:00",
       "created_at": "2024-10-30T15:37:31+00:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Swimwear",
       "tags": [
@@ -4435,7 +4435,7 @@
           "position": 1,
           "product_id": 14790586270069,
           "created_at": "2024-10-30T15:37:31+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602691285365,
@@ -4454,7 +4454,7 @@
           "position": 2,
           "product_id": 14790586270069,
           "created_at": "2024-10-30T15:37:32+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602691318133,
@@ -4473,7 +4473,7 @@
           "position": 3,
           "product_id": 14790586270069,
           "created_at": "2024-10-30T15:37:32+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602691350901,
@@ -4492,7 +4492,7 @@
           "position": 4,
           "product_id": 14790586270069,
           "created_at": "2024-10-30T15:37:32+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602691383669,
@@ -4511,7 +4511,7 @@
           "position": 5,
           "product_id": 14790586270069,
           "created_at": "2024-10-30T15:37:32+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602691416437,
@@ -4530,7 +4530,7 @@
           "position": 6,
           "product_id": 14790586270069,
           "created_at": "2024-10-30T15:37:32+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602691449205,
@@ -4549,7 +4549,7 @@
           "position": 7,
           "product_id": 14790586270069,
           "created_at": "2024-10-30T15:37:32+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602691481973,
@@ -4568,7 +4568,7 @@
           "position": 8,
           "product_id": 14790586270069,
           "created_at": "2024-10-30T15:37:32+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -4652,7 +4652,7 @@
       "body_html": "<div>\n<h4 class=\"descriptionLeft\"><b class=\"productTitleInner\">Details</b></h4>\n<p><meta charset=\"utf-8\"><span>SWIM IS IN. Meet the Contrast Triangle Bikini Top. It has a flattering classic triangle fit which offers a light support. Cut from a double layer fabric. Style yours with the matching bikini bottoms.</span></p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ <meta charset=\"utf-8\">75% Polyamide, 25% Elastane<br><meta charset=\"utf-8\">→ Soft hand feel</span><br><meta charset=\"utf-8\">→ Double layered<span><br></span></p>\n</div>\n<p> </p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>\n<div><br></div>\n<div><br></div>",
       "published_at": "2026-11-27T10:34:20+00:00",
       "created_at": "2024-10-30T15:36:50+00:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Swimwear",
       "tags": [
@@ -4686,7 +4686,7 @@
           "position": 1,
           "product_id": 14790586040693,
           "created_at": "2024-10-30T15:36:50+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602690302325,
@@ -4705,7 +4705,7 @@
           "position": 2,
           "product_id": 14790586040693,
           "created_at": "2024-10-30T15:36:50+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602690335093,
@@ -4724,7 +4724,7 @@
           "position": 3,
           "product_id": 14790586040693,
           "created_at": "2024-10-30T15:36:50+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602690367861,
@@ -4743,7 +4743,7 @@
           "position": 4,
           "product_id": 14790586040693,
           "created_at": "2024-10-30T15:36:50+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602690400629,
@@ -4762,7 +4762,7 @@
           "position": 5,
           "product_id": 14790586040693,
           "created_at": "2024-10-30T15:36:50+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602690433397,
@@ -4781,7 +4781,7 @@
           "position": 6,
           "product_id": 14790586040693,
           "created_at": "2024-10-30T15:36:50+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602690466165,
@@ -4800,7 +4800,7 @@
           "position": 7,
           "product_id": 14790586040693,
           "created_at": "2024-10-30T15:36:50+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602690498933,
@@ -4819,7 +4819,7 @@
           "position": 8,
           "product_id": 14790586040693,
           "created_at": "2024-10-30T15:36:50+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -4903,7 +4903,7 @@
       "body_html": "<div>\n<h4 class=\"descriptionLeft\">\n<b class=\"productTitleInner\"></b><br>\n</h4>\n<h4 class=\"descriptionLeft\"><b class=\"productTitleInner\">Details</b></h4>\n<p><meta charset=\"utf-8\"><span>SWIM IS IN. Meet the Contrast Scoop Bikini Top. It has a flattering scoop neckline and supportive fit. Cut from a double layer fabric. Styles yours with the matching bikini bottoms.</span></p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ 75% Polyamide, 25% Elastane<br><meta charset=\"utf-8\">→ New improved fit</span><br><meta charset=\"utf-8\">→ Double lined - soft handfeel<br><meta charset=\"utf-8\">→ Contrast binding<br><meta charset=\"utf-8\"><span>→ <meta charset=\"utf-8\">Branded back fastening buckle<br></span></p>\n</div>\n<p> </p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>\n<div><br></div>\n<div><br></div>",
       "published_at": "2026-11-27T10:34:19+00:00",
       "created_at": "2024-10-30T15:33:26+00:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Swimwear",
       "tags": [
@@ -4939,7 +4939,7 @@
           "position": 1,
           "product_id": 14790584893813,
           "created_at": "2024-10-30T15:33:26+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602682241397,
@@ -4958,7 +4958,7 @@
           "position": 2,
           "product_id": 14790584893813,
           "created_at": "2024-10-30T15:33:26+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602682274165,
@@ -4977,7 +4977,7 @@
           "position": 3,
           "product_id": 14790584893813,
           "created_at": "2024-10-30T15:33:26+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602682306933,
@@ -4996,7 +4996,7 @@
           "position": 4,
           "product_id": 14790584893813,
           "created_at": "2024-10-30T15:33:26+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602682339701,
@@ -5015,7 +5015,7 @@
           "position": 5,
           "product_id": 14790584893813,
           "created_at": "2024-10-30T15:33:26+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602682372469,
@@ -5034,7 +5034,7 @@
           "position": 6,
           "product_id": 14790584893813,
           "created_at": "2024-10-30T15:33:26+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602682405237,
@@ -5053,7 +5053,7 @@
           "position": 7,
           "product_id": 14790584893813,
           "created_at": "2024-10-30T15:33:26+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602682438005,
@@ -5072,7 +5072,7 @@
           "position": 8,
           "product_id": 14790584893813,
           "created_at": "2024-10-30T15:33:26+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -5145,7 +5145,7 @@
       "body_html": "<div>\n<p><meta charset=\"utf-8\"><span>SWIM IS IN. A new style has landed. Introducing the Contrast Bikini Bottoms. A timeless style that you will wear on repeat. They are double lined with contrast detail and printed branding. Complete your look with the matching top.</span></p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ 75% Polyamide, 25% Elastane<br><meta charset=\"utf-8\">→ New improved fit</span><br><meta charset=\"utf-8\">→ Double lined - soft handfeel<br><meta charset=\"utf-8\">→ Contrast binding<br><meta charset=\"utf-8\"><span>→ Printed branding on centre back<br></span></p>\n</div>\n<p> </p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span data-teams=\"true\"><i><strong>Please note: Hygiene and our customers safety is super important to us, therefore, our Swimsuits are only eligible for a return if the hygiene sticker is intact and the product is unworn.</strong></i></span></p>",
       "published_at": "2026-11-27T10:34:17+00:00",
       "created_at": "2024-10-30T15:32:25+00:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Swimwear",
       "tags": [
@@ -5181,7 +5181,7 @@
           "position": 1,
           "product_id": 14790584729973,
           "created_at": "2024-10-30T15:32:25+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602681028981,
@@ -5200,7 +5200,7 @@
           "position": 2,
           "product_id": 14790584729973,
           "created_at": "2024-10-30T15:32:25+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602681061749,
@@ -5219,7 +5219,7 @@
           "position": 3,
           "product_id": 14790584729973,
           "created_at": "2024-10-30T15:32:25+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602681094517,
@@ -5238,7 +5238,7 @@
           "position": 4,
           "product_id": 14790584729973,
           "created_at": "2024-10-30T15:32:25+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602681127285,
@@ -5257,7 +5257,7 @@
           "position": 5,
           "product_id": 14790584729973,
           "created_at": "2024-10-30T15:32:25+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602681160053,
@@ -5276,7 +5276,7 @@
           "position": 6,
           "product_id": 14790584729973,
           "created_at": "2024-10-30T15:32:25+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602681192821,
@@ -5295,7 +5295,7 @@
           "position": 7,
           "product_id": 14790584729973,
           "created_at": "2024-10-30T15:32:25+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602681225589,
@@ -5314,7 +5314,7 @@
           "position": 8,
           "product_id": 14790584729973,
           "created_at": "2024-10-30T15:32:25+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -5409,7 +5409,7 @@
       "body_html": "<div>\n<p><meta charset=\"utf-8\"><span>Our Tie Side Bikini Bottoms have been upgraded. New and improved fabric featuring a a branded detail and double lined finish. Style yours with the matching bikini top.</span></p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ 75% Polyamide, 25% Elastane<br><meta charset=\"utf-8\">→ New improved fit</span><br><meta charset=\"utf-8\">→ Double lined - soft handfeel<br><meta charset=\"utf-8\">→ Tie side fastening<span></span></p>\n<p> </p>\n</div>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span data-teams=\"true\"><i><strong>Please note: Hygiene and our customers safety is super important to us, therefore, our Swimsuits are only eligible for a return if the hygiene sticker is intact and the product is unworn.</strong></i></span></p>",
       "published_at": "2026-11-27T10:34:16+00:00",
       "created_at": "2024-10-30T15:32:11+00:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Swimwear",
       "tags": [
@@ -5446,7 +5446,7 @@
           "position": 1,
           "product_id": 14790584697205,
           "created_at": "2024-10-30T15:32:11+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602680602997,
@@ -5465,7 +5465,7 @@
           "position": 2,
           "product_id": 14790584697205,
           "created_at": "2024-10-30T15:32:11+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602680635765,
@@ -5484,7 +5484,7 @@
           "position": 3,
           "product_id": 14790584697205,
           "created_at": "2024-10-30T15:32:11+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602680668533,
@@ -5503,7 +5503,7 @@
           "position": 4,
           "product_id": 14790584697205,
           "created_at": "2024-10-30T15:32:11+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602680701301,
@@ -5522,7 +5522,7 @@
           "position": 5,
           "product_id": 14790584697205,
           "created_at": "2024-10-30T15:32:11+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602680734069,
@@ -5541,7 +5541,7 @@
           "position": 6,
           "product_id": 14790584697205,
           "created_at": "2024-10-30T15:32:11+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602680766837,
@@ -5560,7 +5560,7 @@
           "position": 7,
           "product_id": 14790584697205,
           "created_at": "2024-10-30T15:32:11+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602680799605,
@@ -5579,7 +5579,7 @@
           "position": 8,
           "product_id": 14790584697205,
           "created_at": "2024-10-30T15:32:11+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -5663,7 +5663,7 @@
       "body_html": "<div>\n<p><span>The Triangle Bikini Top has soft triangle cups and adjustable halterneck straps. it is cut from a double lined fabric. For a complete look pair with the matching Tie Side Bikini Bottoms.</span></p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ 75% Polyamide, 25% Elastane<br><meta charset=\"utf-8\">→ New improved fit</span><br><meta charset=\"utf-8\">→ Double lined - soft handfeel<br><meta charset=\"utf-8\">→ Tie back fastening<span></span></p>\n<p> </p>\n</div>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>\n<div><br></div>\n<div><br></div>",
       "published_at": "2026-11-27T10:34:14+00:00",
       "created_at": "2024-10-30T15:31:54+00:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Swimwear",
       "tags": [
@@ -5700,7 +5700,7 @@
           "position": 1,
           "product_id": 14790584631669,
           "created_at": "2024-10-30T15:31:54+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602680013173,
@@ -5719,7 +5719,7 @@
           "position": 2,
           "product_id": 14790584631669,
           "created_at": "2024-10-30T15:31:54+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602680045941,
@@ -5738,7 +5738,7 @@
           "position": 3,
           "product_id": 14790584631669,
           "created_at": "2024-10-30T15:31:54+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602680078709,
@@ -5757,7 +5757,7 @@
           "position": 4,
           "product_id": 14790584631669,
           "created_at": "2024-10-30T15:31:54+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602680111477,
@@ -5776,7 +5776,7 @@
           "position": 5,
           "product_id": 14790584631669,
           "created_at": "2024-10-30T15:31:54+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602680144245,
@@ -5795,7 +5795,7 @@
           "position": 6,
           "product_id": 14790584631669,
           "created_at": "2024-10-30T15:31:54+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602680177013,
@@ -5814,7 +5814,7 @@
           "position": 7,
           "product_id": 14790584631669,
           "created_at": "2024-10-30T15:31:54+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53602680209781,
@@ -5833,7 +5833,7 @@
           "position": 8,
           "product_id": 14790584631669,
           "created_at": "2024-10-30T15:31:54+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -5895,7 +5895,7 @@
       "body_html": "<div>\n<p><meta charset=\"utf-8\">Introducing the Cotton Stripe Oversized Shirt. Made from a naturally airy, breathable Cotton fabric; the perfect lounge look for your rest days. Wear yours with the matching shorts or Cotton Pull on Pants.<br></p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ 100% Cotton </span><br><span>→ Oversized, relaxed fit with a dipped hem<br data-mce-fragment=\"1\">→ Clear button down style, with cuffed sleeves<br data-mce-fragment=\"1\">→ Blue branded tab on centre back<br data-mce-fragment=\"1\">→ Chest pocket on front left hand side</span><br></p>\n<p> </p>\n<p>Take good care of me:</p>\n</div>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>\n\n<div><br></div>",
       "published_at": "2026-11-27T10:34:13+00:00",
       "created_at": "2024-10-16T15:33:35+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Tops",
       "tags": [
@@ -5932,7 +5932,7 @@
           "position": 1,
           "product_id": 14681414107509,
           "created_at": "2024-10-16T15:33:36+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53585148543349,
@@ -5951,7 +5951,7 @@
           "position": 2,
           "product_id": 14681414107509,
           "created_at": "2024-10-16T15:33:36+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53585148576117,
@@ -5970,7 +5970,7 @@
           "position": 3,
           "product_id": 14681414107509,
           "created_at": "2024-10-16T15:33:36+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53585148608885,
@@ -5989,7 +5989,7 @@
           "position": 4,
           "product_id": 14681414107509,
           "created_at": "2024-10-16T15:33:36+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53585148641653,
@@ -6008,7 +6008,7 @@
           "position": 5,
           "product_id": 14681414107509,
           "created_at": "2024-10-16T15:33:36+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53585148674421,
@@ -6027,7 +6027,7 @@
           "position": 6,
           "product_id": 14681414107509,
           "created_at": "2024-10-16T15:33:36+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53585148707189,
@@ -6046,7 +6046,7 @@
           "position": 7,
           "product_id": 14681414107509,
           "created_at": "2024-10-16T15:33:36+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53585148739957,
@@ -6065,7 +6065,7 @@
           "position": 8,
           "product_id": 14681414107509,
           "created_at": "2024-10-16T15:33:36+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -6138,7 +6138,7 @@
       "body_html": "<div>\n<p>The Oversized Funnel Neck Sweatshirt is the perfect mixture of comfort and style. This Full Zip is perfect for keeping you cool after your fave gym class. Featuring an Oversized fit with dropped shoulders and a screen-printed logo on the chest. Made from 100% Organic Cotton.<br><br></p>\n<p class=\"p1\"><span>→ 1</span>00% Organic Cotton Loopback <br>→ Mid-weight <meta charset=\"utf-8\">220GSM<br>→ Full zip, with funnel neck<br><meta charset=\"utf-8\"><span>→ Oversized fit – dropped shoulders</span><br><span>→ Screen-printed logo on front left chest as worn</span></p>\n<p class=\"p1\"> </p>\n<p><span>How to care for your organic cotton sweats.</span></p>\n<p><span>Our new organic cotton is a natural fibre and should be washed with care:</span></p>\n<p><span>→ W<span class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\" dir=\"ltr\">ash cold, on a gentle setting - do not wash on a hot cycle as the natural fibres will warp and reduce in size</span></span><span><br></span><span>→ <span class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\" dir=\"ltr\">Avoid using fabric conditioner - it clogs the pores causing the fabric to lose their natural softness</span><br>→ Gently reshape when wet<br>→ L<span class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\" dir=\"ltr\">ay flat to dry &amp; make sure to remove from the washer promptly</span><br>→ Iron on a warm temp to remove any creases</span></p>\n<p> </p>\n</div>",
       "published_at": "2026-11-27T10:34:12+00:00",
       "created_at": "2024-10-02T09:35:06+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Sweatshirts",
       "tags": [
@@ -6175,7 +6175,7 @@
           "position": 1,
           "product_id": 14583632757109,
           "created_at": "2024-10-02T09:35:06+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53575287898485,
@@ -6194,7 +6194,7 @@
           "position": 2,
           "product_id": 14583632757109,
           "created_at": "2024-10-02T09:35:06+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53575287931253,
@@ -6213,7 +6213,7 @@
           "position": 3,
           "product_id": 14583632757109,
           "created_at": "2024-10-02T09:35:06+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53575287964021,
@@ -6232,7 +6232,7 @@
           "position": 4,
           "product_id": 14583632757109,
           "created_at": "2024-10-02T09:35:06+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53575287996789,
@@ -6251,7 +6251,7 @@
           "position": 5,
           "product_id": 14583632757109,
           "created_at": "2024-10-02T09:35:06+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53575288029557,
@@ -6270,7 +6270,7 @@
           "position": 6,
           "product_id": 14583632757109,
           "created_at": "2024-10-02T09:35:06+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 53575288062325,
@@ -6289,7 +6289,7 @@
           "position": 7,
           "product_id": 14583632757109,
           "created_at": "2024-10-02T09:35:06+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -6361,7 +6361,7 @@
       "body_html": "<div>\n<p>The Sportswear Oversized Full Zip Funnel Sweatshirt is the perfect mixture of comfort and style. This Full Zip is perfect for keeping you cool after your fave gym class. Featuring an Oversized fit with dropped shoulders and a screen-printed logo on the chest. Made from 100% Organic Cotton.<br><br></p>\n<p class=\"p1\"><span>→ 1</span>00% Organic Cotton Fleece-back <br>→ Mid-weight <meta charset=\"utf-8\">220GSM<br>→ Full zip, with funnel neck<br><meta charset=\"utf-8\"><span>→ Oversized fit – dropped shoulders</span><br><span>→ Dark Olive screen-printed logo on front left chest as worn</span></p>\n<p class=\"p1\"> </p>\n<p><span>How to care for your organic cotton sweats.</span></p>\n<p><span>Our new organic cotton is a natural fibre and should be washed with care:</span></p>\n<p><span>→ W<span class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\" dir=\"ltr\">ash cold, on a gentle setting - do not wash on a hot cycle as the natural fibres will warp and reduce in size</span></span><span><br></span><span>→ <span class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\" dir=\"ltr\">Avoid using fabric conditioner - it clogs the pores causing the fabric to lose their natural softness</span><br>→ Gently reshape when wet<br>→ L<span class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\" dir=\"ltr\">ay flat to dry &amp; make sure to remove from the washer promptly</span><br>→ Iron on a warm temp to remove any creases</span></p>\n<p> </p>\n</div>",
       "published_at": "2026-11-27T10:34:10+00:00",
       "created_at": "2024-02-22T10:35:07+00:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Sweatshirts",
       "tags": [
@@ -6399,7 +6399,7 @@
           "position": 1,
           "product_id": 7014378012774,
           "created_at": "2024-02-22T10:35:07+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 40769631617126,
@@ -6418,7 +6418,7 @@
           "position": 2,
           "product_id": 7014378012774,
           "created_at": "2024-02-22T10:35:07+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 40769631649894,
@@ -6437,7 +6437,7 @@
           "position": 3,
           "product_id": 7014378012774,
           "created_at": "2024-02-22T10:35:07+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 40769631682662,
@@ -6456,7 +6456,7 @@
           "position": 4,
           "product_id": 7014378012774,
           "created_at": "2024-02-22T10:35:07+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 40769631715430,
@@ -6475,7 +6475,7 @@
           "position": 5,
           "product_id": 7014378012774,
           "created_at": "2024-02-22T10:35:07+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 40769631748198,
@@ -6494,7 +6494,7 @@
           "position": 6,
           "product_id": 7014378012774,
           "created_at": "2024-02-22T10:35:07+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 40769631780966,
@@ -6513,7 +6513,7 @@
           "position": 7,
           "product_id": 7014378012774,
           "created_at": "2024-02-22T10:35:07+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -6596,7 +6596,7 @@
       "body_html": "<div>\n<div>Soft Basics have landed. Introducing our form-fitting Cotton stretch Short Sleeve Top. Made from soft Cotton fabric. This Top features a tonal back-neck logo embroidery.  Wear yours for chilled days or style it with Cotton pants or tailoring for an effortless look.</div>\n<div></div>\n<div><br></div>\n<div>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ 95% Cotton 5% <meta charset=\"utf-8\"> <span data-mce-fragment=\"1\">Elastane</span></span><span data-mce-fragment=\"1\"><br data-mce-fragment=\"1\"><span>→ Everyday cotton staple</span><br data-mce-fragment=\"1\"><span>→ Tonal back-neck logo embroidery</span></span></p>\n<p> </p>\n</div>\n<div><br></div>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>\n</div>",
       "published_at": "2026-11-27T10:34:08+00:00",
       "created_at": "2022-08-12T12:52:49+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Tops",
       "tags": [
@@ -6632,7 +6632,7 @@
           "position": 1,
           "product_id": 6772634157158,
           "created_at": "2022-08-12T12:52:49+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 39768963317862,
@@ -6651,7 +6651,7 @@
           "position": 2,
           "product_id": 6772634157158,
           "created_at": "2022-08-12T12:52:49+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 39768963350630,
@@ -6670,7 +6670,7 @@
           "position": 3,
           "product_id": 6772634157158,
           "created_at": "2022-08-12T12:52:49+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 39768963383398,
@@ -6689,7 +6689,7 @@
           "position": 4,
           "product_id": 6772634157158,
           "created_at": "2022-08-12T12:52:49+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 39768963416166,
@@ -6708,7 +6708,7 @@
           "position": 5,
           "product_id": 6772634157158,
           "created_at": "2022-08-12T12:52:49+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 39768963448934,
@@ -6727,7 +6727,7 @@
           "position": 6,
           "product_id": 6772634157158,
           "created_at": "2022-08-12T12:52:49+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 39768963481702,
@@ -6746,7 +6746,7 @@
           "position": 7,
           "product_id": 6772634157158,
           "created_at": "2022-08-12T12:52:49+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 39768963514470,
@@ -6765,7 +6765,7 @@
           "position": 8,
           "product_id": 6772634157158,
           "created_at": "2022-08-12T12:52:49+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -6860,7 +6860,7 @@
       "body_html": "<p><meta charset=\"utf-8\"><span>Our Oversized Sweatshirt is made from a lightweight organic cotton loop back fabric, perfect for the transitioning season. It has an oversized fit, dropped shoulders and a relaxed silhouette. Featuring a screen-printed graphic on the chest. Style yours with matching sweatpants or with leggings for a laid back look.</span></p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ 100% Organic Cotton<br><meta charset=\"utf-8\">→ Loopback - 420GSM</span><br><meta charset=\"utf-8\">→ Echo branding in Midnight Blue on chest left hand-side<br><meta charset=\"utf-8\">→ Washed tone<span><br></span></p>\n<p> </p>\n<p><span>How to care for your organic cotton sweats.</span></p>\n<p><span>Our new organic cotton is a natural fibre and should be washed with care:</span></p>\n<p><span>→ W<span class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\" dir=\"ltr\">ash cold, on a gentle setting - do not wash on a hot cycle as the natural fibres will warp and reduce in size</span></span><span><br></span><span>→ <span class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\" dir=\"ltr\">Avoid using fabric conditioner - it clogs the pores causing the fabric to lose their natural softness</span><br>→ Gently reshape when wet<br>→ L<span class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\" dir=\"ltr\">ay flat to dry &amp; make sure to remove from the washer promptly</span><br>→ Iron on a warm temp to remove any creases</span></p>",
       "published_at": "2026-11-27T10:17:10+00:00",
       "created_at": "2025-08-20T17:01:38+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Sweatshirts",
       "tags": [
@@ -6893,7 +6893,7 @@
           "position": 1,
           "product_id": 15299918070133,
           "created_at": "2025-08-20T17:01:38+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55815098663285,
@@ -6912,7 +6912,7 @@
           "position": 2,
           "product_id": 15299918070133,
           "created_at": "2025-08-20T17:01:38+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55815098696053,
@@ -6931,7 +6931,7 @@
           "position": 3,
           "product_id": 15299918070133,
           "created_at": "2025-08-20T17:01:38+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55815098728821,
@@ -6950,7 +6950,7 @@
           "position": 4,
           "product_id": 15299918070133,
           "created_at": "2025-08-20T17:01:38+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55815098761589,
@@ -6969,7 +6969,7 @@
           "position": 5,
           "product_id": 15299918070133,
           "created_at": "2025-08-20T17:01:38+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55815098794357,
@@ -6988,7 +6988,7 @@
           "position": 6,
           "product_id": 15299918070133,
           "created_at": "2025-08-20T17:01:38+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55815098827125,
@@ -7007,7 +7007,7 @@
           "position": 7,
           "product_id": 15299918070133,
           "created_at": "2025-08-20T17:01:38+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55815098859893,
@@ -7026,7 +7026,7 @@
           "position": 8,
           "product_id": 15299918070133,
           "created_at": "2025-08-20T17:01:38+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -7099,7 +7099,7 @@
       "body_html": "<p><meta charset=\"utf-8\"><span>Our Straight Leg Sweatpants are perfect for both lounging and running errands. They feature a flexible drawstring waistband for all-day comfort, a relaxed loose silhouette and screen-printed logo on the leg. A comfortable choice, you’ll find yourself reaching for them time and time again.</span></p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ 100% Organic Cotton<br><meta charset=\"utf-8\">→ Loopback - 420GSM</span><br><meta charset=\"utf-8\">→ Echo branding in Midnight Blue on left leg<br><meta charset=\"utf-8\">→ Washed tone<span></span></p>\n<p> </p>\n<p><span></span><span><span><meta charset=\"utf-8\">Length guide:<br>→ Regular – 78cm inseam. The original length.<br>→ Tall - 83cm inseam. Perfect for those 5'8+</span></span></p>\n<p> </p>\n<p><span>How to care for your organic cotton sweats.</span></p>\n<p><span>Our new organic cotton is a natural fibre and should be washed with care:</span></p>\n<p><span>→ W<span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">ash cold, on a gentle setting - do not wash on a hot cycle as the natural fibres will warp and reduce in size</span></span><span><br></span><span>→ <span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">Avoid using fabric conditioner - it clogs the pores causing the fabric to lose their natural softness</span><br>→ Gently reshape when wet<br>→ L<span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">ay flat to dry &amp; make sure to remove from the washer promptly</span><br>→ Iron on a warm temp to remove any creases</span></p>",
       "published_at": "2026-11-27T10:14:36+00:00",
       "created_at": "2025-10-22T12:32:37+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Sweatpants",
       "tags": [
@@ -7133,7 +7133,7 @@
           "position": 1,
           "product_id": 15567553790325,
           "created_at": "2025-10-22T12:32:37+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56139257741685,
@@ -7152,7 +7152,7 @@
           "position": 2,
           "product_id": 15567553790325,
           "created_at": "2025-10-22T12:32:37+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56139257774453,
@@ -7171,7 +7171,7 @@
           "position": 3,
           "product_id": 15567553790325,
           "created_at": "2025-10-22T12:32:37+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56139257807221,
@@ -7190,7 +7190,7 @@
           "position": 4,
           "product_id": 15567553790325,
           "created_at": "2025-10-22T12:32:37+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56139257839989,
@@ -7209,7 +7209,7 @@
           "position": 5,
           "product_id": 15567553790325,
           "created_at": "2025-10-22T12:32:37+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56139257872757,
@@ -7228,7 +7228,7 @@
           "position": 6,
           "product_id": 15567553790325,
           "created_at": "2025-10-22T12:32:37+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56139257905525,
@@ -7247,7 +7247,7 @@
           "position": 7,
           "product_id": 15567553790325,
           "created_at": "2025-10-22T12:32:37+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56139257938293,
@@ -7266,7 +7266,7 @@
           "position": 8,
           "product_id": 15567553790325,
           "created_at": "2025-10-22T12:32:37+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56139257971061,
@@ -7285,7 +7285,7 @@
           "position": 9,
           "product_id": 15567553790325,
           "created_at": "2025-10-22T12:32:37+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56139258003829,
@@ -7304,7 +7304,7 @@
           "position": 10,
           "product_id": 15567553790325,
           "created_at": "2025-10-22T12:32:37+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56139258036597,
@@ -7323,7 +7323,7 @@
           "position": 11,
           "product_id": 15567553790325,
           "created_at": "2025-10-22T12:32:37+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56139258069365,
@@ -7342,7 +7342,7 @@
           "position": 12,
           "product_id": 15567553790325,
           "created_at": "2025-10-22T12:32:37+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56139258102133,
@@ -7361,7 +7361,7 @@
           "position": 13,
           "product_id": 15567553790325,
           "created_at": "2025-10-22T12:32:37+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56139258134901,
@@ -7380,7 +7380,7 @@
           "position": 14,
           "product_id": 15567553790325,
           "created_at": "2025-10-22T12:32:37+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56139258167669,
@@ -7399,7 +7399,7 @@
           "position": 15,
           "product_id": 15567553790325,
           "created_at": "2025-10-22T12:32:37+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56139258200437,
@@ -7418,7 +7418,7 @@
           "position": 16,
           "product_id": 15567553790325,
           "created_at": "2025-10-22T12:32:37+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -7488,7 +7488,7 @@
       "body_html": "<div>\n<p>Our sweatpants are perfect for lounging or on the go, you’ll find yourself reaching for these sweatpants over and over again. These Sweatpants are cut from 100% Organic Cotton, with a flexible drawstring waistband for maximum comfort and features a screen printed logo.</p>\n<p> </p>\n<meta charset=\"utf-8\">\n<p><span>→ 100% Organic Cotton Fleece-back 420GSM <br>→ Loose fit - straight leg shape<br>→ External contrast drawstrings<br>→ Embroidered graphic on left leg<br></span></p>\n<p> </p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>\n<div><br></div>\n</div>",
       "published_at": "2026-11-27T10:07:59+00:00",
       "created_at": "2025-05-07T16:31:04+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Sweatpants",
       "tags": [
@@ -7522,7 +7522,7 @@
           "position": 1,
           "product_id": 15015435600245,
           "created_at": "2025-05-07T17:01:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55351996219765,
@@ -7541,7 +7541,7 @@
           "position": 2,
           "product_id": 15015435600245,
           "created_at": "2025-05-07T17:01:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55351996252533,
@@ -7560,7 +7560,7 @@
           "position": 3,
           "product_id": 15015435600245,
           "created_at": "2025-05-07T17:01:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55351996285301,
@@ -7579,7 +7579,7 @@
           "position": 4,
           "product_id": 15015435600245,
           "created_at": "2025-05-07T17:01:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55351996318069,
@@ -7598,7 +7598,7 @@
           "position": 5,
           "product_id": 15015435600245,
           "created_at": "2025-05-07T17:01:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55351996350837,
@@ -7617,7 +7617,7 @@
           "position": 6,
           "product_id": 15015435600245,
           "created_at": "2025-05-07T17:01:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55351996383605,
@@ -7636,7 +7636,7 @@
           "position": 7,
           "product_id": 15015435600245,
           "created_at": "2025-05-07T17:01:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55351996416373,
@@ -7655,7 +7655,7 @@
           "position": 8,
           "product_id": 15015435600245,
           "created_at": "2025-05-07T17:01:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55351996449141,
@@ -7674,7 +7674,7 @@
           "position": 9,
           "product_id": 15015435600245,
           "created_at": "2025-05-07T17:01:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55351996481909,
@@ -7693,7 +7693,7 @@
           "position": 10,
           "product_id": 15015435600245,
           "created_at": "2025-05-07T17:01:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55351996514677,
@@ -7712,7 +7712,7 @@
           "position": 11,
           "product_id": 15015435600245,
           "created_at": "2025-05-07T17:01:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55351996547445,
@@ -7731,7 +7731,7 @@
           "position": 12,
           "product_id": 15015435600245,
           "created_at": "2025-05-07T17:01:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55351996580213,
@@ -7750,7 +7750,7 @@
           "position": 13,
           "product_id": 15015435600245,
           "created_at": "2025-05-07T17:01:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55351996612981,
@@ -7769,7 +7769,7 @@
           "position": 14,
           "product_id": 15015435600245,
           "created_at": "2025-05-07T17:01:09+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -7871,7 +7871,7 @@
       "body_html": "<div>\n<h4 class=\"descriptionLeft\"><b class=\"productTitleInner\">Details</b></h4>\n<p><meta charset=\"utf-8\"><span>The Track Pants are an effortlessly cool addition to your wardrobe. Featuring an elasticated waistband, piping detail at the sides and an embroidered Adanola logo. These pants are a versatile staple. For a complete look, style yours with the matching jacket.</span></p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ 100% Nylon<br><meta charset=\"utf-8\">→ Track straight leg<br><meta charset=\"utf-8\">→ Elasticated waistband</span><br><meta charset=\"utf-8\">→ Marshmallow white embroidered logo on left leg<br><meta charset=\"utf-8\">→ Marshmallow white piping detail at the sides</p>\n<p> </p>\n<p><span></span><span><span data-mce-fragment=\"1\"><meta charset=\"utf-8\">Length guide:<br>→ Regular – 78cm inseam. The original length.<br>→ Tall - 83cm inseam. Perfect for those 5'8+</span></span></p>\n<p> </p>\n</div>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>",
       "published_at": "2026-11-27T09:59:20+00:00",
       "created_at": "2025-09-19T12:31:48+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Trousers",
       "tags": [
@@ -7904,7 +7904,7 @@
           "position": 1,
           "product_id": 15483129987445,
           "created_at": "2025-09-19T12:31:48+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55977226961269,
@@ -7923,7 +7923,7 @@
           "position": 2,
           "product_id": 15483129987445,
           "created_at": "2025-09-19T12:31:48+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55977226994037,
@@ -7942,7 +7942,7 @@
           "position": 3,
           "product_id": 15483129987445,
           "created_at": "2025-09-19T12:31:48+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55977227026805,
@@ -7961,7 +7961,7 @@
           "position": 4,
           "product_id": 15483129987445,
           "created_at": "2025-09-19T12:31:48+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55977227059573,
@@ -7980,7 +7980,7 @@
           "position": 5,
           "product_id": 15483129987445,
           "created_at": "2025-09-19T12:31:48+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55977227092341,
@@ -7999,7 +7999,7 @@
           "position": 6,
           "product_id": 15483129987445,
           "created_at": "2025-09-19T12:31:48+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55977227125109,
@@ -8018,7 +8018,7 @@
           "position": 7,
           "product_id": 15483129987445,
           "created_at": "2025-09-19T12:31:48+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55977227157877,
@@ -8037,7 +8037,7 @@
           "position": 8,
           "product_id": 15483129987445,
           "created_at": "2025-09-19T12:31:48+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55977227190645,
@@ -8056,7 +8056,7 @@
           "position": 9,
           "product_id": 15483129987445,
           "created_at": "2025-09-19T12:31:48+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55977227223413,
@@ -8075,7 +8075,7 @@
           "position": 10,
           "product_id": 15483129987445,
           "created_at": "2025-09-19T12:31:48+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55977227256181,
@@ -8094,7 +8094,7 @@
           "position": 11,
           "product_id": 15483129987445,
           "created_at": "2025-09-19T12:31:48+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55977227288949,
@@ -8113,7 +8113,7 @@
           "position": 12,
           "product_id": 15483129987445,
           "created_at": "2025-09-19T12:31:48+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55977227321717,
@@ -8132,7 +8132,7 @@
           "position": 13,
           "product_id": 15483129987445,
           "created_at": "2025-09-19T12:31:48+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55977227354485,
@@ -8151,7 +8151,7 @@
           "position": 14,
           "product_id": 15483129987445,
           "created_at": "2025-09-19T12:31:48+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55977227387253,
@@ -8170,7 +8170,7 @@
           "position": 15,
           "product_id": 15483129987445,
           "created_at": "2025-09-19T12:31:48+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 55977227420021,
@@ -8189,7 +8189,7 @@
           "position": 16,
           "product_id": 15483129987445,
           "created_at": "2025-09-19T12:31:48+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -8270,11 +8270,12 @@
       "body_html": "<p><meta charset=\"utf-8\"></p>\n<p><span>Our sweatpants are perfect for lounging or on the go, you’ll find yourself reaching for these sweatpants over and over again. These Sweatpants are cut from 100% organic cotton fleece-back fabric, with a flexible drawstring waistband for maximum comfort and features an applique patch logo on the front left leg. For a complete set, wear with your matching Sweatshirt. We recommend sizing up for an oversized fit.</span></p>\n<p> </p>\n<p><meta charset=\"utf-8\"><span>→ 100% Organic Cotton Fleece-back</span><br><span>→ 420GSM medium weight</span><br><span>→ Applique patch varsity logo </span><span> <br></span><span>→ Hidden inside drawstring</span><br><span>→ One back and two side pockets</span><br></p>\n<p> </p>\n<p>Take good care of me:<br>→ Wash inside out, on a gentle setting<br>→ Wash cold<br>→ Wash by hand if possible<br>→ Do not tumble dry or dry at high temperatures<br>→ Lay flat to dry<br>→ Reshape while damp<br>→ Do not overload washing machine<br>→ Ironing once dry will help regain softness of fabric<br></p>",
       "published_at": "2026-11-25T16:28:00+00:00",
       "created_at": "2026-02-19T17:34:12+00:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Sweatpants",
       "tags": [
         "1",
+        "bis-disable",
         "coffee bean",
         "cuffed pants",
         "graphic-ADA",
@@ -8305,7 +8306,7 @@
           "position": 1,
           "product_id": 15729835377013,
           "created_at": "2026-02-19T17:34:12+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56762714030453,
@@ -8324,7 +8325,7 @@
           "position": 2,
           "product_id": 15729835377013,
           "created_at": "2026-02-19T17:34:12+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56762714063221,
@@ -8343,7 +8344,7 @@
           "position": 3,
           "product_id": 15729835377013,
           "created_at": "2026-02-19T17:34:12+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56762714095989,
@@ -8362,7 +8363,7 @@
           "position": 4,
           "product_id": 15729835377013,
           "created_at": "2026-02-19T17:34:12+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56762714128757,
@@ -8381,7 +8382,7 @@
           "position": 5,
           "product_id": 15729835377013,
           "created_at": "2026-02-19T17:34:12+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56762714161525,
@@ -8400,7 +8401,7 @@
           "position": 6,
           "product_id": 15729835377013,
           "created_at": "2026-02-19T17:34:12+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56762714194293,
@@ -8419,7 +8420,7 @@
           "position": 7,
           "product_id": 15729835377013,
           "created_at": "2026-02-19T17:34:12+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56762714227061,
@@ -8438,7 +8439,7 @@
           "position": 8,
           "product_id": 15729835377013,
           "created_at": "2026-02-19T17:34:12+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56762714259829,
@@ -8450,14 +8451,14 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "50.00",
           "grams": 140,
           "compare_at_price": null,
           "position": 9,
           "product_id": 15729835377013,
           "created_at": "2026-02-19T17:34:12+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56762714292597,
@@ -8476,7 +8477,7 @@
           "position": 10,
           "product_id": 15729835377013,
           "created_at": "2026-02-19T17:34:12+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56762714325365,
@@ -8495,7 +8496,7 @@
           "position": 11,
           "product_id": 15729835377013,
           "created_at": "2026-02-19T17:34:12+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56762714358133,
@@ -8514,7 +8515,7 @@
           "position": 12,
           "product_id": 15729835377013,
           "created_at": "2026-02-19T17:34:12+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56762714390901,
@@ -8533,7 +8534,7 @@
           "position": 13,
           "product_id": 15729835377013,
           "created_at": "2026-02-19T17:34:12+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56762714423669,
@@ -8552,7 +8553,7 @@
           "position": 14,
           "product_id": 15729835377013,
           "created_at": "2026-02-19T17:34:12+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56762714456437,
@@ -8571,7 +8572,7 @@
           "position": 15,
           "product_id": 15729835377013,
           "created_at": "2026-02-19T17:34:12+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 56762714489205,
@@ -8590,7 +8591,7 @@
           "position": 16,
           "product_id": 15729835377013,
           "created_at": "2026-02-19T17:34:12+00:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -8671,7 +8672,7 @@
       "body_html": "<p>Introducing the Stripe Long Sleeve T-shirt. A timeless wardrobe staple, perfect for the colder season. Cut from a soft 100% Cotton fabric. Designed with a relaxed and finished with an embroidered logo, it’s made to be worn everyday, everywhere.</p>\n<p><br></p>\n<p><meta charset=\"utf-8\"><span>→ 100% Cotton<br><meta charset=\"utf-8\">→ Regular fit</span><br><meta charset=\"utf-8\">→ Soft hand-feel<br><meta charset=\"utf-8\">→ Embroidered logo on chest left hand-side<span><br></span></p>\n<p><br></p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>",
       "published_at": "2026-11-24T16:45:03+00:00",
       "created_at": "2026-08-27T12:02:22+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "T-shirt",
       "tags": [
@@ -8707,7 +8708,7 @@
           "position": 1,
           "product_id": 15973445304693,
           "created_at": "2026-08-27T12:02:22+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57527466918261,
@@ -8726,7 +8727,7 @@
           "position": 2,
           "product_id": 15973445304693,
           "created_at": "2026-08-27T12:02:22+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57527466951029,
@@ -8745,7 +8746,7 @@
           "position": 3,
           "product_id": 15973445304693,
           "created_at": "2026-08-27T12:02:22+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57527466983797,
@@ -8764,7 +8765,7 @@
           "position": 4,
           "product_id": 15973445304693,
           "created_at": "2026-08-27T12:02:22+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57527467016565,
@@ -8776,14 +8777,14 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "42.00",
           "grams": 130,
           "compare_at_price": null,
           "position": 5,
           "product_id": 15973445304693,
           "created_at": "2026-08-27T12:02:22+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57527467049333,
@@ -8802,7 +8803,7 @@
           "position": 6,
           "product_id": 15973445304693,
           "created_at": "2026-08-27T12:02:22+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57527467082101,
@@ -8821,7 +8822,7 @@
           "position": 7,
           "product_id": 15973445304693,
           "created_at": "2026-08-27T12:02:22+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57527467114869,
@@ -8840,7 +8841,7 @@
           "position": 8,
           "product_id": 15973445304693,
           "created_at": "2026-08-27T12:02:22+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -8913,7 +8914,7 @@
       "body_html": "<p>An easy everyday layer for the cooler months. The Mini Full Zip Fleece features a relaxed, oversized fit with dropped shoulders for a comfortable feel and plenty of room to move. Finished with a signature branded badge on the chest.</p>\n<p><br></p>\n<p><meta charset=\"utf-8\"><span>→ 100% Recycled Polyester<br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Full zip front</span><br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Tonal rubber badge<br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">2x side pockets<span><br></span></p>\n<p><br></p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>",
       "published_at": "2026-11-24T16:45:02+00:00",
       "created_at": "2026-07-10T15:37:26+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Kidswear",
       "tags": [
@@ -8945,7 +8946,7 @@
           "position": 1,
           "product_id": 15923887604085,
           "created_at": "2026-07-10T15:37:26+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349443813749,
@@ -8964,7 +8965,7 @@
           "position": 2,
           "product_id": 15923887604085,
           "created_at": "2026-07-10T15:37:26+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -9053,7 +9054,7 @@
       "body_html": "<p>The Mini Track Jacket is the perfect lightweight layer for everyday adventures. In a vintage red shade, it brings a fresh take on a timeless sporty style. Featuring a two-tone colour block design with contrasting panels and finished with an elasticated hem and adjustable toggles for a customisable fit, it’s a versatile layer they can throw on and go.</p>\n<p><br></p>\n<p><meta charset=\"utf-8\"><span><meta charset=\"utf-8\"></span></p>\n<p><span>→ Outer: 100% Recycled Polyamide<meta charset=\"utf-8\"> <br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Lining: 100% Polyester<br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Two tone panel</span><br><meta charset=\"utf-8\">→ Centre front zip<meta charset=\"utf-8\"><br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Adanola sport rubber badge on chest left hand side<br><meta charset=\"utf-8\"><span>→ Elasticated hem and adjustable toggles</span></p>\n<p><span><br></span></p>\n<p><br></p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>",
       "published_at": "2026-11-24T16:45:01+00:00",
       "created_at": "2026-07-10T15:37:16+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Kidswear",
       "tags": [
@@ -9086,7 +9087,7 @@
           "position": 1,
           "product_id": 15923887571317,
           "created_at": "2026-07-10T15:37:17+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349443748213,
@@ -9105,7 +9106,7 @@
           "position": 2,
           "product_id": 15923887571317,
           "created_at": "2026-07-10T15:37:17+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -9194,7 +9195,7 @@
       "body_html": "The Waffle Straight Leg Trousers are a comfortable choice. Made from a soft waffle fabric and features a draw string for adjustability and added comfort. Style yours with the matching top for a complete look. <p><br></p>\n<p><meta charset=\"utf-8\"><span>→ 95% Cotton, 5% Elastane<br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Straight leg fit</span><br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Tonal drawcords<br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Adanola woven label on left hand-side seam<br><meta charset=\"utf-8\"><span>→ 2x side pockets and back pocket<br><meta charset=\"utf-8\">→ Washed Coffee Bean colour<br></span></p>\n<p><br></p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>",
       "published_at": "2026-11-24T16:44:59+00:00",
       "created_at": "2026-07-10T15:35:00+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Trousers",
       "tags": [
@@ -9228,7 +9229,7 @@
           "position": 1,
           "product_id": 15923887243637,
           "created_at": "2026-07-10T15:35:00+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349441782133,
@@ -9247,7 +9248,7 @@
           "position": 2,
           "product_id": 15923887243637,
           "created_at": "2026-07-10T15:35:00+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349441814901,
@@ -9266,7 +9267,7 @@
           "position": 3,
           "product_id": 15923887243637,
           "created_at": "2026-07-10T15:35:00+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349441847669,
@@ -9285,7 +9286,7 @@
           "position": 4,
           "product_id": 15923887243637,
           "created_at": "2026-07-10T15:35:00+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349441880437,
@@ -9304,7 +9305,7 @@
           "position": 5,
           "product_id": 15923887243637,
           "created_at": "2026-07-10T15:35:00+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349441913205,
@@ -9323,7 +9324,7 @@
           "position": 6,
           "product_id": 15923887243637,
           "created_at": "2026-07-10T15:35:00+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349441945973,
@@ -9342,7 +9343,7 @@
           "position": 7,
           "product_id": 15923887243637,
           "created_at": "2026-07-10T15:35:00+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349441978741,
@@ -9361,7 +9362,7 @@
           "position": 8,
           "product_id": 15923887243637,
           "created_at": "2026-07-10T15:35:00+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349442011509,
@@ -9380,7 +9381,7 @@
           "position": 9,
           "product_id": 15923887243637,
           "created_at": "2026-07-10T15:35:00+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349442044277,
@@ -9399,7 +9400,7 @@
           "position": 10,
           "product_id": 15923887243637,
           "created_at": "2026-07-10T15:35:00+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349442077045,
@@ -9418,7 +9419,7 @@
           "position": 11,
           "product_id": 15923887243637,
           "created_at": "2026-07-10T15:35:00+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349442109813,
@@ -9437,7 +9438,7 @@
           "position": 12,
           "product_id": 15923887243637,
           "created_at": "2026-07-10T15:35:00+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349442142581,
@@ -9456,7 +9457,7 @@
           "position": 13,
           "product_id": 15923887243637,
           "created_at": "2026-07-10T15:35:00+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349442175349,
@@ -9475,7 +9476,7 @@
           "position": 14,
           "product_id": 15923887243637,
           "created_at": "2026-07-10T15:35:00+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349442208117,
@@ -9494,7 +9495,7 @@
           "position": 15,
           "product_id": 15923887243637,
           "created_at": "2026-07-10T15:35:00+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349442240885,
@@ -9513,7 +9514,7 @@
           "position": 16,
           "product_id": 15923887243637,
           "created_at": "2026-07-10T15:35:00+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -9605,7 +9606,7 @@
       "body_html": "<p>A standout piece for the season ahead, the Track Jacket is designed to be the perfect layering piece over your everyday uniform. Available in a vintage red shade, it brings a fresh take on a timeless silhouette. Featuring a two-tone colour block design with a contrasting panel, this new style combines a nostalgic sports club aesthetic with a flattering fit. Designed with an elasticated hem and adjustable toggles to gently cinch in at the natural waist, creating a more defined shape without compromising on an effortless, relaxed feel.</p>\n<p><br></p>\n<p><meta charset=\"utf-8\"><span><meta charset=\"utf-8\">→ Outer: 100% Recycled Polyamide<meta charset=\"utf-8\"> <br><meta charset=\"utf-8\"> <meta charset=\"utf-8\">→ <meta charset=\"utf-8\"> <meta charset=\"utf-8\">Lining: 100% Polyester<br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Two tone panel</span><br><meta charset=\"utf-8\">→ Poppers and centre front zip<meta charset=\"utf-8\"><br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Adanola sport rubber badge on chest left hand side<br><meta charset=\"utf-8\"><span>→ Elasticated hem and adjustable toggles<br></span></p>\n<p><br></p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>",
       "published_at": "2026-11-24T16:44:58+00:00",
       "created_at": "2026-07-10T15:34:51+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Jackets",
       "tags": [
@@ -9639,7 +9640,7 @@
           "position": 1,
           "product_id": 15923887210869,
           "created_at": "2026-07-10T15:34:51+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349441519989,
@@ -9658,7 +9659,7 @@
           "position": 2,
           "product_id": 15923887210869,
           "created_at": "2026-07-10T15:34:51+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349441552757,
@@ -9677,7 +9678,7 @@
           "position": 3,
           "product_id": 15923887210869,
           "created_at": "2026-07-10T15:34:51+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349441585525,
@@ -9696,7 +9697,7 @@
           "position": 4,
           "product_id": 15923887210869,
           "created_at": "2026-07-10T15:34:51+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349441618293,
@@ -9715,7 +9716,7 @@
           "position": 5,
           "product_id": 15923887210869,
           "created_at": "2026-07-10T15:34:51+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349441651061,
@@ -9734,7 +9735,7 @@
           "position": 6,
           "product_id": 15923887210869,
           "created_at": "2026-07-10T15:34:51+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349441683829,
@@ -9753,7 +9754,7 @@
           "position": 7,
           "product_id": 15923887210869,
           "created_at": "2026-07-10T15:34:51+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349441716597,
@@ -9772,7 +9773,7 @@
           "position": 8,
           "product_id": 15923887210869,
           "created_at": "2026-07-10T15:34:51+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -9845,7 +9846,7 @@
       "body_html": "<p>This season’s must-have layer, designed for cool mornings and effortless styling. Cut to a boxy, oversized silhouette, it features a quarter-zip funnel neck and adjustable internal hem toggles for a customisable cropped fit. Finished with branding on the chest.</p>\n<p><br></p>\n<p><meta charset=\"utf-8\"><span>→ 100% Polyester<br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Oversized fit</span><br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Elasticated hem with adjustable toggles<br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Adanola sport rubber badge on chest left hand-side<br><meta charset=\"utf-8\"><span>→ Quarter-zip neck<meta charset=\"utf-8\"> <br><meta charset=\"utf-8\">→ 2x zip up side pockets<br></span></p>\n<p><br></p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>",
       "published_at": "2026-11-24T16:44:57+00:00",
       "created_at": "2026-07-10T15:33:19+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Jackets",
       "tags": [
@@ -9873,14 +9874,14 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "65.00",
           "grams": 110,
           "compare_at_price": null,
           "position": 1,
           "product_id": 15923886948725,
           "created_at": "2026-07-10T15:33:19+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349439848821,
@@ -9899,7 +9900,7 @@
           "position": 2,
           "product_id": 15923886948725,
           "created_at": "2026-07-10T15:33:19+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349439881589,
@@ -9918,7 +9919,7 @@
           "position": 3,
           "product_id": 15923886948725,
           "created_at": "2026-07-10T15:33:19+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349439914357,
@@ -9937,7 +9938,7 @@
           "position": 4,
           "product_id": 15923886948725,
           "created_at": "2026-07-10T15:33:19+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349439947125,
@@ -9956,7 +9957,7 @@
           "position": 5,
           "product_id": 15923886948725,
           "created_at": "2026-07-10T15:33:19+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349439979893,
@@ -9968,14 +9969,14 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "65.00",
           "grams": 160,
           "compare_at_price": null,
           "position": 6,
           "product_id": 15923886948725,
           "created_at": "2026-07-10T15:33:19+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349440012661,
@@ -9994,7 +9995,7 @@
           "position": 7,
           "product_id": 15923886948725,
           "created_at": "2026-07-10T15:33:19+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57349440045429,
@@ -10013,7 +10014,7 @@
           "position": 8,
           "product_id": 15923886948725,
           "created_at": "2026-07-10T15:33:19+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -10086,7 +10087,7 @@
       "body_html": "<p><meta charset=\"utf-8\"></p>\n<p>The Knit Rugby Top is the perfect layering piece for the new season. Designed with a relaxed fit, it features dropped shoulders, a button-up neckline and embroidered branding on the chest. Easy to style and made for everyday wear.</p>\n<p><br></p>\n<p><meta charset=\"utf-8\"><span>→ 50% Wool, 50% Cotton<br><meta charset=\"utf-8\">→ Buttons on collar and stripe detail</span><br><meta charset=\"utf-8\">→ Coffee bean branding on chest left hand-side</p>\n<p><br></p>\n<p>Take good care of me:</p>\n<p>→ Wash cold, and by hand<br>→ Do not tumble dry or dry at high temperatures<br>→ Lay flat to dry<br>→ Reshape while damp<br>→ Ironing once dry will help regain softness of fabric</p>",
       "published_at": "2026-11-24T16:44:53+00:00",
       "created_at": "2026-07-08T15:04:36+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Knit Tops",
       "tags": [
@@ -10122,7 +10123,7 @@
           "position": 1,
           "product_id": 15922888999285,
           "created_at": "2026-07-08T15:04:36+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57345140818293,
@@ -10141,7 +10142,7 @@
           "position": 2,
           "product_id": 15922888999285,
           "created_at": "2026-07-08T15:04:36+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57345140851061,
@@ -10160,7 +10161,7 @@
           "position": 3,
           "product_id": 15922888999285,
           "created_at": "2026-07-08T15:04:36+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57345140883829,
@@ -10179,7 +10180,7 @@
           "position": 4,
           "product_id": 15922888999285,
           "created_at": "2026-07-08T15:04:36+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57345140916597,
@@ -10198,7 +10199,7 @@
           "position": 5,
           "product_id": 15922888999285,
           "created_at": "2026-07-08T15:04:36+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57345140949365,
@@ -10217,7 +10218,7 @@
           "position": 6,
           "product_id": 15922888999285,
           "created_at": "2026-07-08T15:04:36+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57345140982133,
@@ -10236,7 +10237,7 @@
           "position": 7,
           "product_id": 15922888999285,
           "created_at": "2026-07-08T15:04:36+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57345141014901,
@@ -10255,7 +10256,7 @@
           "position": 8,
           "product_id": 15922888999285,
           "created_at": "2026-07-08T15:04:36+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -10328,7 +10329,7 @@
       "body_html": "<p>Now your mini can match. Meet the Mini Pocket Fleece. An easy everyday layer for the cooler months. It features a relaxed, oversized fit with dropped shoulders for a comfortable feel and plenty of room to move. Finished with a signature branded badge on the chest.</p>\n<p><br></p>\n<p><meta charset=\"utf-8\"><span>→ Outer: 100% Recycled Polyester<br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Lining: 97% Polyester, 3% Elastane</span><span><br><meta charset=\"utf-8\">→ Branded rubber badge on chest pocket<br><meta charset=\"utf-8\">→ Zip on pockets<br></span></p>\n<p><br></p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>",
       "published_at": "2026-11-24T16:44:50+00:00",
       "created_at": "2026-06-04T11:02:20+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Kidswear",
       "tags": [
@@ -10361,7 +10362,7 @@
           "position": 1,
           "product_id": 15894608281973,
           "created_at": "2026-06-04T11:02:20+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57249671709045,
@@ -10380,7 +10381,7 @@
           "position": 2,
           "product_id": 15894608281973,
           "created_at": "2026-06-04T11:02:20+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -10458,7 +10459,7 @@
       "body_html": "<p>Your pilates wardrobe just got better. The Wrap Top is the perfect layering piece over your favourite activewear set. Crafted from a Merino Wool blend, it features a tie waist so you can adjust the fit and finished with a subtle embroidered 'A' detail on the sleeve.</p>\n<p><br></p>\n<p><meta charset=\"utf-8\"><span>→ 80% Merino Wool, 20% Nylon<br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Self fabric ties to adjust at waist</span><br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Subtle 'A' embroidered on sleeve<span><br></span></p>\n<p><br></p>\n<p>Take good care of me:</p>\n<p>→ Wash cold, and by hand<br>→ Do not tumble dry or dry at high temperatures<br>→ Lay flat to dry<br>→ Reshape while damp<br>→ Ironing once dry will help regain softness of fabric</p>",
       "published_at": "2026-11-24T16:44:49+00:00",
       "created_at": "2026-06-04T09:31:34+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Knit Tops",
       "tags": [
@@ -10491,7 +10492,7 @@
           "position": 1,
           "product_id": 15894483763573,
           "created_at": "2026-06-04T09:31:34+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57249483063669,
@@ -10510,7 +10511,7 @@
           "position": 2,
           "product_id": 15894483763573,
           "created_at": "2026-06-04T09:31:34+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57249483096437,
@@ -10529,7 +10530,7 @@
           "position": 3,
           "product_id": 15894483763573,
           "created_at": "2026-06-04T09:31:34+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57249483129205,
@@ -10548,7 +10549,7 @@
           "position": 4,
           "product_id": 15894483763573,
           "created_at": "2026-06-04T09:31:34+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57249483161973,
@@ -10567,7 +10568,7 @@
           "position": 5,
           "product_id": 15894483763573,
           "created_at": "2026-06-04T09:31:34+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57249483194741,
@@ -10586,7 +10587,7 @@
           "position": 6,
           "product_id": 15894483763573,
           "created_at": "2026-06-04T09:31:34+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57249483227509,
@@ -10605,7 +10606,7 @@
           "position": 7,
           "product_id": 15894483763573,
           "created_at": "2026-06-04T09:31:34+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57249483260277,
@@ -10624,7 +10625,7 @@
           "position": 8,
           "product_id": 15894483763573,
           "created_at": "2026-06-04T09:31:34+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -10708,7 +10709,7 @@
       "body_html": "<p><meta charset=\"utf-8\"></p>\n<p>The Relaxed Funnel Neck Sweatshirt is the perfect mixture of comfort and style. This Quarter Zip is perfect for the outdoors, keeping you cool after your fave gym class. Featuring a relaxed fit with dropped shoulders and an <meta charset=\"utf-8\">a<meta charset=\"utf-8\"><span>pplique</span> varsity logo on the chest. Made from 100% Organic Cotton.<br><br></p>\n<p class=\"p1\"><span>→ 1</span>00% Organic Cotton<br><meta charset=\"utf-8\"><span>→ </span>Fleeceback - 420GSM<br>→ <meta charset=\"utf-8\"><span>Half</span><span> Zip Funnel Neck</span><br>→ Contrast a<meta charset=\"utf-8\"><span>pplique varsity logo</span><span> on front centre chest</span><br><meta charset=\"utf-8\"><span>→ Relaxed fit – dropped shoulders</span><br><span>→ 2X2 Rib at cuff &amp; hem</span></p>\n<p><br></p>\n<p><span>How to care for your organic cotton sweats.</span></p>\n<p><span>Our new organic cotton is a natural fibre and should be washed with care:</span></p>\n<p><span>→ W<span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">ash cold, on a gentle setting - do not wash on a hot cycle as the natural fibres will warp and reduce in size</span></span><span><br></span><span>→ <span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">Avoid using fabric conditioner - it clogs the pores causing the fabric to lose their natural softness</span><br>→ Gently reshape when wet<br>→ L<span dir=\"ltr\" class=\"ui-provider ec bdk bdl bdm bdn bdo bdp bdq bdr bds bdt bdu bdv bdw bdx bdy bdz bea beb bec bed bee bef beg beh bei bej bek bel bem ben beo bep beq ber\">ay flat to dry &amp; make sure to remove from the washer promptly</span><br>→ Iron on a warm temp to remove any creases</span></p>",
       "published_at": "2026-11-24T16:44:48+00:00",
       "created_at": "2026-05-18T09:32:33+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Sweatshirts",
       "tags": [
@@ -10743,7 +10744,7 @@
           "position": 1,
           "product_id": 15878791004533,
           "created_at": "2026-05-18T09:32:33+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57202572067189,
@@ -10762,7 +10763,7 @@
           "position": 2,
           "product_id": 15878791004533,
           "created_at": "2026-05-18T09:32:33+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57202572099957,
@@ -10781,7 +10782,7 @@
           "position": 3,
           "product_id": 15878791004533,
           "created_at": "2026-05-18T09:32:33+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57202572132725,
@@ -10800,7 +10801,7 @@
           "position": 4,
           "product_id": 15878791004533,
           "created_at": "2026-05-18T09:32:33+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57202572165493,
@@ -10819,7 +10820,7 @@
           "position": 5,
           "product_id": 15878791004533,
           "created_at": "2026-05-18T09:32:33+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57202572198261,
@@ -10831,14 +10832,14 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "55.00",
           "grams": 140,
           "compare_at_price": null,
           "position": 6,
           "product_id": 15878791004533,
           "created_at": "2026-05-18T09:32:33+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57202572231029,
@@ -10857,7 +10858,7 @@
           "position": 7,
           "product_id": 15878791004533,
           "created_at": "2026-05-18T09:32:33+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57202572263797,
@@ -10876,7 +10877,7 @@
           "position": 8,
           "product_id": 15878791004533,
           "created_at": "2026-05-18T09:32:33+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -10938,7 +10939,7 @@
       "body_html": "<p><meta charset=\"utf-8\"></p>\n<p>Our classic socks, now in mini. Featuring a bold branded logo, these everyday essentials come in a pack of three pairs in Coffee Bean. Designed for comfort and easy everyday wear, they’re perfect for pairing with their favourite outfits.</p>\n<p><br></p>\n<p><meta charset=\"utf-8\"><span>→ <meta charset=\"utf-8\">80% Organic Cotton, 15% Polyester, 5% Elastane<br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Adanola branding</span><span><br></span></p>\n<p><br></p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>",
       "published_at": "2026-11-24T16:44:47+00:00",
       "created_at": "2026-05-13T15:02:28+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Kidswear",
       "tags": [
@@ -10971,7 +10972,7 @@
           "position": 1,
           "product_id": 15874399043957,
           "created_at": "2026-05-13T15:02:28+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57177917751669,
@@ -10990,7 +10991,7 @@
           "position": 2,
           "product_id": 15874399043957,
           "created_at": "2026-05-13T15:02:28+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -11046,7 +11047,7 @@
       "body_html": "<p><meta charset=\"utf-8\"></p>\n<p>Our classic socks, now in mini. Featuring a bold branded logo, these everyday essentials come in a pack of three pairs in White. Designed for comfort and easy everyday wear, they’re perfect for pairing with their favourite outfits.</p>\n<p><br></p>\n<p><meta charset=\"utf-8\"><span>→ 80% Organic Cotton, 15% Polyester, 5% Elastane<br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Adanola branding<meta charset=\"utf-8\"></span><span><br></span></p>\n<p><br></p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>",
       "published_at": "2026-11-24T16:44:45+00:00",
       "created_at": "2026-05-13T15:01:27+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Kidswear",
       "tags": [
@@ -11079,7 +11080,7 @@
           "position": 1,
           "product_id": 15874397929845,
           "created_at": "2026-05-13T15:01:27+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57177915588981,
@@ -11098,7 +11099,7 @@
           "position": 2,
           "product_id": 15874397929845,
           "created_at": "2026-05-13T15:01:27+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -11165,7 +11166,7 @@
       "body_html": "<p>Introducing the Knit Zip Up Funnel Sweatshirt. A comfortable choice this season. It has a relaxed fit with an adjustable tie at the hem to cinch in the waist. Finished with embroidered branding on the chest.</p>\n<p><br></p>\n<p><meta charset=\"utf-8\"><span>→ 50% Cotton, 50% Wool<br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Funnel neck design</span><br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Quarter-zip neck<br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Adjustable tie at hem<br><meta charset=\"utf-8\"><span>→ <meta charset=\"utf-8\">Marshmallow White branding on chest left hand-side<br></span></p>\n<p><br></p>\n<p>Take good care of me:</p>\n<p>→ Wash cold, and by hand<br>→ Do not tumble dry or dry at high temperatures<br>→ Lay flat to dry<br>→ Reshape while damp<br>→ Ironing once dry will help regain softness of fabric</p>",
       "published_at": "2026-11-24T16:44:44+00:00",
       "created_at": "2026-05-13T14:31:35+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Knit Tops",
       "tags": [
@@ -11201,7 +11202,7 @@
           "position": 1,
           "product_id": 15874364080501,
           "created_at": "2026-05-13T14:31:35+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57177852477813,
@@ -11220,7 +11221,7 @@
           "position": 2,
           "product_id": 15874364080501,
           "created_at": "2026-05-13T14:31:35+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57177852510581,
@@ -11239,7 +11240,7 @@
           "position": 3,
           "product_id": 15874364080501,
           "created_at": "2026-05-13T14:31:35+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57177852543349,
@@ -11258,7 +11259,7 @@
           "position": 4,
           "product_id": 15874364080501,
           "created_at": "2026-05-13T14:31:35+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57177852576117,
@@ -11277,7 +11278,7 @@
           "position": 5,
           "product_id": 15874364080501,
           "created_at": "2026-05-13T14:31:35+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57177852608885,
@@ -11296,7 +11297,7 @@
           "position": 6,
           "product_id": 15874364080501,
           "created_at": "2026-05-13T14:31:35+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57177852641653,
@@ -11315,7 +11316,7 @@
           "position": 7,
           "product_id": 15874364080501,
           "created_at": "2026-05-13T14:31:35+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57177852674421,
@@ -11334,7 +11335,7 @@
           "position": 8,
           "product_id": 15874364080501,
           "created_at": "2026-05-13T14:31:35+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -11407,7 +11408,7 @@
       "body_html": "<p><meta charset=\"utf-8\"></p>\n<p>Refresh your socks drawer with our Sports Stripe Socks. Designed for every day. Style with your favourite Adanola set to complete the look.</p>\n<p> </p>\n<p>→<span> </span>80% <span>Organic Cotton,</span> 15% Polyester, 5% Elastane<br>→<span> </span>13cm from heel to top<br>→<span> Ivy Green k</span>nitted Adanola logo with stripe detail<br></p>\n<p><br></p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>",
       "published_at": "2026-11-24T16:44:43+00:00",
       "created_at": "2026-05-06T15:01:52+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Accessories",
       "tags": [
@@ -11440,7 +11441,7 @@
           "position": 1,
           "product_id": 15866330120565,
           "created_at": "2026-05-06T15:01:52+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -11506,7 +11507,7 @@
       "body_html": "<p>Introducing the Brushed Checked Pyjamas, now available in mini. Thoughtfully designed for slower moments, this set is crafted from 100% cotton for everyday comfort. Featuring straight-leg trousers with an elasticated waistband and finished with subtle embroidered branding. Pair with the matching Dressing Gown for a cosy, coordinated look.</p>\n<p><br></p>\n<p><meta charset=\"utf-8\"><span><meta charset=\"utf-8\">→ 100% Cotton<br><meta charset=\"utf-8\">→ Relaxed fit with elasticated waistband and straight leg pants<br><meta charset=\"utf-8\">→ Soft brushed cotton material<br><meta charset=\"utf-8\">→ Embroidered branding on back left leg<br><meta charset=\"utf-8\">→ Button-up front and collared long sleeve top</span></p>\n<p><br></p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>",
       "published_at": "2026-11-24T16:44:42+00:00",
       "created_at": "2026-04-29T10:02:20+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Kidswear",
       "tags": [
@@ -11538,7 +11539,7 @@
           "position": 1,
           "product_id": 15861220540789,
           "created_at": "2026-04-29T10:02:20+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         },
         {
           "id": 57111424041333,
@@ -11557,7 +11558,7 @@
           "position": 2,
           "product_id": 15861220540789,
           "created_at": "2026-04-29T10:02:20+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -11657,7 +11658,7 @@
       "body_html": "<p><meta charset=\"utf-8\">Meet your new hair hero. The Claw Clip is designed for all-day hold and effortless style. The perfect accessory to top off your look.</p>\n<p><br></p>\n<p><meta charset=\"utf-8\"><span>→ 85% Acetate, 10% Plastic, 5% Metal<br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Small debossed branding at centre</span><br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Tortoiseshell design<br></p>\n<p><br></p>\n<p>Take good care of me:</p>\n<p>→ Wash by hand only<br></p>",
       "published_at": "2026-11-24T16:44:40+00:00",
       "created_at": "2026-04-27T12:33:56+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Accessories",
       "tags": [
@@ -11690,7 +11691,7 @@
           "position": 1,
           "product_id": 15860120977781,
           "created_at": "2026-04-27T12:33:56+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
@@ -11756,7 +11757,7 @@
       "body_html": "<p>Meet your new everyday bag. It’s designed to carry all your daily essentials with ease. Featuring a contrast front pocket, bungee cords to adjust the shape and finishes with signature reflective branding on the front.</p>\n<p><br></p>\n<p><meta charset=\"utf-8\"><span>→ Main: 100% Polyamide<br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Lining: 100% Polyester<br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Front pocket</span><br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Reflective brand logo<br><meta charset=\"utf-8\">→ <meta charset=\"utf-8\">Cross body back strap<br><meta charset=\"utf-8\">→ Speckled bungee cords<br><meta charset=\"utf-8\"><span>→ Adjustable draw cord closure</span><span><br></span></p>\n<p><br></p>\n<p>Take good care of me:</p>\n<p>→ Wash inside out<br>→ Wash on a gentle setting<br>→ Wash on low temperature, no more than 30 degrees<br>→ Wash by hand if possible<br>→ Do not tumble dry<br>→ Do not overload washing machine</p>",
       "published_at": "2026-11-24T16:44:38+00:00",
       "created_at": "2026-04-27T12:33:16+01:00",
-      "updated_at": "2026-11-30T11:01:56+00:00",
+      "updated_at": "2026-12-01T18:41:06+00:00",
       "vendor": "Adanola",
       "product_type": "Accessories",
       "tags": [
@@ -11787,7 +11788,7 @@
           "position": 1,
           "product_id": 15860120486261,
           "created_at": "2026-04-27T12:33:16+01:00",
-          "updated_at": "2026-11-30T11:01:56+00:00"
+          "updated_at": "2026-12-01T18:41:06+00:00"
         }
       ],
       "images": [
