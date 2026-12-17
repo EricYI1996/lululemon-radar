@@ -1,8 +1,808 @@
 {
-  "fetchedAt": "2026-12-16T13:10:17.241768+00:00",
+  "fetchedAt": "2026-12-17T08:02:08.319426+00:00",
   "source": "https://dfyne.com/products.json?limit=50",
   "count": 50,
   "products": [
+    {
+      "id": 8241352835165,
+      "title": "Origin Halter Bra",
+      "handle": "dfyne-origin-dark-green-sports-bras-260464",
+      "body_html": "<p>Origin Collection</p>",
+      "published_at": "2026-12-16T15:59:02+00:00",
+      "created_at": "2026-09-18T09:51:03+01:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
+      "vendor": "Ivy",
+      "product_type": "Sports Bras",
+      "tags": [
+        "_label_NEW",
+        "Green",
+        "Ivy",
+        "JMR::Origin Halter Bra",
+        "New Releases",
+        "Origin",
+        "restock recent",
+        "SAPG::Origin Halter Bra::Ivy",
+        "Sports Bras",
+        "Womens",
+        "Womenswear"
+      ],
+      "variants": [
+        {
+          "id": 45071743451229,
+          "title": "XXS",
+          "option1": "XXS",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-101-12",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 70,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 8241352835165,
+          "created_at": "2026-09-18T09:51:03+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        },
+        {
+          "id": 45071743483997,
+          "title": "XS",
+          "option1": "XS",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-101-13",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 75,
+          "compare_at_price": null,
+          "position": 2,
+          "product_id": 8241352835165,
+          "created_at": "2026-09-18T09:51:03+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        },
+        {
+          "id": 45071743516765,
+          "title": "S",
+          "option1": "S",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-101-14",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 80,
+          "compare_at_price": null,
+          "position": 3,
+          "product_id": 8241352835165,
+          "created_at": "2026-09-18T09:51:03+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        },
+        {
+          "id": 45071743549533,
+          "title": "M",
+          "option1": "M",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-101-15",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 85,
+          "compare_at_price": null,
+          "position": 4,
+          "product_id": 8241352835165,
+          "created_at": "2026-09-18T09:51:03+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        },
+        {
+          "id": 45071743582301,
+          "title": "L",
+          "option1": "L",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-101-16",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 90,
+          "compare_at_price": null,
+          "position": 5,
+          "product_id": 8241352835165,
+          "created_at": "2026-09-18T09:51:03+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        },
+        {
+          "id": 45071743615069,
+          "title": "XL",
+          "option1": "XL",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-101-17",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 95,
+          "compare_at_price": null,
+          "position": 6,
+          "product_id": 8241352835165,
+          "created_at": "2026-09-18T09:51:03+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 44209045700701,
+          "created_at": "2026-12-15T17:23:35+00:00",
+          "position": 1,
+          "updated_at": "2026-12-15T17:23:36+00:00",
+          "product_id": 8241352835165,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/ORIGIN_HALTER_BRA_IVY__IMG_4296.jpg?v=1797355416",
+          "width": 2000,
+          "height": 2000
+        },
+        {
+          "id": 44209045635165,
+          "created_at": "2026-12-15T17:23:35+00:00",
+          "position": 2,
+          "updated_at": "2026-12-15T17:23:36+00:00",
+          "product_id": 8241352835165,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/ORIGIN_HALTER_BRA_IVY__IMG_4322.jpg?v=1797355416",
+          "width": 2000,
+          "height": 2000
+        },
+        {
+          "id": 44209045667933,
+          "created_at": "2026-12-15T17:23:35+00:00",
+          "position": 3,
+          "updated_at": "2026-12-15T17:23:36+00:00",
+          "product_id": 8241352835165,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/ORIGIN_HALTER_BRA_IVY__IMG_4335.jpg?v=1797355416",
+          "width": 2000,
+          "height": 2000
+        },
+        {
+          "id": 44209045733469,
+          "created_at": "2026-12-15T17:23:35+00:00",
+          "position": 4,
+          "updated_at": "2026-12-15T17:23:36+00:00",
+          "product_id": 8241352835165,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/ORIGIN_HALTER_BRA_IVY__ORIGIN_HALTER_BRA_IMG_4341-Edit.jpg?v=1797355416",
+          "width": 2000,
+          "height": 2000
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "XXS",
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8241352769629,
+      "title": "Origin Halter Bra",
+      "handle": "dfyne-origin-red-sports-bras-260464",
+      "body_html": "<p>Origin Collection</p>",
+      "published_at": "2026-12-16T15:59:02+00:00",
+      "created_at": "2026-09-18T09:51:01+01:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
+      "vendor": "Burgundy",
+      "product_type": "Sports Bras",
+      "tags": [
+        "_label_NEW",
+        "Burgundy",
+        "JMR::Origin Halter Bra",
+        "New Releases",
+        "Origin",
+        "Red",
+        "restock recent",
+        "SAPG::Origin Halter Bra::Burgundy",
+        "Sports Bras",
+        "Womens",
+        "Womenswear"
+      ],
+      "variants": [
+        {
+          "id": 45071743058013,
+          "title": "XXS",
+          "option1": "XXS",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-8-12",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 70,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 8241352769629,
+          "created_at": "2026-09-18T09:51:02+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        },
+        {
+          "id": 45071743090781,
+          "title": "XS",
+          "option1": "XS",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-8-13",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 75,
+          "compare_at_price": null,
+          "position": 2,
+          "product_id": 8241352769629,
+          "created_at": "2026-09-18T09:51:02+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        },
+        {
+          "id": 45071743123549,
+          "title": "S",
+          "option1": "S",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-8-14",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 80,
+          "compare_at_price": null,
+          "position": 3,
+          "product_id": 8241352769629,
+          "created_at": "2026-09-18T09:51:02+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        },
+        {
+          "id": 45071743156317,
+          "title": "M",
+          "option1": "M",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-8-15",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 85,
+          "compare_at_price": null,
+          "position": 4,
+          "product_id": 8241352769629,
+          "created_at": "2026-09-18T09:51:02+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        },
+        {
+          "id": 45071743189085,
+          "title": "L",
+          "option1": "L",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-8-16",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 90,
+          "compare_at_price": null,
+          "position": 5,
+          "product_id": 8241352769629,
+          "created_at": "2026-09-18T09:51:02+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        },
+        {
+          "id": 45071743221853,
+          "title": "XL",
+          "option1": "XL",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-8-17",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 95,
+          "compare_at_price": null,
+          "position": 6,
+          "product_id": 8241352769629,
+          "created_at": "2026-09-18T09:51:02+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 44208969646173,
+          "created_at": "2026-12-15T17:19:57+00:00",
+          "position": 1,
+          "updated_at": "2026-12-15T17:19:57+00:00",
+          "product_id": 8241352769629,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/ORIGIN_HALTER_BRA_BURGUNDY__IMG_4143.jpg?v=1797355197",
+          "width": 2000,
+          "height": 2000
+        },
+        {
+          "id": 44208969613405,
+          "created_at": "2026-12-15T17:19:57+00:00",
+          "position": 2,
+          "updated_at": "2026-12-15T17:19:57+00:00",
+          "product_id": 8241352769629,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/ORIGIN_HALTER_BRA_BURGUNDY__IMG_4176.jpg?v=1797355197",
+          "width": 2000,
+          "height": 2000
+        },
+        {
+          "id": 44208969711709,
+          "created_at": "2026-12-15T17:19:57+00:00",
+          "position": 3,
+          "updated_at": "2026-12-15T17:19:57+00:00",
+          "product_id": 8241352769629,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/ORIGIN_HALTER_BRA_BURGUNDY__IMG_4187.jpg?v=1797355197",
+          "width": 2000,
+          "height": 2000
+        },
+        {
+          "id": 44208969678941,
+          "created_at": "2026-12-15T17:19:57+00:00",
+          "position": 4,
+          "updated_at": "2026-12-15T17:19:57+00:00",
+          "product_id": 8241352769629,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/ORIGIN_HALTER_BRA_BURGUNDY__IMG_4191.jpg?v=1797355197",
+          "width": 2000,
+          "height": 2000
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "XXS",
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8241352736861,
+      "title": "Origin Halter Bra",
+      "handle": "dfyne-origin-dark-purple-sports-bras-260464",
+      "body_html": "<p>Origin Collection</p>",
+      "published_at": "2026-12-16T15:59:02+00:00",
+      "created_at": "2026-09-18T09:51:01+01:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
+      "vendor": "Blackberry",
+      "product_type": "Sports Bras",
+      "tags": [
+        "_label_NEW",
+        "Blackberry",
+        "JMR::Origin Halter Bra",
+        "New Releases",
+        "Origin",
+        "Purple",
+        "restock recent",
+        "SAPG::Origin Halter Bra::Blackberry",
+        "Sports Bras",
+        "Womens",
+        "Womenswear"
+      ],
+      "variants": [
+        {
+          "id": 45071742861405,
+          "title": "XXS",
+          "option1": "XXS",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-190-12",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 70,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 8241352736861,
+          "created_at": "2026-09-18T09:51:01+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        },
+        {
+          "id": 45071742894173,
+          "title": "XS",
+          "option1": "XS",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-190-13",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 75,
+          "compare_at_price": null,
+          "position": 2,
+          "product_id": 8241352736861,
+          "created_at": "2026-09-18T09:51:01+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        },
+        {
+          "id": 45071742926941,
+          "title": "S",
+          "option1": "S",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-190-14",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 80,
+          "compare_at_price": null,
+          "position": 3,
+          "product_id": 8241352736861,
+          "created_at": "2026-09-18T09:51:01+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        },
+        {
+          "id": 45071742959709,
+          "title": "M",
+          "option1": "M",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-190-15",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 85,
+          "compare_at_price": null,
+          "position": 4,
+          "product_id": 8241352736861,
+          "created_at": "2026-09-18T09:51:01+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        },
+        {
+          "id": 45071742992477,
+          "title": "L",
+          "option1": "L",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-190-16",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 90,
+          "compare_at_price": null,
+          "position": 5,
+          "product_id": 8241352736861,
+          "created_at": "2026-09-18T09:51:01+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        },
+        {
+          "id": 45071743025245,
+          "title": "XL",
+          "option1": "XL",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-190-17",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 95,
+          "compare_at_price": null,
+          "position": 6,
+          "product_id": 8241352736861,
+          "created_at": "2026-09-18T09:51:01+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 44208939073629,
+          "created_at": "2026-12-15T17:18:31+00:00",
+          "position": 1,
+          "updated_at": "2026-12-15T17:18:31+00:00",
+          "product_id": 8241352736861,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/ORIGIN_HALTER_BRA_BLACKBERRY__IMG_4285.jpg?v=1797355111",
+          "width": 2000,
+          "height": 2000
+        },
+        {
+          "id": 44208939139165,
+          "created_at": "2026-12-15T17:18:31+00:00",
+          "position": 2,
+          "updated_at": "2026-12-15T17:18:32+00:00",
+          "product_id": 8241352736861,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/ORIGIN_HALTER_BRA_BLACKBERRY__IMG_4272.jpg?v=1797355112",
+          "width": 2000,
+          "height": 2000
+        },
+        {
+          "id": 44208939106397,
+          "created_at": "2026-12-15T17:18:31+00:00",
+          "position": 3,
+          "updated_at": "2026-12-15T17:18:31+00:00",
+          "product_id": 8241352736861,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/ORIGIN_HALTER_BRA_BLACKBERRY__IMG_4279.jpg?v=1797355111",
+          "width": 2000,
+          "height": 2000
+        },
+        {
+          "id": 44208939040861,
+          "created_at": "2026-12-15T17:18:31+00:00",
+          "position": 4,
+          "updated_at": "2026-12-15T17:18:31+00:00",
+          "product_id": 8241352736861,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/ORIGIN_HALTER_BRA_BLACKBERRY__IMG_4290.jpg?v=1797355111",
+          "width": 2000,
+          "height": 2000
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "XXS",
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8241352802397,
+      "title": "Origin Halter Bra",
+      "handle": "dfyne-origin-dark-grey-sports-bras-260464",
+      "body_html": "<p>Origin Collection</p>",
+      "published_at": "2026-12-16T15:59:01+00:00",
+      "created_at": "2026-09-18T09:51:02+01:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
+      "vendor": "Ash",
+      "product_type": "Sports Bras",
+      "tags": [
+        "_label_NEW",
+        "Ash",
+        "Grey",
+        "JMR::Origin Halter Bra",
+        "New Releases",
+        "Origin",
+        "restock recent",
+        "SAPG::Origin Halter Bra::Ash",
+        "Sports Bras",
+        "Womens",
+        "Womenswear"
+      ],
+      "variants": [
+        {
+          "id": 45071743254621,
+          "title": "XXS",
+          "option1": "XXS",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-160-12",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 70,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 8241352802397,
+          "created_at": "2026-09-18T09:51:02+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        },
+        {
+          "id": 45071743287389,
+          "title": "XS",
+          "option1": "XS",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-160-13",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 75,
+          "compare_at_price": null,
+          "position": 2,
+          "product_id": 8241352802397,
+          "created_at": "2026-09-18T09:51:02+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        },
+        {
+          "id": 45071743320157,
+          "title": "S",
+          "option1": "S",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-160-14",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 80,
+          "compare_at_price": null,
+          "position": 3,
+          "product_id": 8241352802397,
+          "created_at": "2026-09-18T09:51:02+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        },
+        {
+          "id": 45071743352925,
+          "title": "M",
+          "option1": "M",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-160-15",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 85,
+          "compare_at_price": null,
+          "position": 4,
+          "product_id": 8241352802397,
+          "created_at": "2026-09-18T09:51:02+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        },
+        {
+          "id": 45071743385693,
+          "title": "L",
+          "option1": "L",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-160-16",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 90,
+          "compare_at_price": null,
+          "position": 5,
+          "product_id": 8241352802397,
+          "created_at": "2026-09-18T09:51:02+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        },
+        {
+          "id": 45071743418461,
+          "title": "XL",
+          "option1": "XL",
+          "option2": null,
+          "option3": null,
+          "sku": "1-260464-18-7-160-17",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "47.50",
+          "grams": 95,
+          "compare_at_price": null,
+          "position": 6,
+          "product_id": 8241352802397,
+          "created_at": "2026-09-18T09:51:02+01:00",
+          "updated_at": "2026-12-17T08:02:08+00:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 44208994156637,
+          "created_at": "2026-12-15T17:20:52+00:00",
+          "position": 1,
+          "updated_at": "2026-12-15T17:20:53+00:00",
+          "product_id": 8241352802397,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/ORIGIN_HALTER_BRA_ASH__ORIGIN_HALTER_BRA-3-Edit.jpg?v=1797355253",
+          "width": 2000,
+          "height": 2000
+        },
+        {
+          "id": 44208994254941,
+          "created_at": "2026-12-15T17:20:52+00:00",
+          "position": 2,
+          "updated_at": "2026-12-15T17:20:53+00:00",
+          "product_id": 8241352802397,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/ORIGIN_HALTER_BRA_ASH__ORIGIN_HALTER_BRA-38-Edit.jpg?v=1797355253",
+          "width": 2000,
+          "height": 2000
+        },
+        {
+          "id": 44208994189405,
+          "created_at": "2026-12-15T17:20:52+00:00",
+          "position": 3,
+          "updated_at": "2026-12-15T17:20:53+00:00",
+          "product_id": 8241352802397,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/ORIGIN_HALTER_BRA_ASH__ORIGIN_HALTER_BRA-49-Edit.jpg?v=1797355253",
+          "width": 2000,
+          "height": 2000
+        },
+        {
+          "id": 44208994222173,
+          "created_at": "2026-12-15T17:20:52+00:00",
+          "position": 4,
+          "updated_at": "2026-12-15T17:20:53+00:00",
+          "product_id": 8241352802397,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/ORIGIN_HALTER_BRA_ASH__ORIGIN_HALTER_BRA-60-Edit.jpg?v=1797355253",
+          "width": 2000,
+          "height": 2000
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "XXS",
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
     {
       "id": 8008905916509,
       "title": "Recharge Graphic Hoodie",
@@ -10,7 +810,7 @@
       "body_html": "<p>Recharge Collection</p>",
       "published_at": "2026-12-01T00:05:00+00:00",
       "created_at": "2025-11-17T13:05:00+00:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Crimson",
       "product_type": "Hoodies",
       "tags": [
@@ -46,7 +846,7 @@
           "position": 1,
           "product_id": 8008905916509,
           "created_at": "2025-11-17T13:05:00+00:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 43806749261917,
@@ -65,7 +865,7 @@
           "position": 2,
           "product_id": 8008905916509,
           "created_at": "2025-11-17T13:05:00+00:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 43806749294685,
@@ -84,7 +884,7 @@
           "position": 3,
           "product_id": 8008905916509,
           "created_at": "2025-11-17T13:05:00+00:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 43806749327453,
@@ -103,7 +903,7 @@
           "position": 4,
           "product_id": 8008905916509,
           "created_at": "2025-11-17T13:05:00+00:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 43806749360221,
@@ -122,7 +922,7 @@
           "position": 5,
           "product_id": 8008905916509,
           "created_at": "2025-11-17T13:05:00+00:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -203,7 +1003,7 @@
       "body_html": "<p>Underwear Collection</p>",
       "published_at": "2026-12-01T00:03:52+00:00",
       "created_at": "2025-11-25T10:08:55+00:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Crimson",
       "product_type": "Underwear",
       "tags": [
@@ -237,7 +1037,7 @@
           "position": 1,
           "product_id": 8012540903517,
           "created_at": "2025-11-25T10:08:55+00:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 43826019467357,
@@ -256,7 +1056,7 @@
           "position": 2,
           "product_id": 8012540903517,
           "created_at": "2025-11-25T10:08:55+00:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 43826019500125,
@@ -275,7 +1075,7 @@
           "position": 3,
           "product_id": 8012540903517,
           "created_at": "2025-11-25T10:08:55+00:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 43826019532893,
@@ -294,7 +1094,7 @@
           "position": 4,
           "product_id": 8012540903517,
           "created_at": "2025-11-25T10:08:55+00:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 43826019565661,
@@ -313,7 +1113,7 @@
           "position": 5,
           "product_id": 8012540903517,
           "created_at": "2025-11-25T10:08:55+00:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -372,7 +1172,7 @@
       "body_html": "<p>Underwear Collection</p>",
       "published_at": "2026-11-30T23:59:21+00:00",
       "created_at": "2026-09-11T10:22:27+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Midnight Black | Optic White",
       "product_type": "Underwear",
       "tags": [
@@ -406,7 +1206,7 @@
           "position": 1,
           "product_id": 8233607790685,
           "created_at": "2026-09-11T10:22:27+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45042510528605,
@@ -425,7 +1225,7 @@
           "position": 2,
           "product_id": 8233607790685,
           "created_at": "2026-09-11T10:22:27+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45042510561373,
@@ -444,7 +1244,7 @@
           "position": 3,
           "product_id": 8233607790685,
           "created_at": "2026-09-11T10:22:27+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45042510594141,
@@ -463,7 +1263,7 @@
           "position": 4,
           "product_id": 8233607790685,
           "created_at": "2026-09-11T10:22:27+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45042510626909,
@@ -482,7 +1282,7 @@
           "position": 5,
           "product_id": 8233607790685,
           "created_at": "2026-09-11T10:22:27+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -530,7 +1330,7 @@
       "body_html": "<p>Stealth Collection</p>",
       "published_at": "2026-11-30T23:59:20+00:00",
       "created_at": "2026-09-10T10:11:27+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Graphite",
       "product_type": "T-Shirts",
       "tags": [
@@ -564,7 +1364,7 @@
           "position": 1,
           "product_id": 8232479096925,
           "created_at": "2026-09-10T10:11:27+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032454684765,
@@ -583,7 +1383,7 @@
           "position": 2,
           "product_id": 8232479096925,
           "created_at": "2026-09-10T10:11:27+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032454717533,
@@ -602,7 +1402,7 @@
           "position": 3,
           "product_id": 8232479096925,
           "created_at": "2026-09-10T10:11:27+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032454750301,
@@ -621,7 +1421,7 @@
           "position": 4,
           "product_id": 8232479096925,
           "created_at": "2026-09-10T10:11:27+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032454783069,
@@ -640,7 +1440,7 @@
           "position": 5,
           "product_id": 8232479096925,
           "created_at": "2026-09-10T10:11:27+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -710,7 +1510,7 @@
       "body_html": "<p>Stealth Collection</p>",
       "published_at": "2026-11-30T23:59:20+00:00",
       "created_at": "2026-09-10T10:11:25+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Midnight Black",
       "product_type": "T-Shirts",
       "tags": [
@@ -744,7 +1544,7 @@
           "position": 1,
           "product_id": 8232479031389,
           "created_at": "2026-09-10T10:11:25+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032454488157,
@@ -763,7 +1563,7 @@
           "position": 2,
           "product_id": 8232479031389,
           "created_at": "2026-09-10T10:11:25+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032454520925,
@@ -782,7 +1582,7 @@
           "position": 3,
           "product_id": 8232479031389,
           "created_at": "2026-09-10T10:11:25+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032454553693,
@@ -801,7 +1601,7 @@
           "position": 4,
           "product_id": 8232479031389,
           "created_at": "2026-09-10T10:11:25+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032454586461,
@@ -820,7 +1620,7 @@
           "position": 5,
           "product_id": 8232479031389,
           "created_at": "2026-09-10T10:11:25+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -890,7 +1690,7 @@
       "body_html": "<p>Unbound  Collection</p>",
       "published_at": "2026-11-30T23:59:19+00:00",
       "created_at": "2026-09-10T10:34:07+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Optic White",
       "product_type": "Tops",
       "tags": [
@@ -900,6 +1700,7 @@
         "Menswear",
         "New Releases",
         "Optic White",
+        "restock recent",
         "SAPG::Unbound Training T-Shirt::Optic White",
         "Unbound",
         "White"
@@ -922,7 +1723,7 @@
           "position": 1,
           "product_id": 8232501346397,
           "created_at": "2026-09-10T10:34:07+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032481849437,
@@ -941,7 +1742,7 @@
           "position": 2,
           "product_id": 8232501346397,
           "created_at": "2026-09-10T10:34:07+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032481882205,
@@ -960,7 +1761,7 @@
           "position": 3,
           "product_id": 8232501346397,
           "created_at": "2026-09-10T10:34:07+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032481914973,
@@ -979,7 +1780,7 @@
           "position": 4,
           "product_id": 8232501346397,
           "created_at": "2026-09-10T10:34:07+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032481947741,
@@ -998,7 +1799,7 @@
           "position": 5,
           "product_id": 8232501346397,
           "created_at": "2026-09-10T10:34:07+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -1068,7 +1869,7 @@
       "body_html": "<p>Stealth Collection</p>",
       "published_at": "2026-11-30T23:59:19+00:00",
       "created_at": "2026-09-10T10:11:28+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Midnight Black",
       "product_type": "T-Shirts",
       "tags": [
@@ -1102,7 +1903,7 @@
           "position": 1,
           "product_id": 8232479129693,
           "created_at": "2026-09-10T10:11:29+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032454848605,
@@ -1121,7 +1922,7 @@
           "position": 2,
           "product_id": 8232479129693,
           "created_at": "2026-09-10T10:11:29+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032454881373,
@@ -1140,7 +1941,7 @@
           "position": 3,
           "product_id": 8232479129693,
           "created_at": "2026-09-10T10:11:29+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032454914141,
@@ -1159,7 +1960,7 @@
           "position": 4,
           "product_id": 8232479129693,
           "created_at": "2026-09-10T10:11:29+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032454946909,
@@ -1178,7 +1979,7 @@
           "position": 5,
           "product_id": 8232479129693,
           "created_at": "2026-09-10T10:11:29+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -1248,7 +2049,7 @@
       "body_html": "<p>Unbound  Collection</p>",
       "published_at": "2026-11-30T23:59:18+00:00",
       "created_at": "2026-09-10T10:34:08+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Optic White",
       "product_type": "Tops",
       "tags": [
@@ -1285,7 +2086,7 @@
           "position": 1,
           "product_id": 8232501411933,
           "created_at": "2026-09-10T10:34:09+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032482013277,
@@ -1304,7 +2105,7 @@
           "position": 2,
           "product_id": 8232501411933,
           "created_at": "2026-09-10T10:34:09+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032482046045,
@@ -1323,7 +2124,7 @@
           "position": 3,
           "product_id": 8232501411933,
           "created_at": "2026-09-10T10:34:09+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032482078813,
@@ -1342,7 +2143,7 @@
           "position": 4,
           "product_id": 8232501411933,
           "created_at": "2026-09-10T10:34:09+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032482111581,
@@ -1361,7 +2162,7 @@
           "position": 5,
           "product_id": 8232501411933,
           "created_at": "2026-09-10T10:34:09+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -1431,7 +2232,7 @@
       "body_html": "<p>Stealth Collection</p>",
       "published_at": "2026-11-30T23:59:18+00:00",
       "created_at": "2026-09-10T10:11:30+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Graphite",
       "product_type": "T-Shirts",
       "tags": [
@@ -1465,7 +2266,7 @@
           "position": 1,
           "product_id": 8232479162461,
           "created_at": "2026-09-10T10:11:30+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032455012445,
@@ -1484,7 +2285,7 @@
           "position": 2,
           "product_id": 8232479162461,
           "created_at": "2026-09-10T10:11:30+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032455045213,
@@ -1503,7 +2304,7 @@
           "position": 3,
           "product_id": 8232479162461,
           "created_at": "2026-09-10T10:11:30+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032455077981,
@@ -1522,7 +2323,7 @@
           "position": 4,
           "product_id": 8232479162461,
           "created_at": "2026-09-10T10:11:30+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032455110749,
@@ -1541,7 +2342,7 @@
           "position": 5,
           "product_id": 8232479162461,
           "created_at": "2026-09-10T10:11:30+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -1611,7 +2412,7 @@
       "body_html": "<p>Unbound  Collection</p>",
       "published_at": "2026-11-30T23:59:17+00:00",
       "created_at": "2026-09-10T10:34:10+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Storm",
       "product_type": "Shorts",
       "tags": [
@@ -1644,7 +2445,7 @@
           "position": 1,
           "product_id": 8232501510237,
           "created_at": "2026-09-10T10:34:10+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032482177117,
@@ -1663,7 +2464,7 @@
           "position": 2,
           "product_id": 8232501510237,
           "created_at": "2026-09-10T10:34:10+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032482209885,
@@ -1682,7 +2483,7 @@
           "position": 3,
           "product_id": 8232501510237,
           "created_at": "2026-09-10T10:34:10+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032482242653,
@@ -1701,7 +2502,7 @@
           "position": 4,
           "product_id": 8232501510237,
           "created_at": "2026-09-10T10:34:10+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45032482275421,
@@ -1720,7 +2521,7 @@
           "position": 5,
           "product_id": 8232501510237,
           "created_at": "2026-09-10T10:34:10+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -1790,7 +2591,7 @@
       "body_html": "<p>Recharge Collection</p>",
       "published_at": "2026-11-30T23:59:17+00:00",
       "created_at": "2026-09-09T11:55:09+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Midnight Black",
       "product_type": "T-Shirts",
       "tags": [
@@ -1824,7 +2625,7 @@
           "position": 1,
           "product_id": 8231845658717,
           "created_at": "2026-09-09T11:55:09+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028342923357,
@@ -1843,7 +2644,7 @@
           "position": 2,
           "product_id": 8231845658717,
           "created_at": "2026-09-09T11:55:09+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028342956125,
@@ -1862,7 +2663,7 @@
           "position": 3,
           "product_id": 8231845658717,
           "created_at": "2026-09-09T11:55:09+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028342988893,
@@ -1881,7 +2682,7 @@
           "position": 4,
           "product_id": 8231845658717,
           "created_at": "2026-09-09T11:55:09+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343021661,
@@ -1900,7 +2701,7 @@
           "position": 5,
           "product_id": 8231845658717,
           "created_at": "2026-09-09T11:55:09+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -1959,7 +2760,7 @@
       "body_html": "<p>Recharge Collection</p>",
       "published_at": "2026-11-30T23:59:16+00:00",
       "created_at": "2026-09-09T11:55:12+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Midnight Black",
       "product_type": "T-Shirts",
       "tags": [
@@ -1993,7 +2794,7 @@
           "position": 1,
           "product_id": 8231845757021,
           "created_at": "2026-09-09T11:55:12+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343414877,
@@ -2012,7 +2813,7 @@
           "position": 2,
           "product_id": 8231845757021,
           "created_at": "2026-09-09T11:55:12+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343447645,
@@ -2031,7 +2832,7 @@
           "position": 3,
           "product_id": 8231845757021,
           "created_at": "2026-09-09T11:55:12+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343480413,
@@ -2050,7 +2851,7 @@
           "position": 4,
           "product_id": 8231845757021,
           "created_at": "2026-09-09T11:55:12+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343513181,
@@ -2069,7 +2870,7 @@
           "position": 5,
           "product_id": 8231845757021,
           "created_at": "2026-09-09T11:55:12+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -2128,7 +2929,7 @@
       "body_html": "<p>Recharge Collection</p>",
       "published_at": "2026-11-30T23:59:16+00:00",
       "created_at": "2026-09-09T11:55:11+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Off White",
       "product_type": "T-Shirts",
       "tags": [
@@ -2162,7 +2963,7 @@
           "position": 1,
           "product_id": 8231845691485,
           "created_at": "2026-09-09T11:55:11+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343087197,
@@ -2181,7 +2982,7 @@
           "position": 2,
           "product_id": 8231845691485,
           "created_at": "2026-09-09T11:55:11+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343119965,
@@ -2200,7 +3001,7 @@
           "position": 3,
           "product_id": 8231845691485,
           "created_at": "2026-09-09T11:55:11+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343152733,
@@ -2219,7 +3020,7 @@
           "position": 4,
           "product_id": 8231845691485,
           "created_at": "2026-09-09T11:55:11+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343185501,
@@ -2238,7 +3039,7 @@
           "position": 5,
           "product_id": 8231845691485,
           "created_at": "2026-09-09T11:55:11+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -2297,7 +3098,7 @@
       "body_html": "<p>Recharge Collection</p>",
       "published_at": "2026-11-30T23:59:15+00:00",
       "created_at": "2026-09-09T11:55:13+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Off White",
       "product_type": "T-Shirts",
       "tags": [
@@ -2331,7 +3132,7 @@
           "position": 1,
           "product_id": 8231845855325,
           "created_at": "2026-09-09T11:55:13+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343644253,
@@ -2350,7 +3151,7 @@
           "position": 2,
           "product_id": 8231845855325,
           "created_at": "2026-09-09T11:55:13+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343677021,
@@ -2369,7 +3170,7 @@
           "position": 3,
           "product_id": 8231845855325,
           "created_at": "2026-09-09T11:55:13+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343709789,
@@ -2388,7 +3189,7 @@
           "position": 4,
           "product_id": 8231845855325,
           "created_at": "2026-09-09T11:55:13+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343742557,
@@ -2407,7 +3208,7 @@
           "position": 5,
           "product_id": 8231845855325,
           "created_at": "2026-09-09T11:55:13+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -2466,7 +3267,7 @@
       "body_html": "<p>Recharge Collection</p>",
       "published_at": "2026-11-30T23:59:15+00:00",
       "created_at": "2026-09-09T11:55:11+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Pacific Blue",
       "product_type": "T-Shirts",
       "tags": [
@@ -2500,7 +3301,7 @@
           "position": 1,
           "product_id": 8231845724253,
           "created_at": "2026-09-09T11:55:11+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343251037,
@@ -2519,7 +3320,7 @@
           "position": 2,
           "product_id": 8231845724253,
           "created_at": "2026-09-09T11:55:11+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343283805,
@@ -2538,7 +3339,7 @@
           "position": 3,
           "product_id": 8231845724253,
           "created_at": "2026-09-09T11:55:11+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343316573,
@@ -2557,7 +3358,7 @@
           "position": 4,
           "product_id": 8231845724253,
           "created_at": "2026-09-09T11:55:11+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343349341,
@@ -2576,7 +3377,7 @@
           "position": 5,
           "product_id": 8231845724253,
           "created_at": "2026-09-09T11:55:11+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -2646,7 +3447,7 @@
       "body_html": "<p>Recharge Collection</p>",
       "published_at": "2026-11-30T23:59:14+00:00",
       "created_at": "2026-09-09T13:05:12+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Charcoal",
       "product_type": "Joggers",
       "tags": [
@@ -2660,6 +3461,7 @@
         "Menswear",
         "New Releases",
         "Recharge",
+        "restock recent",
         "SAPG::Recharge Cropped Wide Leg Jogger::Charcoal"
       ],
       "variants": [
@@ -2680,7 +3482,7 @@
           "position": 1,
           "product_id": 8231867777117,
           "created_at": "2026-09-09T13:05:12+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028397842525,
@@ -2699,7 +3501,7 @@
           "position": 2,
           "product_id": 8231867777117,
           "created_at": "2026-09-09T13:05:12+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028397875293,
@@ -2718,7 +3520,7 @@
           "position": 3,
           "product_id": 8231867777117,
           "created_at": "2026-09-09T13:05:12+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028397908061,
@@ -2737,7 +3539,7 @@
           "position": 4,
           "product_id": 8231867777117,
           "created_at": "2026-09-09T13:05:12+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028397940829,
@@ -2756,7 +3558,7 @@
           "position": 5,
           "product_id": 8231867777117,
           "created_at": "2026-09-09T13:05:12+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -2815,7 +3617,7 @@
       "body_html": "<p>Recharge Collection</p>",
       "published_at": "2026-11-30T23:59:14+00:00",
       "created_at": "2026-09-09T11:55:13+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Pacific Blue",
       "product_type": "T-Shirts",
       "tags": [
@@ -2849,7 +3651,7 @@
           "position": 1,
           "product_id": 8231845888093,
           "created_at": "2026-09-09T11:55:13+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343873629,
@@ -2868,7 +3670,7 @@
           "position": 2,
           "product_id": 8231845888093,
           "created_at": "2026-09-09T11:55:13+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343906397,
@@ -2887,7 +3689,7 @@
           "position": 3,
           "product_id": 8231845888093,
           "created_at": "2026-09-09T11:55:13+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343939165,
@@ -2906,7 +3708,7 @@
           "position": 4,
           "product_id": 8231845888093,
           "created_at": "2026-09-09T11:55:13+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028343971933,
@@ -2925,7 +3727,7 @@
           "position": 5,
           "product_id": 8231845888093,
           "created_at": "2026-09-09T11:55:13+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -2984,7 +3786,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-11-30T23:59:13+00:00",
       "created_at": "2026-09-09T13:16:45+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Crimson",
       "product_type": "Tops",
       "tags": [
@@ -3018,7 +3820,7 @@
           "position": 1,
           "product_id": 8231869382749,
           "created_at": "2026-09-09T13:16:45+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402200669,
@@ -3037,7 +3839,7 @@
           "position": 2,
           "product_id": 8231869382749,
           "created_at": "2026-09-09T13:16:45+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402233437,
@@ -3056,7 +3858,7 @@
           "position": 3,
           "product_id": 8231869382749,
           "created_at": "2026-09-09T13:16:45+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402266205,
@@ -3075,7 +3877,7 @@
           "position": 4,
           "product_id": 8231869382749,
           "created_at": "2026-09-09T13:16:45+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402298973,
@@ -3094,7 +3896,7 @@
           "position": 5,
           "product_id": 8231869382749,
           "created_at": "2026-09-09T13:16:45+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402331741,
@@ -3113,7 +3915,7 @@
           "position": 6,
           "product_id": 8231869382749,
           "created_at": "2026-09-09T13:16:45+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -3173,7 +3975,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-11-30T23:59:13+00:00",
       "created_at": "2026-09-09T13:16:44+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Ivory",
       "product_type": "Sports Bras",
       "tags": [
@@ -3206,7 +4008,7 @@
           "position": 1,
           "product_id": 8231869349981,
           "created_at": "2026-09-09T13:16:44+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402004061,
@@ -3225,7 +4027,7 @@
           "position": 2,
           "product_id": 8231869349981,
           "created_at": "2026-09-09T13:16:44+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402036829,
@@ -3244,7 +4046,7 @@
           "position": 3,
           "product_id": 8231869349981,
           "created_at": "2026-09-09T13:16:44+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402069597,
@@ -3263,7 +4065,7 @@
           "position": 4,
           "product_id": 8231869349981,
           "created_at": "2026-09-09T13:16:44+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402102365,
@@ -3282,7 +4084,7 @@
           "position": 5,
           "product_id": 8231869349981,
           "created_at": "2026-09-09T13:16:44+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402135133,
@@ -3301,7 +4103,7 @@
           "position": 6,
           "product_id": 8231869349981,
           "created_at": "2026-09-09T13:16:44+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -3361,7 +4163,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-11-30T23:59:13+00:00",
       "created_at": "2026-09-09T13:16:43+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Crimson",
       "product_type": "Sports Bras",
       "tags": [
@@ -3394,7 +4196,7 @@
           "position": 1,
           "product_id": 8231869317213,
           "created_at": "2026-09-09T13:16:43+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028401807453,
@@ -3413,7 +4215,7 @@
           "position": 2,
           "product_id": 8231869317213,
           "created_at": "2026-09-09T13:16:43+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028401840221,
@@ -3432,7 +4234,7 @@
           "position": 3,
           "product_id": 8231869317213,
           "created_at": "2026-09-09T13:16:43+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028401872989,
@@ -3444,14 +4246,14 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "47.50",
           "grams": 85,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231869317213,
           "created_at": "2026-09-09T13:16:43+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028401905757,
@@ -3470,7 +4272,7 @@
           "position": 5,
           "product_id": 8231869317213,
           "created_at": "2026-09-09T13:16:43+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028401938525,
@@ -3489,7 +4291,7 @@
           "position": 6,
           "product_id": 8231869317213,
           "created_at": "2026-09-09T13:16:43+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -3549,7 +4351,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-11-30T23:59:12+00:00",
       "created_at": "2026-09-09T13:16:47+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Crimson",
       "product_type": "Capris",
       "tags": [
@@ -3584,7 +4386,7 @@
           "position": 1,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402593885,
@@ -3603,7 +4405,7 @@
           "position": 2,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402626653,
@@ -3622,7 +4424,7 @@
           "position": 3,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402659421,
@@ -3641,7 +4443,7 @@
           "position": 4,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402692189,
@@ -3660,7 +4462,7 @@
           "position": 5,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402724957,
@@ -3679,7 +4481,7 @@
           "position": 6,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402757725,
@@ -3698,7 +4500,7 @@
           "position": 7,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402790493,
@@ -3717,7 +4519,7 @@
           "position": 8,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402823261,
@@ -3736,7 +4538,7 @@
           "position": 9,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402856029,
@@ -3755,7 +4557,7 @@
           "position": 10,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402888797,
@@ -3774,7 +4576,7 @@
           "position": 11,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402921565,
@@ -3793,7 +4595,7 @@
           "position": 12,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -3872,7 +4674,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-11-30T23:59:12+00:00",
       "created_at": "2026-09-09T13:16:46+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Ivory",
       "product_type": "Tops",
       "tags": [
@@ -3906,7 +4708,7 @@
           "position": 1,
           "product_id": 8231869415517,
           "created_at": "2026-09-09T13:16:46+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402397277,
@@ -3925,7 +4727,7 @@
           "position": 2,
           "product_id": 8231869415517,
           "created_at": "2026-09-09T13:16:46+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402430045,
@@ -3944,7 +4746,7 @@
           "position": 3,
           "product_id": 8231869415517,
           "created_at": "2026-09-09T13:16:46+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402462813,
@@ -3956,14 +4758,14 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "59.00",
           "grams": 190,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231869415517,
           "created_at": "2026-09-09T13:16:46+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402495581,
@@ -3982,7 +4784,7 @@
           "position": 5,
           "product_id": 8231869415517,
           "created_at": "2026-09-09T13:16:46+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402528349,
@@ -4001,7 +4803,7 @@
           "position": 6,
           "product_id": 8231869415517,
           "created_at": "2026-09-09T13:16:46+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -4061,7 +4863,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-11-30T23:59:11+00:00",
       "created_at": "2026-09-09T13:23:57+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Crimson",
       "product_type": "Accessories",
       "tags": [
@@ -4095,7 +4897,7 @@
           "position": 1,
           "product_id": 8231870300253,
           "created_at": "2026-09-09T13:23:57+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -4139,7 +4941,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-11-30T23:59:11+00:00",
       "created_at": "2026-09-09T13:16:48+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Ivory",
       "product_type": "Capris",
       "tags": [
@@ -4151,6 +4953,7 @@
         "New Releases",
         "Origin",
         "Pants & Leggings",
+        "restock recent",
         "SAPG::Origin Capris::Ivory",
         "White",
         "Womens",
@@ -4174,7 +4977,7 @@
           "position": 1,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028402987101,
@@ -4193,7 +4996,7 @@
           "position": 2,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403019869,
@@ -4212,7 +5015,7 @@
           "position": 3,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403052637,
@@ -4231,7 +5034,7 @@
           "position": 4,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403085405,
@@ -4250,7 +5053,7 @@
           "position": 5,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403118173,
@@ -4269,7 +5072,7 @@
           "position": 6,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403150941,
@@ -4288,7 +5091,7 @@
           "position": 7,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403183709,
@@ -4307,7 +5110,7 @@
           "position": 8,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403216477,
@@ -4326,7 +5129,7 @@
           "position": 9,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403249245,
@@ -4345,7 +5148,7 @@
           "position": 10,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403282013,
@@ -4364,7 +5167,7 @@
           "position": 11,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403314781,
@@ -4383,7 +5186,7 @@
           "position": 12,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -4462,7 +5265,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-11-30T23:59:10+00:00",
       "created_at": "2026-09-09T13:23:58+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Ivory",
       "product_type": "Accessories",
       "tags": [
@@ -4496,7 +5299,7 @@
           "position": 1,
           "product_id": 8231870333021,
           "created_at": "2026-09-09T13:23:58+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -4540,7 +5343,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-11-30T23:59:10+00:00",
       "created_at": "2026-09-09T13:16:51+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Ivory",
       "product_type": "Wide Leg Pants",
       "tags": [
@@ -4576,7 +5379,7 @@
           "position": 1,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403970141,
@@ -4595,7 +5398,7 @@
           "position": 2,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028404002909,
@@ -4614,7 +5417,7 @@
           "position": 3,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028404035677,
@@ -4633,7 +5436,7 @@
           "position": 4,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028404068445,
@@ -4652,7 +5455,7 @@
           "position": 5,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028404101213,
@@ -4671,7 +5474,7 @@
           "position": 6,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028404133981,
@@ -4690,7 +5493,7 @@
           "position": 7,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028404166749,
@@ -4709,7 +5512,7 @@
           "position": 8,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028404199517,
@@ -4728,7 +5531,7 @@
           "position": 9,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028404232285,
@@ -4747,7 +5550,7 @@
           "position": 10,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028404265053,
@@ -4766,7 +5569,7 @@
           "position": 11,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028404297821,
@@ -4785,7 +5588,7 @@
           "position": 12,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028404330589,
@@ -4804,7 +5607,7 @@
           "position": 13,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028404363357,
@@ -4823,7 +5626,7 @@
           "position": 14,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028404396125,
@@ -4842,7 +5645,7 @@
           "position": 15,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028404428893,
@@ -4861,7 +5664,7 @@
           "position": 16,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028404461661,
@@ -4880,7 +5683,7 @@
           "position": 17,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028404494429,
@@ -4899,7 +5702,7 @@
           "position": 18,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -4979,7 +5782,7 @@
       "body_html": "<p>Impact Collection</p>",
       "published_at": "2026-11-30T23:59:09+00:00",
       "created_at": "2026-09-09T15:06:52+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Ivory",
       "product_type": "Shorts",
       "tags": [
@@ -5013,7 +5816,7 @@
           "position": 1,
           "product_id": 8231890976861,
           "created_at": "2026-09-09T15:06:52+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028466950237,
@@ -5032,7 +5835,7 @@
           "position": 2,
           "product_id": 8231890976861,
           "created_at": "2026-09-09T15:06:52+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028466983005,
@@ -5051,7 +5854,7 @@
           "position": 3,
           "product_id": 8231890976861,
           "created_at": "2026-09-09T15:06:52+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467015773,
@@ -5070,7 +5873,7 @@
           "position": 4,
           "product_id": 8231890976861,
           "created_at": "2026-09-09T15:06:52+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467048541,
@@ -5089,7 +5892,7 @@
           "position": 5,
           "product_id": 8231890976861,
           "created_at": "2026-09-09T15:06:52+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -5159,7 +5962,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-11-30T23:59:09+00:00",
       "created_at": "2026-09-09T13:16:49+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Crimson",
       "product_type": "Wide Leg Pants",
       "tags": [
@@ -5195,7 +5998,7 @@
           "position": 1,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403380317,
@@ -5214,7 +6017,7 @@
           "position": 2,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403413085,
@@ -5233,7 +6036,7 @@
           "position": 3,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403445853,
@@ -5252,7 +6055,7 @@
           "position": 4,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403478621,
@@ -5271,7 +6074,7 @@
           "position": 5,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403511389,
@@ -5290,7 +6093,7 @@
           "position": 6,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403544157,
@@ -5309,7 +6112,7 @@
           "position": 7,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403576925,
@@ -5328,7 +6131,7 @@
           "position": 8,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403609693,
@@ -5340,14 +6143,14 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "79.00",
           "grams": 310,
           "compare_at_price": null,
           "position": 9,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403642461,
@@ -5366,7 +6169,7 @@
           "position": 10,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403675229,
@@ -5385,7 +6188,7 @@
           "position": 11,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403707997,
@@ -5404,7 +6207,7 @@
           "position": 12,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403740765,
@@ -5423,7 +6226,7 @@
           "position": 13,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403773533,
@@ -5442,7 +6245,7 @@
           "position": 14,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403806301,
@@ -5454,14 +6257,14 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "79.00",
           "grams": 325,
           "compare_at_price": null,
           "position": 15,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403839069,
@@ -5480,7 +6283,7 @@
           "position": 16,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403871837,
@@ -5499,7 +6302,7 @@
           "position": 17,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028403904605,
@@ -5518,7 +6321,7 @@
           "position": 18,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -5609,7 +6412,7 @@
       "body_html": "<p>Impact Collection</p>",
       "published_at": "2026-11-30T23:59:08+00:00",
       "created_at": "2026-09-09T15:06:51+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Crimson",
       "product_type": "Shorts",
       "tags": [
@@ -5643,7 +6446,7 @@
           "position": 1,
           "product_id": 8231890944093,
           "created_at": "2026-09-09T15:06:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028466786397,
@@ -5662,7 +6465,7 @@
           "position": 2,
           "product_id": 8231890944093,
           "created_at": "2026-09-09T15:06:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028466819165,
@@ -5681,7 +6484,7 @@
           "position": 3,
           "product_id": 8231890944093,
           "created_at": "2026-09-09T15:06:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028466851933,
@@ -5700,7 +6503,7 @@
           "position": 4,
           "product_id": 8231890944093,
           "created_at": "2026-09-09T15:06:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028466884701,
@@ -5719,7 +6522,7 @@
           "position": 5,
           "product_id": 8231890944093,
           "created_at": "2026-09-09T15:06:51+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -5789,7 +6592,7 @@
       "body_html": "<p>Impact Collection</p>",
       "published_at": "2026-11-30T23:59:08+00:00",
       "created_at": "2026-09-09T15:06:50+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Crimson",
       "product_type": "Tops",
       "tags": [
@@ -5823,7 +6626,7 @@
           "position": 1,
           "product_id": 8231890911325,
           "created_at": "2026-09-09T15:06:50+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028466622557,
@@ -5842,7 +6645,7 @@
           "position": 2,
           "product_id": 8231890911325,
           "created_at": "2026-09-09T15:06:50+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028466655325,
@@ -5861,7 +6664,7 @@
           "position": 3,
           "product_id": 8231890911325,
           "created_at": "2026-09-09T15:06:50+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028466688093,
@@ -5880,7 +6683,7 @@
           "position": 4,
           "product_id": 8231890911325,
           "created_at": "2026-09-09T15:06:50+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028466720861,
@@ -5899,7 +6702,7 @@
           "position": 5,
           "product_id": 8231890911325,
           "created_at": "2026-09-09T15:06:50+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -5969,7 +6772,7 @@
       "body_html": "<p>Impact Collection</p>",
       "published_at": "2026-11-30T23:59:08+00:00",
       "created_at": "2026-09-09T15:06:49+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Crimson",
       "product_type": "Sports Bras",
       "tags": [
@@ -6003,7 +6806,7 @@
           "position": 1,
           "product_id": 8231890878557,
           "created_at": "2026-09-09T15:06:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028466458717,
@@ -6022,7 +6825,7 @@
           "position": 2,
           "product_id": 8231890878557,
           "created_at": "2026-09-09T15:06:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028466491485,
@@ -6041,7 +6844,7 @@
           "position": 3,
           "product_id": 8231890878557,
           "created_at": "2026-09-09T15:06:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028466524253,
@@ -6060,7 +6863,7 @@
           "position": 4,
           "product_id": 8231890878557,
           "created_at": "2026-09-09T15:06:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028466557021,
@@ -6079,7 +6882,7 @@
           "position": 5,
           "product_id": 8231890878557,
           "created_at": "2026-09-09T15:06:49+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -6149,7 +6952,7 @@
       "body_html": "<p>Revive Collection</p>",
       "published_at": "2026-11-30T23:59:07+00:00",
       "created_at": "2026-09-09T15:06:55+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Ivory",
       "product_type": "Hoodies",
       "tags": [
@@ -6185,7 +6988,7 @@
           "position": 1,
           "product_id": 8231891075165,
           "created_at": "2026-09-09T15:06:55+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467605597,
@@ -6204,7 +7007,7 @@
           "position": 2,
           "product_id": 8231891075165,
           "created_at": "2026-09-09T15:06:55+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467638365,
@@ -6223,7 +7026,7 @@
           "position": 3,
           "product_id": 8231891075165,
           "created_at": "2026-09-09T15:06:55+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467671133,
@@ -6242,7 +7045,7 @@
           "position": 4,
           "product_id": 8231891075165,
           "created_at": "2026-09-09T15:06:55+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467703901,
@@ -6261,7 +7064,7 @@
           "position": 5,
           "product_id": 8231891075165,
           "created_at": "2026-09-09T15:06:55+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -6331,7 +7134,7 @@
       "body_html": "<p>Revive Collection</p>",
       "published_at": "2026-11-30T23:59:07+00:00",
       "created_at": "2026-09-09T15:06:54+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Ivory",
       "product_type": "T-Shirts",
       "tags": [
@@ -6366,7 +7169,7 @@
           "position": 1,
           "product_id": 8231891042397,
           "created_at": "2026-09-09T15:06:54+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467441757,
@@ -6385,7 +7188,7 @@
           "position": 2,
           "product_id": 8231891042397,
           "created_at": "2026-09-09T15:06:54+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467474525,
@@ -6404,7 +7207,7 @@
           "position": 3,
           "product_id": 8231891042397,
           "created_at": "2026-09-09T15:06:54+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467507293,
@@ -6423,7 +7226,7 @@
           "position": 4,
           "product_id": 8231891042397,
           "created_at": "2026-09-09T15:06:54+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467540061,
@@ -6442,7 +7245,7 @@
           "position": 5,
           "product_id": 8231891042397,
           "created_at": "2026-09-09T15:06:54+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -6512,7 +7315,7 @@
       "body_html": "<p>Revive Collection</p>",
       "published_at": "2026-11-30T23:59:06+00:00",
       "created_at": "2026-09-09T15:06:56+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Ivory",
       "product_type": "Joggers",
       "tags": [
@@ -6548,7 +7351,7 @@
           "position": 1,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467769437,
@@ -6567,7 +7370,7 @@
           "position": 2,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467802205,
@@ -6586,7 +7389,7 @@
           "position": 3,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467834973,
@@ -6605,7 +7408,7 @@
           "position": 4,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467867741,
@@ -6624,7 +7427,7 @@
           "position": 5,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467900509,
@@ -6643,7 +7446,7 @@
           "position": 6,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467933277,
@@ -6662,7 +7465,7 @@
           "position": 7,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467966045,
@@ -6681,7 +7484,7 @@
           "position": 8,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467998813,
@@ -6700,7 +7503,7 @@
           "position": 9,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028468031581,
@@ -6719,7 +7522,7 @@
           "position": 10,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028468064349,
@@ -6738,7 +7541,7 @@
           "position": 11,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028468097117,
@@ -6757,7 +7560,7 @@
           "position": 12,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028468129885,
@@ -6769,14 +7572,14 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "65.00",
           "grams": 525,
           "compare_at_price": null,
           "position": 13,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028468162653,
@@ -6795,7 +7598,7 @@
           "position": 14,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028468195421,
@@ -6814,7 +7617,7 @@
           "position": 15,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -6893,7 +7696,7 @@
       "body_html": "<p>Impact Collection</p>",
       "published_at": "2026-11-30T23:59:06+00:00",
       "created_at": "2026-09-09T15:06:53+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Crimson",
       "product_type": "One Piece",
       "tags": [
@@ -6927,7 +7730,7 @@
           "position": 1,
           "product_id": 8231891009629,
           "created_at": "2026-09-09T15:06:53+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467114077,
@@ -6946,7 +7749,7 @@
           "position": 2,
           "product_id": 8231891009629,
           "created_at": "2026-09-09T15:06:53+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467146845,
@@ -6965,7 +7768,7 @@
           "position": 3,
           "product_id": 8231891009629,
           "created_at": "2026-09-09T15:06:53+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467179613,
@@ -6984,7 +7787,7 @@
           "position": 4,
           "product_id": 8231891009629,
           "created_at": "2026-09-09T15:06:53+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467212381,
@@ -7003,7 +7806,7 @@
           "position": 5,
           "product_id": 8231891009629,
           "created_at": "2026-09-09T15:06:53+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467245149,
@@ -7022,7 +7825,7 @@
           "position": 6,
           "product_id": 8231891009629,
           "created_at": "2026-09-09T15:06:53+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467277917,
@@ -7041,7 +7844,7 @@
           "position": 7,
           "product_id": 8231891009629,
           "created_at": "2026-09-09T15:06:53+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467310685,
@@ -7060,7 +7863,7 @@
           "position": 8,
           "product_id": 8231891009629,
           "created_at": "2026-09-09T15:06:53+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467343453,
@@ -7072,14 +7875,14 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": true,
+          "available": false,
           "price": "89.00",
           "grams": 405,
           "compare_at_price": null,
           "position": 9,
           "product_id": 8231891009629,
           "created_at": "2026-09-09T15:06:53+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028467376221,
@@ -7098,7 +7901,7 @@
           "position": 10,
           "product_id": 8231891009629,
           "created_at": "2026-09-09T15:06:53+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -7176,7 +7979,7 @@
       "body_html": "<p>Accessories Collection</p>",
       "published_at": "2026-11-30T23:59:05+00:00",
       "created_at": "2026-09-09T15:06:59+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Crimson",
       "product_type": "Accessories",
       "tags": [
@@ -7209,7 +8012,7 @@
           "position": 1,
           "product_id": 8231891239005,
           "created_at": "2026-09-09T15:06:59+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -7253,7 +8056,7 @@
       "body_html": "<p>Accessories Collection</p>",
       "published_at": "2026-11-30T23:59:05+00:00",
       "created_at": "2026-09-09T15:06:58+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Midnight Black",
       "product_type": "Accessories",
       "tags": [
@@ -7286,7 +8089,7 @@
           "position": 1,
           "product_id": 8231891173469,
           "created_at": "2026-09-09T15:06:58+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -7330,7 +8133,7 @@
       "body_html": "<p>Accessories Collection</p>",
       "published_at": "2026-11-30T23:59:04+00:00",
       "created_at": "2026-09-09T15:06:59+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Ivory",
       "product_type": "Accessories",
       "tags": [
@@ -7363,7 +8166,7 @@
           "position": 1,
           "product_id": 8231891206237,
           "created_at": "2026-09-09T15:06:59+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -7407,7 +8210,7 @@
       "body_html": "<p>Accessories Collection</p>",
       "published_at": "2026-11-30T23:59:04+00:00",
       "created_at": "2026-09-09T15:06:57+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Crimson",
       "product_type": "Caps",
       "tags": [
@@ -7443,7 +8246,7 @@
           "position": 1,
           "product_id": 8231891140701,
           "created_at": "2026-09-09T15:06:57+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -7498,7 +8301,7 @@
       "body_html": "<p>Underwear Collection</p>",
       "published_at": "2026-11-30T23:59:03+00:00",
       "created_at": "2026-09-09T15:07:02+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Crimson",
       "product_type": "Underwear",
       "tags": [
@@ -7531,7 +8334,7 @@
           "position": 1,
           "product_id": 8231891337309,
           "created_at": "2026-09-09T15:07:02+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028468457565,
@@ -7550,7 +8353,7 @@
           "position": 2,
           "product_id": 8231891337309,
           "created_at": "2026-09-09T15:07:02+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028468490333,
@@ -7569,7 +8372,7 @@
           "position": 3,
           "product_id": 8231891337309,
           "created_at": "2026-09-09T15:07:02+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028468523101,
@@ -7588,7 +8391,7 @@
           "position": 4,
           "product_id": 8231891337309,
           "created_at": "2026-09-09T15:07:02+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45028468555869,
@@ -7607,7 +8410,7 @@
           "position": 5,
           "product_id": 8231891337309,
           "created_at": "2026-09-09T15:07:02+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -7677,7 +8480,7 @@
       "body_html": "<p>Accessories Collection</p>",
       "published_at": "2026-11-30T23:59:03+00:00",
       "created_at": "2026-09-09T15:07:01+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Crimson",
       "product_type": "Accessories",
       "tags": [
@@ -7713,7 +8516,7 @@
           "position": 1,
           "product_id": 8231891304541,
           "created_at": "2026-09-09T15:07:01+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -7757,7 +8560,7 @@
       "body_html": "<p>Accessories Collection</p>",
       "published_at": "2026-11-30T23:59:02+00:00",
       "created_at": "2026-09-09T15:07:03+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Crimson",
       "product_type": "Socks",
       "tags": [
@@ -7795,7 +8598,7 @@
           "position": 1,
           "product_id": 8231891370077,
           "created_at": "2026-09-09T15:07:03+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -7839,7 +8642,7 @@
       "body_html": "<p>Accessories Collection</p>",
       "published_at": "2026-11-30T23:59:02+00:00",
       "created_at": "2026-09-09T15:07:00+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Crimson",
       "product_type": "Accessories",
       "tags": [
@@ -7875,7 +8678,7 @@
           "position": 1,
           "product_id": 8231891271773,
           "created_at": "2026-09-09T15:07:00+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -7919,7 +8722,7 @@
       "body_html": "<p>Recharge Collection</p>",
       "published_at": "2026-11-30T23:58:12+00:00",
       "created_at": "2026-09-15T13:35:30+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Crimson",
       "product_type": "Joggers",
       "tags": [
@@ -7955,7 +8758,7 @@
           "position": 1,
           "product_id": 8237891518557,
           "created_at": "2026-09-15T13:35:30+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45057357054045,
@@ -7974,7 +8777,7 @@
           "position": 2,
           "product_id": 8237891518557,
           "created_at": "2026-09-15T13:35:30+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45057357086813,
@@ -7993,7 +8796,7 @@
           "position": 3,
           "product_id": 8237891518557,
           "created_at": "2026-09-15T13:35:30+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45057357119581,
@@ -8012,7 +8815,7 @@
           "position": 4,
           "product_id": 8237891518557,
           "created_at": "2026-09-15T13:35:30+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45057357152349,
@@ -8031,7 +8834,7 @@
           "position": 5,
           "product_id": 8237891518557,
           "created_at": "2026-09-15T13:35:30+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -8101,7 +8904,7 @@
       "body_html": "<p>Underwear Collection</p>",
       "published_at": "2026-11-30T23:58:12+00:00",
       "created_at": "2026-09-11T10:22:28+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Optic White | Midnight Black",
       "product_type": "Underwear",
       "tags": [
@@ -8135,7 +8938,7 @@
           "position": 1,
           "product_id": 8233607823453,
           "created_at": "2026-09-11T10:22:28+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45042510692445,
@@ -8154,7 +8957,7 @@
           "position": 2,
           "product_id": 8233607823453,
           "created_at": "2026-09-11T10:22:28+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45042510725213,
@@ -8173,7 +8976,7 @@
           "position": 3,
           "product_id": 8233607823453,
           "created_at": "2026-09-11T10:22:28+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45042510757981,
@@ -8192,7 +8995,7 @@
           "position": 4,
           "product_id": 8233607823453,
           "created_at": "2026-09-11T10:22:28+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 45042510790749,
@@ -8211,7 +9014,7 @@
           "position": 5,
           "product_id": 8233607823453,
           "created_at": "2026-09-11T10:22:28+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -8259,7 +9062,7 @@
       "body_html": "<p>Lift heavier. Train harder.</p><p>Built for your toughest sessions. The thick halter strap and built-in bra provide support, and the contour zones create structure that hugs your natural shape, so you can look and feel your most confident.</p>",
       "published_at": "2026-11-23T08:18:00+00:00",
       "created_at": "2025-08-28T10:48:11+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
+      "updated_at": "2026-12-17T08:02:08+00:00",
       "vendor": "Graphite",
       "product_type": "Tops",
       "tags": [
@@ -8285,14 +9088,14 @@
           "requires_shipping": true,
           "taxable": true,
           "featured_image": null,
-          "available": false,
+          "available": true,
           "price": "55.00",
           "grams": 156,
           "compare_at_price": null,
           "position": 1,
           "product_id": 7959972315229,
           "created_at": "2025-08-28T10:48:12+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 43617503379549,
@@ -8311,7 +9114,7 @@
           "position": 2,
           "product_id": 7959972315229,
           "created_at": "2025-08-28T10:48:12+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 43617503412317,
@@ -8330,7 +9133,7 @@
           "position": 3,
           "product_id": 7959972315229,
           "created_at": "2025-08-28T10:48:12+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 43617503445085,
@@ -8349,7 +9152,7 @@
           "position": 4,
           "product_id": 7959972315229,
           "created_at": "2025-08-28T10:48:12+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         },
         {
           "id": 43617503477853,
@@ -8368,7 +9171,7 @@
           "position": 5,
           "product_id": 7959972315229,
           "created_at": "2025-08-28T10:48:12+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
+          "updated_at": "2026-12-17T08:02:08+00:00"
         }
       ],
       "images": [
@@ -8424,723 +9227,6 @@
           "product_id": 7959972315229,
           "variant_ids": [],
           "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/HALTERTOPGRAPHITE-2.jpg?v=1788189603",
-          "width": 2000,
-          "height": 2000
-        }
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "XS",
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 8198527680605,
-      "title": "Vision Twist Front Sports Bra",
-      "handle": "dfyne-vision-white-sports-bras-260333",
-      "body_html": "<p>Vision Collection</p>",
-      "published_at": "2026-11-21T17:03:35+00:00",
-      "created_at": "2026-08-07T15:47:01+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
-      "vendor": "Optic White",
-      "product_type": "Sports Bras",
-      "tags": [
-        "JMR::Vision Twist Front Sports Bra",
-        "New Releases",
-        "Optic White",
-        "SAPG::Vision Twist Front Sports Bra::Optic White",
-        "Sports Bras",
-        "Vision",
-        "White",
-        "Womens",
-        "Womenswear"
-      ],
-      "variants": [
-        {
-          "id": 44874450305117,
-          "title": "XS",
-          "option1": "XS",
-          "option2": null,
-          "option3": null,
-          "sku": "260333-30-07-17-13",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": true,
-          "price": "45.00",
-          "grams": 80,
-          "compare_at_price": null,
-          "position": 1,
-          "product_id": 8198527680605,
-          "created_at": "2026-08-07T15:47:01+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
-        },
-        {
-          "id": 44874450337885,
-          "title": "S",
-          "option1": "S",
-          "option2": null,
-          "option3": null,
-          "sku": "260333-30-07-17-14",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": true,
-          "price": "45.00",
-          "grams": 80,
-          "compare_at_price": null,
-          "position": 2,
-          "product_id": 8198527680605,
-          "created_at": "2026-08-07T15:47:01+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
-        },
-        {
-          "id": 44874450370653,
-          "title": "M",
-          "option1": "M",
-          "option2": null,
-          "option3": null,
-          "sku": "260333-30-07-17-15",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": true,
-          "price": "45.00",
-          "grams": 80,
-          "compare_at_price": null,
-          "position": 3,
-          "product_id": 8198527680605,
-          "created_at": "2026-08-07T15:47:01+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
-        },
-        {
-          "id": 44874450403421,
-          "title": "L",
-          "option1": "L",
-          "option2": null,
-          "option3": null,
-          "sku": "260333-30-07-17-16",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": true,
-          "price": "45.00",
-          "grams": 80,
-          "compare_at_price": null,
-          "position": 4,
-          "product_id": 8198527680605,
-          "created_at": "2026-08-07T15:47:01+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
-        },
-        {
-          "id": 44874450436189,
-          "title": "XL",
-          "option1": "XL",
-          "option2": null,
-          "option3": null,
-          "sku": "260333-30-07-17-17",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": true,
-          "price": "45.00",
-          "grams": 80,
-          "compare_at_price": null,
-          "position": 5,
-          "product_id": 8198527680605,
-          "created_at": "2026-08-07T15:47:01+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
-        }
-      ],
-      "images": [
-        {
-          "id": 42193184751709,
-          "created_at": "2026-08-31T18:09:50+01:00",
-          "position": 1,
-          "updated_at": "2026-08-31T18:09:52+01:00",
-          "product_id": 8198527680605,
-          "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/VISION_TWIST_FRONT_SPORTS_BRA_OPTIC_WHITE_9149-Edit_d18cc870-88bd-4a13-9238-f27fa7e18110.jpg?v=1788196192",
-          "width": 2000,
-          "height": 2000
-        },
-        {
-          "id": 42193184784477,
-          "created_at": "2026-08-31T18:09:50+01:00",
-          "position": 2,
-          "updated_at": "2026-08-31T18:09:52+01:00",
-          "product_id": 8198527680605,
-          "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/VISION_TWIST_FRONT_SPORTS_BRA_OPTIC_WHITE_9140-Edit-5_72ce00af-6a18-4d93-b737-471bdb61a9f1.jpg?v=1788196192",
-          "width": 2000,
-          "height": 2000
-        },
-        {
-          "id": 42193184817245,
-          "created_at": "2026-08-31T18:09:50+01:00",
-          "position": 3,
-          "updated_at": "2026-08-31T18:09:52+01:00",
-          "product_id": 8198527680605,
-          "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/VISION_TWIST_FRONT_SPORTS_BRA_OPTIC_WHITE_9159-Edit.jpg?v=1788196192",
-          "width": 2000,
-          "height": 2000
-        },
-        {
-          "id": 42193184850013,
-          "created_at": "2026-08-31T18:09:50+01:00",
-          "position": 4,
-          "updated_at": "2026-08-31T18:09:52+01:00",
-          "product_id": 8198527680605,
-          "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/VISION_TWIST_FRONT_SPORTS_BRA_OPTIC_WHITE_9145-Edit_f094eb6f-b8ff-4869-85fd-a03593cccd45.jpg?v=1788196192",
-          "width": 2000,
-          "height": 2000
-        }
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "XS",
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 8232531984477,
-      "title": "Vision Short Sleeve Top",
-      "handle": "dfyne-vision-brown-tops-260457",
-      "body_html": "<p>Vision Collection</p>",
-      "published_at": "2026-11-21T15:57:39+00:00",
-      "created_at": "2026-09-10T11:03:28+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
-      "vendor": "Umber",
-      "product_type": "Tops",
-      "tags": [
-        "_label_NEW",
-        "Brown",
-        "JMR::Vision Short Sleeve Top",
-        "New Releases",
-        "SAPG::Vision Short Sleeve Top::Umber",
-        "T-Shirts & Tops",
-        "Umber",
-        "Vision",
-        "Womens",
-        "Womenswear"
-      ],
-      "variants": [
-        {
-          "id": 45032561803357,
-          "title": "XS",
-          "option1": "XS",
-          "option2": null,
-          "option3": null,
-          "sku": "2-260457-30-7-11-13",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": true,
-          "price": "52.50",
-          "grams": 160,
-          "compare_at_price": null,
-          "position": 1,
-          "product_id": 8232531984477,
-          "created_at": "2026-09-10T11:03:28+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
-        },
-        {
-          "id": 45032561836125,
-          "title": "S",
-          "option1": "S",
-          "option2": null,
-          "option3": null,
-          "sku": "2-260457-30-7-11-14",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": false,
-          "price": "52.50",
-          "grams": 160,
-          "compare_at_price": null,
-          "position": 2,
-          "product_id": 8232531984477,
-          "created_at": "2026-09-10T11:03:28+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
-        },
-        {
-          "id": 45032561868893,
-          "title": "M",
-          "option1": "M",
-          "option2": null,
-          "option3": null,
-          "sku": "2-260457-30-7-11-15",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": false,
-          "price": "52.50",
-          "grams": 160,
-          "compare_at_price": null,
-          "position": 3,
-          "product_id": 8232531984477,
-          "created_at": "2026-09-10T11:03:28+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
-        },
-        {
-          "id": 45032561901661,
-          "title": "L",
-          "option1": "L",
-          "option2": null,
-          "option3": null,
-          "sku": "2-260457-30-7-11-16",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": true,
-          "price": "52.50",
-          "grams": 160,
-          "compare_at_price": null,
-          "position": 4,
-          "product_id": 8232531984477,
-          "created_at": "2026-09-10T11:03:28+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
-        },
-        {
-          "id": 45032561934429,
-          "title": "XL",
-          "option1": "XL",
-          "option2": null,
-          "option3": null,
-          "sku": "2-260457-30-7-11-17",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": false,
-          "price": "52.50",
-          "grams": 160,
-          "compare_at_price": null,
-          "position": 5,
-          "product_id": 8232531984477,
-          "created_at": "2026-09-10T11:03:28+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
-        }
-      ],
-      "images": [
-        {
-          "id": 43761974345821,
-          "created_at": "2026-11-20T17:20:43+00:00",
-          "position": 1,
-          "updated_at": "2026-11-20T17:20:44+00:00",
-          "product_id": 8232531984477,
-          "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/VISION_SHORT_SLEEVE_TOP_UMBERIMG_2932-Edit_e72a277a-018b-49fc-94a1-3e85f366204f.jpg?v=1795195244",
-          "width": 2000,
-          "height": 2000
-        },
-        {
-          "id": 43761974313053,
-          "created_at": "2026-11-20T17:20:43+00:00",
-          "position": 2,
-          "updated_at": "2026-11-20T17:20:44+00:00",
-          "product_id": 8232531984477,
-          "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/VISION_SHORT_SLEEVE_TOP_UMBERIMG_2918_83e7d7e7-314f-44b7-9a55-83d83762f2b6.jpg?v=1795195244",
-          "width": 2000,
-          "height": 2000
-        },
-        {
-          "id": 43761974280285,
-          "created_at": "2026-11-20T17:20:43+00:00",
-          "position": 3,
-          "updated_at": "2026-11-20T17:20:44+00:00",
-          "product_id": 8232531984477,
-          "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/VISION_SHORT_SLEEVE_TOP_UMBERIMG_2898_9c03462f-e6e6-459c-b79e-8a85eab02520.jpg?v=1795195244",
-          "width": 2000,
-          "height": 2000
-        },
-        {
-          "id": 43761974378589,
-          "created_at": "2026-11-20T17:20:43+00:00",
-          "position": 4,
-          "updated_at": "2026-11-20T17:20:44+00:00",
-          "product_id": 8232531984477,
-          "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/VISION_SHORT_SLEEVE_TOP_UMBERIMG_2991_a5c1a96c-aec7-4245-b2eb-2b68ec5cd549.jpg?v=1795195244",
-          "width": 2000,
-          "height": 2000
-        }
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "XS",
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 8232531951709,
-      "title": "Vision Short Sleeve Top",
-      "handle": "dfyne-vision-black-tops-260457",
-      "body_html": "<p>Vision Collection</p>",
-      "published_at": "2026-11-21T15:57:39+00:00",
-      "created_at": "2026-09-10T11:03:27+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
-      "vendor": "Midnight Black",
-      "product_type": "Tops",
-      "tags": [
-        "_label_NEW",
-        "Black",
-        "JMR::Vision Short Sleeve Top",
-        "Midnight Black",
-        "New Releases",
-        "restock recent",
-        "SAPG::Vision Short Sleeve Top::Midnight Black",
-        "T-Shirts & Tops",
-        "Vision",
-        "Womens",
-        "Womenswear"
-      ],
-      "variants": [
-        {
-          "id": 45032561639517,
-          "title": "XS",
-          "option1": "XS",
-          "option2": null,
-          "option3": null,
-          "sku": "2-260457-30-7-15-13",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": false,
-          "price": "52.50",
-          "grams": 160,
-          "compare_at_price": null,
-          "position": 1,
-          "product_id": 8232531951709,
-          "created_at": "2026-09-10T11:03:27+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
-        },
-        {
-          "id": 45032561672285,
-          "title": "S",
-          "option1": "S",
-          "option2": null,
-          "option3": null,
-          "sku": "2-260457-30-7-15-14",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": true,
-          "price": "52.50",
-          "grams": 160,
-          "compare_at_price": null,
-          "position": 2,
-          "product_id": 8232531951709,
-          "created_at": "2026-09-10T11:03:27+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
-        },
-        {
-          "id": 45032561705053,
-          "title": "M",
-          "option1": "M",
-          "option2": null,
-          "option3": null,
-          "sku": "2-260457-30-7-15-15",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": false,
-          "price": "52.50",
-          "grams": 160,
-          "compare_at_price": null,
-          "position": 3,
-          "product_id": 8232531951709,
-          "created_at": "2026-09-10T11:03:27+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
-        },
-        {
-          "id": 45032561737821,
-          "title": "L",
-          "option1": "L",
-          "option2": null,
-          "option3": null,
-          "sku": "2-260457-30-7-15-16",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": false,
-          "price": "52.50",
-          "grams": 160,
-          "compare_at_price": null,
-          "position": 4,
-          "product_id": 8232531951709,
-          "created_at": "2026-09-10T11:03:27+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
-        },
-        {
-          "id": 45032561770589,
-          "title": "XL",
-          "option1": "XL",
-          "option2": null,
-          "option3": null,
-          "sku": "2-260457-30-7-15-17",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": true,
-          "price": "52.50",
-          "grams": 160,
-          "compare_at_price": null,
-          "position": 5,
-          "product_id": 8232531951709,
-          "created_at": "2026-09-10T11:03:27+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
-        }
-      ],
-      "images": [
-        {
-          "id": 43761967956061,
-          "created_at": "2026-11-20T17:19:54+00:00",
-          "position": 1,
-          "updated_at": "2026-11-20T17:19:55+00:00",
-          "product_id": 8232531951709,
-          "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/VISION_SHORT_SLEEVE_TOP_MIDNIGHTBLACKIMG_2723_40fa2637-6b4f-410d-b413-e57793fca8da.jpg?v=1795195195",
-          "width": 2000,
-          "height": 2000
-        },
-        {
-          "id": 43761967988829,
-          "created_at": "2026-11-20T17:19:54+00:00",
-          "position": 2,
-          "updated_at": "2026-11-20T17:19:55+00:00",
-          "product_id": 8232531951709,
-          "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/VISION_SHORT_SLEEVE_TOP_MIDNIGHTBLACKIMG_2747_ee28ef4c-9f7f-4b67-8e65-8a6dbb398d8a.jpg?v=1795195195",
-          "width": 2000,
-          "height": 2000
-        },
-        {
-          "id": 43761968021597,
-          "created_at": "2026-11-20T17:19:54+00:00",
-          "position": 3,
-          "updated_at": "2026-11-20T17:19:55+00:00",
-          "product_id": 8232531951709,
-          "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/VISION_SHORT_SLEEVE_TOP_MIDNIGHTBLACKIMG_2764_76fae252-5b3c-4078-974a-392cc768ceb4.jpg?v=1795195195",
-          "width": 2000,
-          "height": 2000
-        },
-        {
-          "id": 43761968054365,
-          "created_at": "2026-11-20T17:19:54+00:00",
-          "position": 4,
-          "updated_at": "2026-11-20T17:19:55+00:00",
-          "product_id": 8232531951709,
-          "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/VISION_SHORT_SLEEVE_TOP_MIDNIGHTBLACKIMG_2811_32ec42bf-2260-4648-9d2f-4b4de78b0692.jpg?v=1795195195",
-          "width": 2000,
-          "height": 2000
-        }
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "XS",
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 8232531918941,
-      "title": "Vision Twist Front Sports Bra",
-      "handle": "dfyne-vision-red-sports-bras-260456",
-      "body_html": "<p>Vision Collection</p>",
-      "published_at": "2026-11-21T15:57:39+00:00",
-      "created_at": "2026-09-10T11:03:26+01:00",
-      "updated_at": "2026-12-16T13:10:17+00:00",
-      "vendor": "Maroon",
-      "product_type": "Sports Bras",
-      "tags": [
-        "_label_NEW",
-        "JMR::Vision Twist Front Sports Bra",
-        "Maroon",
-        "New Releases",
-        "Red",
-        "SAPG::Vision Twist Front Sports Bra::Maroon",
-        "Sports Bra",
-        "Sports Bras",
-        "Vision",
-        "Womens",
-        "Womenswear"
-      ],
-      "variants": [
-        {
-          "id": 45032561475677,
-          "title": "XS",
-          "option1": "XS",
-          "option2": null,
-          "option3": null,
-          "sku": "2-260456-30-7-8-13",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": false,
-          "price": "45.00",
-          "grams": 80,
-          "compare_at_price": null,
-          "position": 1,
-          "product_id": 8232531918941,
-          "created_at": "2026-09-10T11:03:26+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
-        },
-        {
-          "id": 45032561508445,
-          "title": "S",
-          "option1": "S",
-          "option2": null,
-          "option3": null,
-          "sku": "2-260456-30-7-8-14",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": false,
-          "price": "45.00",
-          "grams": 80,
-          "compare_at_price": null,
-          "position": 2,
-          "product_id": 8232531918941,
-          "created_at": "2026-09-10T11:03:26+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
-        },
-        {
-          "id": 45032561541213,
-          "title": "M",
-          "option1": "M",
-          "option2": null,
-          "option3": null,
-          "sku": "2-260456-30-7-8-15",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": true,
-          "price": "45.00",
-          "grams": 80,
-          "compare_at_price": null,
-          "position": 3,
-          "product_id": 8232531918941,
-          "created_at": "2026-09-10T11:03:26+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
-        },
-        {
-          "id": 45032561573981,
-          "title": "L",
-          "option1": "L",
-          "option2": null,
-          "option3": null,
-          "sku": "2-260456-30-7-8-16",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": true,
-          "price": "45.00",
-          "grams": 80,
-          "compare_at_price": null,
-          "position": 4,
-          "product_id": 8232531918941,
-          "created_at": "2026-09-10T11:03:26+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
-        },
-        {
-          "id": 45032561606749,
-          "title": "XL",
-          "option1": "XL",
-          "option2": null,
-          "option3": null,
-          "sku": "2-260456-30-7-8-17",
-          "requires_shipping": true,
-          "taxable": true,
-          "featured_image": null,
-          "available": true,
-          "price": "45.00",
-          "grams": 80,
-          "compare_at_price": null,
-          "position": 5,
-          "product_id": 8232531918941,
-          "created_at": "2026-09-10T11:03:26+01:00",
-          "updated_at": "2026-12-16T13:10:17+00:00"
-        }
-      ],
-      "images": [
-        {
-          "id": 43761916870749,
-          "created_at": "2026-11-20T17:11:03+00:00",
-          "position": 1,
-          "updated_at": "2026-11-20T17:11:04+00:00",
-          "product_id": 8232531918941,
-          "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/VISION_TWIST_FRONT_SPORTS_BRA_MAROONIMG_3725.jpg?v=1795194664",
-          "width": 2000,
-          "height": 2000
-        },
-        {
-          "id": 43761916969053,
-          "created_at": "2026-11-20T17:11:03+00:00",
-          "position": 2,
-          "updated_at": "2026-11-20T17:11:04+00:00",
-          "product_id": 8232531918941,
-          "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/VISION_TWIST_FRONT_SPORTS_BRA_MAROONIMG_3791.jpg?v=1795194664",
-          "width": 2000,
-          "height": 2000
-        },
-        {
-          "id": 43761916936285,
-          "created_at": "2026-11-20T17:11:03+00:00",
-          "position": 3,
-          "updated_at": "2026-11-20T17:11:04+00:00",
-          "product_id": 8232531918941,
-          "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/VISION_TWIST_FRONT_SPORTS_BRA_MAROONIMG_3758.jpg?v=1795194664",
-          "width": 2000,
-          "height": 2000
-        },
-        {
-          "id": 43761916903517,
-          "created_at": "2026-11-20T17:11:03+00:00",
-          "position": 4,
-          "updated_at": "2026-11-20T17:11:04+00:00",
-          "product_id": 8232531918941,
-          "variant_ids": [],
-          "src": "https://cdn.shopify.com/s/files/1/3004/1240/files/VISION_TWIST_FRONT_SPORTS_BRA_MAROONIMG_3740.jpg?v=1795194664",
           "width": 2000,
           "height": 2000
         }
