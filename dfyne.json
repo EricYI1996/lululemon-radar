@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T07:44:18.082691+00:00",
+  "fetchedAt": "2026-12-19T07:26:43.723773+00:00",
   "source": "https://dfyne.com/products.json?limit=50",
   "count": 50,
   "products": [
@@ -10,7 +10,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-12-16T15:59:02+00:00",
       "created_at": "2026-09-18T09:51:03+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Ivy",
       "product_type": "Sports Bras",
       "tags": [
@@ -44,7 +44,7 @@
           "position": 1,
           "product_id": 8241352835165,
           "created_at": "2026-09-18T09:51:03+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45071743483997,
@@ -63,7 +63,7 @@
           "position": 2,
           "product_id": 8241352835165,
           "created_at": "2026-09-18T09:51:03+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45071743516765,
@@ -82,7 +82,7 @@
           "position": 3,
           "product_id": 8241352835165,
           "created_at": "2026-09-18T09:51:03+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45071743549533,
@@ -101,7 +101,7 @@
           "position": 4,
           "product_id": 8241352835165,
           "created_at": "2026-09-18T09:51:03+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45071743582301,
@@ -120,7 +120,7 @@
           "position": 5,
           "product_id": 8241352835165,
           "created_at": "2026-09-18T09:51:03+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45071743615069,
@@ -139,7 +139,7 @@
           "position": 6,
           "product_id": 8241352835165,
           "created_at": "2026-09-18T09:51:03+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -210,7 +210,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-12-16T15:59:02+00:00",
       "created_at": "2026-09-18T09:51:01+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Burgundy",
       "product_type": "Sports Bras",
       "tags": [
@@ -244,7 +244,7 @@
           "position": 1,
           "product_id": 8241352769629,
           "created_at": "2026-09-18T09:51:02+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45071743090781,
@@ -263,7 +263,7 @@
           "position": 2,
           "product_id": 8241352769629,
           "created_at": "2026-09-18T09:51:02+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45071743123549,
@@ -282,7 +282,7 @@
           "position": 3,
           "product_id": 8241352769629,
           "created_at": "2026-09-18T09:51:02+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45071743156317,
@@ -301,7 +301,7 @@
           "position": 4,
           "product_id": 8241352769629,
           "created_at": "2026-09-18T09:51:02+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45071743189085,
@@ -320,7 +320,7 @@
           "position": 5,
           "product_id": 8241352769629,
           "created_at": "2026-09-18T09:51:02+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45071743221853,
@@ -339,7 +339,7 @@
           "position": 6,
           "product_id": 8241352769629,
           "created_at": "2026-09-18T09:51:02+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -410,7 +410,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-12-16T15:59:02+00:00",
       "created_at": "2026-09-18T09:51:01+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Blackberry",
       "product_type": "Sports Bras",
       "tags": [
@@ -444,7 +444,7 @@
           "position": 1,
           "product_id": 8241352736861,
           "created_at": "2026-09-18T09:51:01+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45071742894173,
@@ -463,7 +463,7 @@
           "position": 2,
           "product_id": 8241352736861,
           "created_at": "2026-09-18T09:51:01+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45071742926941,
@@ -482,7 +482,7 @@
           "position": 3,
           "product_id": 8241352736861,
           "created_at": "2026-09-18T09:51:01+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45071742959709,
@@ -501,7 +501,7 @@
           "position": 4,
           "product_id": 8241352736861,
           "created_at": "2026-09-18T09:51:01+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45071742992477,
@@ -520,7 +520,7 @@
           "position": 5,
           "product_id": 8241352736861,
           "created_at": "2026-09-18T09:51:01+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45071743025245,
@@ -539,7 +539,7 @@
           "position": 6,
           "product_id": 8241352736861,
           "created_at": "2026-09-18T09:51:01+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -610,7 +610,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-12-16T15:59:01+00:00",
       "created_at": "2026-09-18T09:51:02+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Ash",
       "product_type": "Sports Bras",
       "tags": [
@@ -644,7 +644,7 @@
           "position": 1,
           "product_id": 8241352802397,
           "created_at": "2026-09-18T09:51:02+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45071743287389,
@@ -663,7 +663,7 @@
           "position": 2,
           "product_id": 8241352802397,
           "created_at": "2026-09-18T09:51:02+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45071743320157,
@@ -682,7 +682,7 @@
           "position": 3,
           "product_id": 8241352802397,
           "created_at": "2026-09-18T09:51:02+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45071743352925,
@@ -701,7 +701,7 @@
           "position": 4,
           "product_id": 8241352802397,
           "created_at": "2026-09-18T09:51:02+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45071743385693,
@@ -720,7 +720,7 @@
           "position": 5,
           "product_id": 8241352802397,
           "created_at": "2026-09-18T09:51:02+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45071743418461,
@@ -739,7 +739,7 @@
           "position": 6,
           "product_id": 8241352802397,
           "created_at": "2026-09-18T09:51:02+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -810,7 +810,7 @@
       "body_html": "<p>Recharge Collection</p>",
       "published_at": "2026-12-01T00:05:00+00:00",
       "created_at": "2025-11-17T13:05:00+00:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Crimson",
       "product_type": "Hoodies",
       "tags": [
@@ -841,12 +841,12 @@
           "featured_image": null,
           "available": true,
           "price": "69.00",
-          "grams": 1086,
+          "grams": 630,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8008905916509,
           "created_at": "2025-11-17T13:05:00+00:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 43806749261917,
@@ -860,12 +860,12 @@
           "featured_image": null,
           "available": true,
           "price": "69.00",
-          "grams": 1086,
+          "grams": 656,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8008905916509,
           "created_at": "2025-11-17T13:05:00+00:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 43806749294685,
@@ -879,12 +879,12 @@
           "featured_image": null,
           "available": true,
           "price": "69.00",
-          "grams": 1086,
+          "grams": 715,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8008905916509,
           "created_at": "2025-11-17T13:05:00+00:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 43806749327453,
@@ -898,12 +898,12 @@
           "featured_image": null,
           "available": true,
           "price": "69.00",
-          "grams": 1086,
+          "grams": 756,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8008905916509,
           "created_at": "2025-11-17T13:05:00+00:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 43806749360221,
@@ -917,12 +917,12 @@
           "featured_image": null,
           "available": true,
           "price": "69.00",
-          "grams": 1086,
+          "grams": 774,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8008905916509,
           "created_at": "2025-11-17T13:05:00+00:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -1003,7 +1003,7 @@
       "body_html": "<p>Underwear Collection</p>",
       "published_at": "2026-12-01T00:03:52+00:00",
       "created_at": "2025-11-25T10:08:55+00:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Crimson",
       "product_type": "Underwear",
       "tags": [
@@ -1032,12 +1032,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.50",
-          "grams": 80,
+          "grams": 275,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8012540903517,
           "created_at": "2025-11-25T10:08:55+00:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 43826019467357,
@@ -1051,12 +1051,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.50",
-          "grams": 80,
+          "grams": 290,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8012540903517,
           "created_at": "2025-11-25T10:08:55+00:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 43826019500125,
@@ -1070,12 +1070,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.50",
-          "grams": 80,
+          "grams": 306,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8012540903517,
           "created_at": "2025-11-25T10:08:55+00:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 43826019532893,
@@ -1089,12 +1089,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.50",
-          "grams": 80,
+          "grams": 323,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8012540903517,
           "created_at": "2025-11-25T10:08:55+00:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 43826019565661,
@@ -1108,12 +1108,12 @@
           "featured_image": null,
           "available": false,
           "price": "12.50",
-          "grams": 80,
+          "grams": 344,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8012540903517,
           "created_at": "2025-11-25T10:08:55+00:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -1172,7 +1172,7 @@
       "body_html": "<p>Underwear Collection</p>",
       "published_at": "2026-11-30T23:59:21+00:00",
       "created_at": "2026-09-11T10:22:27+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Midnight Black | Optic White",
       "product_type": "Underwear",
       "tags": [
@@ -1201,12 +1201,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.50",
-          "grams": 80,
+          "grams": 275,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8233607790685,
           "created_at": "2026-09-11T10:22:27+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45042510528605,
@@ -1220,12 +1220,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.50",
-          "grams": 80,
+          "grams": 290,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8233607790685,
           "created_at": "2026-09-11T10:22:27+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45042510561373,
@@ -1239,12 +1239,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.50",
-          "grams": 80,
+          "grams": 306,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8233607790685,
           "created_at": "2026-09-11T10:22:27+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45042510594141,
@@ -1258,12 +1258,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.50",
-          "grams": 80,
+          "grams": 323,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8233607790685,
           "created_at": "2026-09-11T10:22:27+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45042510626909,
@@ -1277,12 +1277,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.50",
-          "grams": 80,
+          "grams": 344,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8233607790685,
           "created_at": "2026-09-11T10:22:27+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -1330,7 +1330,7 @@
       "body_html": "<p>Stealth Collection</p>",
       "published_at": "2026-11-30T23:59:20+00:00",
       "created_at": "2026-09-10T10:11:27+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Graphite",
       "product_type": "T-Shirts",
       "tags": [
@@ -1359,12 +1359,12 @@
           "featured_image": null,
           "available": false,
           "price": "45.00",
-          "grams": 180,
+          "grams": 96,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8232479096925,
           "created_at": "2026-09-10T10:11:27+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032454684765,
@@ -1378,12 +1378,12 @@
           "featured_image": null,
           "available": false,
           "price": "45.00",
-          "grams": 180,
+          "grams": 107,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8232479096925,
           "created_at": "2026-09-10T10:11:27+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032454717533,
@@ -1397,12 +1397,12 @@
           "featured_image": null,
           "available": true,
           "price": "45.00",
-          "grams": 180,
+          "grams": 114,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8232479096925,
           "created_at": "2026-09-10T10:11:27+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032454750301,
@@ -1416,12 +1416,12 @@
           "featured_image": null,
           "available": true,
           "price": "45.00",
-          "grams": 180,
+          "grams": 123,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8232479096925,
           "created_at": "2026-09-10T10:11:27+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032454783069,
@@ -1435,12 +1435,12 @@
           "featured_image": null,
           "available": true,
           "price": "45.00",
-          "grams": 180,
+          "grams": 129,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8232479096925,
           "created_at": "2026-09-10T10:11:27+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -1510,7 +1510,7 @@
       "body_html": "<p>Stealth Collection</p>",
       "published_at": "2026-11-30T23:59:20+00:00",
       "created_at": "2026-09-10T10:11:25+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Midnight Black",
       "product_type": "T-Shirts",
       "tags": [
@@ -1539,12 +1539,12 @@
           "featured_image": null,
           "available": false,
           "price": "45.00",
-          "grams": 180,
+          "grams": 96,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8232479031389,
           "created_at": "2026-09-10T10:11:25+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032454488157,
@@ -1558,12 +1558,12 @@
           "featured_image": null,
           "available": true,
           "price": "45.00",
-          "grams": 180,
+          "grams": 107,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8232479031389,
           "created_at": "2026-09-10T10:11:25+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032454520925,
@@ -1577,12 +1577,12 @@
           "featured_image": null,
           "available": true,
           "price": "45.00",
-          "grams": 180,
+          "grams": 114,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8232479031389,
           "created_at": "2026-09-10T10:11:25+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032454553693,
@@ -1596,12 +1596,12 @@
           "featured_image": null,
           "available": true,
           "price": "45.00",
-          "grams": 180,
+          "grams": 123,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8232479031389,
           "created_at": "2026-09-10T10:11:25+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032454586461,
@@ -1615,12 +1615,12 @@
           "featured_image": null,
           "available": true,
           "price": "45.00",
-          "grams": 180,
+          "grams": 129,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8232479031389,
           "created_at": "2026-09-10T10:11:25+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -1690,7 +1690,7 @@
       "body_html": "<p>Unbound  Collection</p>",
       "published_at": "2026-11-30T23:59:19+00:00",
       "created_at": "2026-09-10T10:34:07+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Optic White",
       "product_type": "Tops",
       "tags": [
@@ -1718,12 +1718,12 @@
           "featured_image": null,
           "available": true,
           "price": "45.00",
-          "grams": 195,
+          "grams": 165,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8232501346397,
           "created_at": "2026-09-10T10:34:07+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032481849437,
@@ -1737,12 +1737,12 @@
           "featured_image": null,
           "available": true,
           "price": "45.00",
-          "grams": 195,
+          "grams": 160,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8232501346397,
           "created_at": "2026-09-10T10:34:07+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032481882205,
@@ -1756,12 +1756,12 @@
           "featured_image": null,
           "available": true,
           "price": "45.00",
-          "grams": 195,
+          "grams": 185,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8232501346397,
           "created_at": "2026-09-10T10:34:07+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032481914973,
@@ -1780,7 +1780,7 @@
           "position": 4,
           "product_id": 8232501346397,
           "created_at": "2026-09-10T10:34:07+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032481947741,
@@ -1794,12 +1794,12 @@
           "featured_image": null,
           "available": true,
           "price": "45.00",
-          "grams": 195,
+          "grams": 215,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8232501346397,
           "created_at": "2026-09-10T10:34:07+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -1869,7 +1869,7 @@
       "body_html": "<p>Stealth Collection</p>",
       "published_at": "2026-11-30T23:59:19+00:00",
       "created_at": "2026-09-10T10:11:28+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Midnight Black",
       "product_type": "T-Shirts",
       "tags": [
@@ -1898,12 +1898,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 180,
+          "grams": 132,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8232479129693,
           "created_at": "2026-09-10T10:11:29+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032454848605,
@@ -1917,12 +1917,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 180,
+          "grams": 141,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8232479129693,
           "created_at": "2026-09-10T10:11:29+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032454881373,
@@ -1936,12 +1936,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 180,
+          "grams": 156,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8232479129693,
           "created_at": "2026-09-10T10:11:29+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032454914141,
@@ -1955,12 +1955,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 180,
+          "grams": 160,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8232479129693,
           "created_at": "2026-09-10T10:11:29+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032454946909,
@@ -1974,12 +1974,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 180,
+          "grams": 168,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8232479129693,
           "created_at": "2026-09-10T10:11:29+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -2049,7 +2049,7 @@
       "body_html": "<p>Unbound  Collection</p>",
       "published_at": "2026-11-30T23:59:18+00:00",
       "created_at": "2026-09-10T10:34:08+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Optic White",
       "product_type": "Tops",
       "tags": [
@@ -2081,12 +2081,12 @@
           "featured_image": null,
           "available": true,
           "price": "62.50",
-          "grams": 230,
+          "grams": 205,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8232501411933,
           "created_at": "2026-09-10T10:34:09+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032482013277,
@@ -2100,12 +2100,12 @@
           "featured_image": null,
           "available": true,
           "price": "62.50",
-          "grams": 230,
+          "grams": 215,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8232501411933,
           "created_at": "2026-09-10T10:34:09+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032482046045,
@@ -2124,7 +2124,7 @@
           "position": 3,
           "product_id": 8232501411933,
           "created_at": "2026-09-10T10:34:09+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032482078813,
@@ -2138,12 +2138,12 @@
           "featured_image": null,
           "available": true,
           "price": "62.50",
-          "grams": 230,
+          "grams": 240,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8232501411933,
           "created_at": "2026-09-10T10:34:09+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032482111581,
@@ -2157,12 +2157,12 @@
           "featured_image": null,
           "available": true,
           "price": "62.50",
-          "grams": 230,
+          "grams": 275,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8232501411933,
           "created_at": "2026-09-10T10:34:09+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -2232,7 +2232,7 @@
       "body_html": "<p>Stealth Collection</p>",
       "published_at": "2026-11-30T23:59:18+00:00",
       "created_at": "2026-09-10T10:11:30+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Graphite",
       "product_type": "T-Shirts",
       "tags": [
@@ -2261,12 +2261,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 180,
+          "grams": 132,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8232479162461,
           "created_at": "2026-09-10T10:11:30+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032455012445,
@@ -2280,12 +2280,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 180,
+          "grams": 141,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8232479162461,
           "created_at": "2026-09-10T10:11:30+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032455045213,
@@ -2299,12 +2299,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 180,
+          "grams": 156,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8232479162461,
           "created_at": "2026-09-10T10:11:30+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032455077981,
@@ -2318,12 +2318,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 180,
+          "grams": 160,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8232479162461,
           "created_at": "2026-09-10T10:11:30+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032455110749,
@@ -2337,12 +2337,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 180,
+          "grams": 168,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8232479162461,
           "created_at": "2026-09-10T10:11:30+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -2412,7 +2412,7 @@
       "body_html": "<p>Unbound  Collection</p>",
       "published_at": "2026-11-30T23:59:17+00:00",
       "created_at": "2026-09-10T10:34:10+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Storm",
       "product_type": "Shorts",
       "tags": [
@@ -2440,12 +2440,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 115,
+          "grams": 155,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8232501510237,
           "created_at": "2026-09-10T10:34:10+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032482177117,
@@ -2459,12 +2459,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 115,
+          "grams": 150,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8232501510237,
           "created_at": "2026-09-10T10:34:10+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032482209885,
@@ -2478,12 +2478,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 115,
+          "grams": 165,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8232501510237,
           "created_at": "2026-09-10T10:34:10+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032482242653,
@@ -2497,12 +2497,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 115,
+          "grams": 180,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8232501510237,
           "created_at": "2026-09-10T10:34:10+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45032482275421,
@@ -2516,12 +2516,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 115,
+          "grams": 185,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8232501510237,
           "created_at": "2026-09-10T10:34:10+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -2591,7 +2591,7 @@
       "body_html": "<p>Recharge Collection</p>",
       "published_at": "2026-11-30T23:59:17+00:00",
       "created_at": "2026-09-09T11:55:09+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Midnight Black",
       "product_type": "T-Shirts",
       "tags": [
@@ -2620,12 +2620,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 350,
+          "grams": 410,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231845658717,
           "created_at": "2026-09-09T11:55:09+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028342923357,
@@ -2639,12 +2639,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 350,
+          "grams": 420,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231845658717,
           "created_at": "2026-09-09T11:55:09+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028342956125,
@@ -2658,12 +2658,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 350,
+          "grams": 430,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231845658717,
           "created_at": "2026-09-09T11:55:09+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028342988893,
@@ -2677,12 +2677,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 350,
+          "grams": 455,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231845658717,
           "created_at": "2026-09-09T11:55:09+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343021661,
@@ -2696,12 +2696,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 350,
+          "grams": 474,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231845658717,
           "created_at": "2026-09-09T11:55:09+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -2760,7 +2760,7 @@
       "body_html": "<p>Recharge Collection</p>",
       "published_at": "2026-11-30T23:59:16+00:00",
       "created_at": "2026-09-09T11:55:12+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Midnight Black",
       "product_type": "T-Shirts",
       "tags": [
@@ -2789,12 +2789,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 480,
+          "grams": 495,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231845757021,
           "created_at": "2026-09-09T11:55:12+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343414877,
@@ -2808,12 +2808,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 480,
+          "grams": 510,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231845757021,
           "created_at": "2026-09-09T11:55:12+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343447645,
@@ -2827,12 +2827,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 480,
+          "grams": 560,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231845757021,
           "created_at": "2026-09-09T11:55:12+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343480413,
@@ -2846,12 +2846,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 480,
+          "grams": 592,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231845757021,
           "created_at": "2026-09-09T11:55:12+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343513181,
@@ -2865,12 +2865,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 480,
+          "grams": 610,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231845757021,
           "created_at": "2026-09-09T11:55:12+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -2929,7 +2929,7 @@
       "body_html": "<p>Recharge Collection</p>",
       "published_at": "2026-11-30T23:59:16+00:00",
       "created_at": "2026-09-09T11:55:11+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Off White",
       "product_type": "T-Shirts",
       "tags": [
@@ -2959,12 +2959,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 350,
+          "grams": 410,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231845691485,
           "created_at": "2026-09-09T11:55:11+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343087197,
@@ -2978,12 +2978,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 350,
+          "grams": 420,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231845691485,
           "created_at": "2026-09-09T11:55:11+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343119965,
@@ -2997,12 +2997,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 350,
+          "grams": 430,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231845691485,
           "created_at": "2026-09-09T11:55:11+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343152733,
@@ -3016,12 +3016,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 350,
+          "grams": 455,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231845691485,
           "created_at": "2026-09-09T11:55:11+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343185501,
@@ -3035,12 +3035,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 350,
+          "grams": 474,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231845691485,
           "created_at": "2026-09-09T11:55:11+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -3099,7 +3099,7 @@
       "body_html": "<p>Recharge Collection</p>",
       "published_at": "2026-11-30T23:59:15+00:00",
       "created_at": "2026-09-09T11:55:13+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Off White",
       "product_type": "T-Shirts",
       "tags": [
@@ -3128,12 +3128,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 480,
+          "grams": 495,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231845855325,
           "created_at": "2026-09-09T11:55:13+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343644253,
@@ -3147,12 +3147,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 480,
+          "grams": 510,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231845855325,
           "created_at": "2026-09-09T11:55:13+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343677021,
@@ -3166,12 +3166,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 480,
+          "grams": 560,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231845855325,
           "created_at": "2026-09-09T11:55:13+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343709789,
@@ -3185,12 +3185,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 480,
+          "grams": 592,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231845855325,
           "created_at": "2026-09-09T11:55:13+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343742557,
@@ -3204,12 +3204,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 480,
+          "grams": 610,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231845855325,
           "created_at": "2026-09-09T11:55:13+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -3268,7 +3268,7 @@
       "body_html": "<p>Recharge Collection</p>",
       "published_at": "2026-11-30T23:59:15+00:00",
       "created_at": "2026-09-09T11:55:11+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Pacific Blue",
       "product_type": "T-Shirts",
       "tags": [
@@ -3280,6 +3280,7 @@
         "New Releases",
         "Pacific Blue",
         "Recharge",
+        "restock recent",
         "SAPG::Recharge Two Tone Graphic T-Shirt::Pacific Blue",
         "T-shirts & Tops",
         "Tops"
@@ -3297,12 +3298,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 350,
+          "grams": 410,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231845724253,
           "created_at": "2026-09-09T11:55:11+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343251037,
@@ -3316,12 +3317,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 350,
+          "grams": 420,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231845724253,
           "created_at": "2026-09-09T11:55:11+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343283805,
@@ -3335,12 +3336,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 350,
+          "grams": 430,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231845724253,
           "created_at": "2026-09-09T11:55:11+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343316573,
@@ -3354,12 +3355,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 350,
+          "grams": 455,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231845724253,
           "created_at": "2026-09-09T11:55:11+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343349341,
@@ -3373,12 +3374,12 @@
           "featured_image": null,
           "available": true,
           "price": "42.50",
-          "grams": 350,
+          "grams": 474,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231845724253,
           "created_at": "2026-09-09T11:55:11+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -3448,7 +3449,7 @@
       "body_html": "<p>Recharge Collection</p>",
       "published_at": "2026-11-30T23:59:14+00:00",
       "created_at": "2026-09-09T13:05:12+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Charcoal",
       "product_type": "Joggers",
       "tags": [
@@ -3478,12 +3479,12 @@
           "featured_image": null,
           "available": true,
           "price": "62.50",
-          "grams": 450,
+          "grams": 611,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231867777117,
           "created_at": "2026-09-09T13:05:12+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028397842525,
@@ -3497,12 +3498,12 @@
           "featured_image": null,
           "available": true,
           "price": "62.50",
-          "grams": 450,
+          "grams": 637,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231867777117,
           "created_at": "2026-09-09T13:05:12+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028397875293,
@@ -3516,12 +3517,12 @@
           "featured_image": null,
           "available": true,
           "price": "62.50",
-          "grams": 450,
+          "grams": 644,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231867777117,
           "created_at": "2026-09-09T13:05:12+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028397908061,
@@ -3535,12 +3536,12 @@
           "featured_image": null,
           "available": true,
           "price": "62.50",
-          "grams": 450,
+          "grams": 658,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231867777117,
           "created_at": "2026-09-09T13:05:12+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028397940829,
@@ -3554,12 +3555,12 @@
           "featured_image": null,
           "available": true,
           "price": "62.50",
-          "grams": 450,
+          "grams": 674,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231867777117,
           "created_at": "2026-09-09T13:05:12+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -3618,7 +3619,7 @@
       "body_html": "<p>Recharge Collection</p>",
       "published_at": "2026-11-30T23:59:14+00:00",
       "created_at": "2026-09-09T11:55:13+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Pacific Blue",
       "product_type": "T-Shirts",
       "tags": [
@@ -3647,12 +3648,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 480,
+          "grams": 495,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231845888093,
           "created_at": "2026-09-09T11:55:13+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343873629,
@@ -3666,12 +3667,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 480,
+          "grams": 510,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231845888093,
           "created_at": "2026-09-09T11:55:13+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343906397,
@@ -3685,12 +3686,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 480,
+          "grams": 560,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231845888093,
           "created_at": "2026-09-09T11:55:13+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343939165,
@@ -3704,12 +3705,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 480,
+          "grams": 592,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231845888093,
           "created_at": "2026-09-09T11:55:13+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028343971933,
@@ -3723,12 +3724,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 480,
+          "grams": 610,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231845888093,
           "created_at": "2026-09-09T11:55:13+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -3787,7 +3788,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-11-30T23:59:13+00:00",
       "created_at": "2026-09-09T13:16:45+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Crimson",
       "product_type": "Tops",
       "tags": [
@@ -3816,12 +3817,12 @@
           "featured_image": null,
           "available": false,
           "price": "59.00",
-          "grams": 150,
+          "grams": 112,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231869382749,
           "created_at": "2026-09-09T13:16:45+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402200669,
@@ -3835,12 +3836,12 @@
           "featured_image": null,
           "available": false,
           "price": "59.00",
-          "grams": 165,
+          "grams": 119,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231869382749,
           "created_at": "2026-09-09T13:16:45+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402233437,
@@ -3854,12 +3855,12 @@
           "featured_image": null,
           "available": false,
           "price": "59.00",
-          "grams": 180,
+          "grams": 127,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231869382749,
           "created_at": "2026-09-09T13:16:45+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402266205,
@@ -3873,12 +3874,12 @@
           "featured_image": null,
           "available": false,
           "price": "59.00",
-          "grams": 190,
+          "grams": 137,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231869382749,
           "created_at": "2026-09-09T13:16:45+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402298973,
@@ -3892,12 +3893,12 @@
           "featured_image": null,
           "available": false,
           "price": "59.00",
-          "grams": 205,
+          "grams": 148,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231869382749,
           "created_at": "2026-09-09T13:16:45+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402331741,
@@ -3911,12 +3912,12 @@
           "featured_image": null,
           "available": false,
           "price": "59.00",
-          "grams": 210,
+          "grams": 162,
           "compare_at_price": null,
           "position": 6,
           "product_id": 8231869382749,
           "created_at": "2026-09-09T13:16:45+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -3976,7 +3977,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-11-30T23:59:13+00:00",
       "created_at": "2026-09-09T13:16:44+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Ivory",
       "product_type": "Sports Bras",
       "tags": [
@@ -4009,7 +4010,7 @@
           "position": 1,
           "product_id": 8231869349981,
           "created_at": "2026-09-09T13:16:44+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402004061,
@@ -4028,7 +4029,7 @@
           "position": 2,
           "product_id": 8231869349981,
           "created_at": "2026-09-09T13:16:44+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402036829,
@@ -4047,7 +4048,7 @@
           "position": 3,
           "product_id": 8231869349981,
           "created_at": "2026-09-09T13:16:44+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402069597,
@@ -4066,7 +4067,7 @@
           "position": 4,
           "product_id": 8231869349981,
           "created_at": "2026-09-09T13:16:44+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402102365,
@@ -4085,7 +4086,7 @@
           "position": 5,
           "product_id": 8231869349981,
           "created_at": "2026-09-09T13:16:44+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402135133,
@@ -4104,7 +4105,7 @@
           "position": 6,
           "product_id": 8231869349981,
           "created_at": "2026-09-09T13:16:44+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -4164,7 +4165,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-11-30T23:59:13+00:00",
       "created_at": "2026-09-09T13:16:43+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Crimson",
       "product_type": "Sports Bras",
       "tags": [
@@ -4197,7 +4198,7 @@
           "position": 1,
           "product_id": 8231869317213,
           "created_at": "2026-09-09T13:16:43+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028401807453,
@@ -4216,7 +4217,7 @@
           "position": 2,
           "product_id": 8231869317213,
           "created_at": "2026-09-09T13:16:43+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028401840221,
@@ -4235,7 +4236,7 @@
           "position": 3,
           "product_id": 8231869317213,
           "created_at": "2026-09-09T13:16:43+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028401872989,
@@ -4254,7 +4255,7 @@
           "position": 4,
           "product_id": 8231869317213,
           "created_at": "2026-09-09T13:16:43+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028401905757,
@@ -4273,7 +4274,7 @@
           "position": 5,
           "product_id": 8231869317213,
           "created_at": "2026-09-09T13:16:43+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028401938525,
@@ -4292,7 +4293,7 @@
           "position": 6,
           "product_id": 8231869317213,
           "created_at": "2026-09-09T13:16:43+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -4352,7 +4353,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-11-30T23:59:12+00:00",
       "created_at": "2026-09-09T13:16:47+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Crimson",
       "product_type": "Capris",
       "tags": [
@@ -4383,12 +4384,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 135,
+          "grams": 106,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402593885,
@@ -4402,12 +4403,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 145,
+          "grams": 111,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402626653,
@@ -4421,12 +4422,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 160,
+          "grams": 118,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402659421,
@@ -4440,12 +4441,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 160,
+          "grams": 125,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402692189,
@@ -4459,12 +4460,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 165,
+          "grams": 130,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402724957,
@@ -4478,12 +4479,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 170,
+          "grams": 143,
           "compare_at_price": null,
           "position": 6,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402757725,
@@ -4497,12 +4498,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 135,
+          "grams": 114,
           "compare_at_price": null,
           "position": 7,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402790493,
@@ -4516,12 +4517,12 @@
           "featured_image": null,
           "available": false,
           "price": "59.00",
-          "grams": 145,
+          "grams": 118,
           "compare_at_price": null,
           "position": 8,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402823261,
@@ -4535,12 +4536,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 160,
+          "grams": 124,
           "compare_at_price": null,
           "position": 9,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402856029,
@@ -4554,12 +4555,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 160,
+          "grams": 134,
           "compare_at_price": null,
           "position": 10,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402888797,
@@ -4573,12 +4574,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 165,
+          "grams": 140,
           "compare_at_price": null,
           "position": 11,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402921565,
@@ -4592,12 +4593,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 170,
+          "grams": 154,
           "compare_at_price": null,
           "position": 12,
           "product_id": 8231869448285,
           "created_at": "2026-09-09T13:16:47+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -4676,7 +4677,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-11-30T23:59:12+00:00",
       "created_at": "2026-09-09T13:16:46+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Ivory",
       "product_type": "Tops",
       "tags": [
@@ -4705,12 +4706,12 @@
           "featured_image": null,
           "available": false,
           "price": "59.00",
-          "grams": 150,
+          "grams": 112,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231869415517,
           "created_at": "2026-09-09T13:16:46+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402397277,
@@ -4724,12 +4725,12 @@
           "featured_image": null,
           "available": false,
           "price": "59.00",
-          "grams": 165,
+          "grams": 119,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231869415517,
           "created_at": "2026-09-09T13:16:46+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402430045,
@@ -4743,12 +4744,12 @@
           "featured_image": null,
           "available": false,
           "price": "59.00",
-          "grams": 180,
+          "grams": 127,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231869415517,
           "created_at": "2026-09-09T13:16:46+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402462813,
@@ -4762,12 +4763,12 @@
           "featured_image": null,
           "available": false,
           "price": "59.00",
-          "grams": 190,
+          "grams": 137,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231869415517,
           "created_at": "2026-09-09T13:16:46+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402495581,
@@ -4781,12 +4782,12 @@
           "featured_image": null,
           "available": false,
           "price": "59.00",
-          "grams": 205,
+          "grams": 148,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231869415517,
           "created_at": "2026-09-09T13:16:46+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402528349,
@@ -4800,12 +4801,12 @@
           "featured_image": null,
           "available": false,
           "price": "59.00",
-          "grams": 210,
+          "grams": 162,
           "compare_at_price": null,
           "position": 6,
           "product_id": 8231869415517,
           "created_at": "2026-09-09T13:16:46+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -4865,7 +4866,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-11-30T23:59:11+00:00",
       "created_at": "2026-09-09T13:23:57+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Crimson",
       "product_type": "Accessories",
       "tags": [
@@ -4894,12 +4895,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.50",
-          "grams": 10,
+          "grams": 26,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231870300253,
           "created_at": "2026-09-09T13:23:57+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -4943,7 +4944,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-11-30T23:59:11+00:00",
       "created_at": "2026-09-09T13:16:48+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Ivory",
       "product_type": "Capris",
       "tags": [
@@ -4974,12 +4975,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 135,
+          "grams": 106,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028402987101,
@@ -4993,12 +4994,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 145,
+          "grams": 111,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403019869,
@@ -5012,12 +5013,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 160,
+          "grams": 118,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403052637,
@@ -5031,12 +5032,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 160,
+          "grams": 125,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403085405,
@@ -5050,12 +5051,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 165,
+          "grams": 130,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403118173,
@@ -5069,12 +5070,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 170,
+          "grams": 143,
           "compare_at_price": null,
           "position": 6,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403150941,
@@ -5088,12 +5089,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 135,
+          "grams": 114,
           "compare_at_price": null,
           "position": 7,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403183709,
@@ -5107,12 +5108,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 145,
+          "grams": 118,
           "compare_at_price": null,
           "position": 8,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403216477,
@@ -5126,12 +5127,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 160,
+          "grams": 124,
           "compare_at_price": null,
           "position": 9,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403249245,
@@ -5145,12 +5146,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 160,
+          "grams": 134,
           "compare_at_price": null,
           "position": 10,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403282013,
@@ -5164,12 +5165,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 165,
+          "grams": 140,
           "compare_at_price": null,
           "position": 11,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403314781,
@@ -5183,12 +5184,12 @@
           "featured_image": null,
           "available": true,
           "price": "59.00",
-          "grams": 170,
+          "grams": 154,
           "compare_at_price": null,
           "position": 12,
           "product_id": 8231869481053,
           "created_at": "2026-09-09T13:16:48+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -5267,7 +5268,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-11-30T23:59:10+00:00",
       "created_at": "2026-09-09T13:23:58+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Ivory",
       "product_type": "Accessories",
       "tags": [
@@ -5296,12 +5297,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.50",
-          "grams": 10,
+          "grams": 26,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231870333021,
           "created_at": "2026-09-09T13:23:58+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -5345,7 +5346,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-11-30T23:59:10+00:00",
       "created_at": "2026-09-09T13:16:51+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Ivory",
       "product_type": "Wide Leg Pants",
       "tags": [
@@ -5376,12 +5377,12 @@
           "featured_image": null,
           "available": false,
           "price": "79.00",
-          "grams": 270,
+          "grams": 250,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403970141,
@@ -5395,12 +5396,12 @@
           "featured_image": null,
           "available": false,
           "price": "79.00",
-          "grams": 280,
+          "grams": 258,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028404002909,
@@ -5414,12 +5415,12 @@
           "featured_image": null,
           "available": false,
           "price": "79.00",
-          "grams": 290,
+          "grams": 270,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028404035677,
@@ -5433,12 +5434,12 @@
           "featured_image": null,
           "available": true,
           "price": "79.00",
-          "grams": 305,
+          "grams": 289,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028404068445,
@@ -5452,12 +5453,12 @@
           "featured_image": null,
           "available": true,
           "price": "79.00",
-          "grams": 310,
+          "grams": 298,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028404101213,
@@ -5471,12 +5472,12 @@
           "featured_image": null,
           "available": true,
           "price": "79.00",
-          "grams": 335,
+          "grams": 305,
           "compare_at_price": null,
           "position": 6,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028404133981,
@@ -5490,12 +5491,12 @@
           "featured_image": null,
           "available": false,
           "price": "79.00",
-          "grams": 285,
+          "grams": 267,
           "compare_at_price": null,
           "position": 7,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028404166749,
@@ -5509,12 +5510,12 @@
           "featured_image": null,
           "available": false,
           "price": "79.00",
-          "grams": 300,
+          "grams": 270,
           "compare_at_price": null,
           "position": 8,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028404199517,
@@ -5528,12 +5529,12 @@
           "featured_image": null,
           "available": false,
           "price": "79.00",
-          "grams": 310,
+          "grams": 285,
           "compare_at_price": null,
           "position": 9,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028404232285,
@@ -5547,12 +5548,12 @@
           "featured_image": null,
           "available": true,
           "price": "79.00",
-          "grams": 345,
+          "grams": 298,
           "compare_at_price": null,
           "position": 10,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028404265053,
@@ -5566,12 +5567,12 @@
           "featured_image": null,
           "available": true,
           "price": "79.00",
-          "grams": 360,
+          "grams": 309,
           "compare_at_price": null,
           "position": 11,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028404297821,
@@ -5585,12 +5586,12 @@
           "featured_image": null,
           "available": true,
           "price": "79.00",
-          "grams": 365,
+          "grams": 311,
           "compare_at_price": null,
           "position": 12,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028404330589,
@@ -5604,12 +5605,12 @@
           "featured_image": null,
           "available": false,
           "price": "79.00",
-          "grams": 305,
+          "grams": 263,
           "compare_at_price": null,
           "position": 13,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028404363357,
@@ -5623,12 +5624,12 @@
           "featured_image": null,
           "available": false,
           "price": "79.00",
-          "grams": 320,
+          "grams": 273,
           "compare_at_price": null,
           "position": 14,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028404396125,
@@ -5642,12 +5643,12 @@
           "featured_image": null,
           "available": false,
           "price": "79.00",
-          "grams": 325,
+          "grams": 296,
           "compare_at_price": null,
           "position": 15,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028404428893,
@@ -5661,12 +5662,12 @@
           "featured_image": null,
           "available": false,
           "price": "79.00",
-          "grams": 345,
+          "grams": 300,
           "compare_at_price": null,
           "position": 16,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028404461661,
@@ -5680,12 +5681,12 @@
           "featured_image": null,
           "available": true,
           "price": "79.00",
-          "grams": 360,
+          "grams": 315,
           "compare_at_price": null,
           "position": 17,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028404494429,
@@ -5699,12 +5700,12 @@
           "featured_image": null,
           "available": true,
           "price": "79.00",
-          "grams": 365,
+          "grams": 324,
           "compare_at_price": null,
           "position": 18,
           "product_id": 8231869546589,
           "created_at": "2026-09-09T13:16:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -5784,7 +5785,7 @@
       "body_html": "<p>Impact Collection</p>",
       "published_at": "2026-11-30T23:59:09+00:00",
       "created_at": "2026-09-09T15:06:52+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Ivory",
       "product_type": "Shorts",
       "tags": [
@@ -5813,12 +5814,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 110,
+          "grams": 125,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231890976861,
           "created_at": "2026-09-09T15:06:52+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028466950237,
@@ -5832,12 +5833,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 125,
+          "grams": 140,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231890976861,
           "created_at": "2026-09-09T15:06:52+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028466983005,
@@ -5851,12 +5852,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 150,
+          "grams": 165,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231890976861,
           "created_at": "2026-09-09T15:06:52+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467015773,
@@ -5870,12 +5871,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 170,
+          "grams": 185,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231890976861,
           "created_at": "2026-09-09T15:06:52+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467048541,
@@ -5889,12 +5890,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 180,
+          "grams": 190,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231890976861,
           "created_at": "2026-09-09T15:06:52+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -5964,7 +5965,7 @@
       "body_html": "<p>Origin Collection</p>",
       "published_at": "2026-11-30T23:59:09+00:00",
       "created_at": "2026-09-09T13:16:49+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Crimson",
       "product_type": "Wide Leg Pants",
       "tags": [
@@ -5995,12 +5996,12 @@
           "featured_image": null,
           "available": false,
           "price": "79.00",
-          "grams": 270,
+          "grams": 250,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403380317,
@@ -6014,12 +6015,12 @@
           "featured_image": null,
           "available": false,
           "price": "79.00",
-          "grams": 280,
+          "grams": 258,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403413085,
@@ -6033,12 +6034,12 @@
           "featured_image": null,
           "available": false,
           "price": "79.00",
-          "grams": 290,
+          "grams": 270,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403445853,
@@ -6052,12 +6053,12 @@
           "featured_image": null,
           "available": true,
           "price": "79.00",
-          "grams": 305,
+          "grams": 289,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403478621,
@@ -6071,12 +6072,12 @@
           "featured_image": null,
           "available": true,
           "price": "79.00",
-          "grams": 310,
+          "grams": 298,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403511389,
@@ -6090,12 +6091,12 @@
           "featured_image": null,
           "available": true,
           "price": "79.00",
-          "grams": 335,
+          "grams": 305,
           "compare_at_price": null,
           "position": 6,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403544157,
@@ -6109,12 +6110,12 @@
           "featured_image": null,
           "available": false,
           "price": "79.00",
-          "grams": 285,
+          "grams": 267,
           "compare_at_price": null,
           "position": 7,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403576925,
@@ -6128,12 +6129,12 @@
           "featured_image": null,
           "available": false,
           "price": "79.00",
-          "grams": 300,
+          "grams": 270,
           "compare_at_price": null,
           "position": 8,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403609693,
@@ -6147,12 +6148,12 @@
           "featured_image": null,
           "available": false,
           "price": "79.00",
-          "grams": 310,
+          "grams": 285,
           "compare_at_price": null,
           "position": 9,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403642461,
@@ -6166,12 +6167,12 @@
           "featured_image": null,
           "available": true,
           "price": "79.00",
-          "grams": 345,
+          "grams": 298,
           "compare_at_price": null,
           "position": 10,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403675229,
@@ -6185,12 +6186,12 @@
           "featured_image": null,
           "available": true,
           "price": "79.00",
-          "grams": 360,
+          "grams": 309,
           "compare_at_price": null,
           "position": 11,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403707997,
@@ -6204,12 +6205,12 @@
           "featured_image": null,
           "available": true,
           "price": "79.00",
-          "grams": 365,
+          "grams": 311,
           "compare_at_price": null,
           "position": 12,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403740765,
@@ -6223,12 +6224,12 @@
           "featured_image": null,
           "available": true,
           "price": "79.00",
-          "grams": 305,
+          "grams": 263,
           "compare_at_price": null,
           "position": 13,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403773533,
@@ -6242,12 +6243,12 @@
           "featured_image": null,
           "available": false,
           "price": "79.00",
-          "grams": 320,
+          "grams": 273,
           "compare_at_price": null,
           "position": 14,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403806301,
@@ -6261,12 +6262,12 @@
           "featured_image": null,
           "available": false,
           "price": "79.00",
-          "grams": 325,
+          "grams": 296,
           "compare_at_price": null,
           "position": 15,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403839069,
@@ -6280,12 +6281,12 @@
           "featured_image": null,
           "available": true,
           "price": "79.00",
-          "grams": 345,
+          "grams": 300,
           "compare_at_price": null,
           "position": 16,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403871837,
@@ -6299,12 +6300,12 @@
           "featured_image": null,
           "available": true,
           "price": "79.00",
-          "grams": 360,
+          "grams": 315,
           "compare_at_price": null,
           "position": 17,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028403904605,
@@ -6318,12 +6319,12 @@
           "featured_image": null,
           "available": true,
           "price": "79.00",
-          "grams": 365,
+          "grams": 324,
           "compare_at_price": null,
           "position": 18,
           "product_id": 8231869513821,
           "created_at": "2026-09-09T13:16:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -6414,7 +6415,7 @@
       "body_html": "<p>Impact Collection</p>",
       "published_at": "2026-11-30T23:59:08+00:00",
       "created_at": "2026-09-09T15:06:51+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Crimson",
       "product_type": "Shorts",
       "tags": [
@@ -6443,12 +6444,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 110,
+          "grams": 125,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231890944093,
           "created_at": "2026-09-09T15:06:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028466786397,
@@ -6462,12 +6463,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 125,
+          "grams": 140,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231890944093,
           "created_at": "2026-09-09T15:06:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028466819165,
@@ -6481,12 +6482,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 150,
+          "grams": 165,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231890944093,
           "created_at": "2026-09-09T15:06:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028466851933,
@@ -6500,12 +6501,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 170,
+          "grams": 185,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231890944093,
           "created_at": "2026-09-09T15:06:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028466884701,
@@ -6519,12 +6520,12 @@
           "featured_image": null,
           "available": true,
           "price": "52.50",
-          "grams": 180,
+          "grams": 190,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231890944093,
           "created_at": "2026-09-09T15:06:51+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -6594,7 +6595,7 @@
       "body_html": "<p>Impact Collection</p>",
       "published_at": "2026-11-30T23:59:08+00:00",
       "created_at": "2026-09-09T15:06:50+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Crimson",
       "product_type": "Tops",
       "tags": [
@@ -6623,12 +6624,12 @@
           "featured_image": null,
           "available": true,
           "price": "55.00",
-          "grams": 115,
+          "grams": 155,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231890911325,
           "created_at": "2026-09-09T15:06:50+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028466622557,
@@ -6642,12 +6643,12 @@
           "featured_image": null,
           "available": true,
           "price": "55.00",
-          "grams": 115,
+          "grams": 168,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231890911325,
           "created_at": "2026-09-09T15:06:50+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028466655325,
@@ -6661,12 +6662,12 @@
           "featured_image": null,
           "available": true,
           "price": "55.00",
-          "grams": 115,
+          "grams": 180,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231890911325,
           "created_at": "2026-09-09T15:06:50+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028466688093,
@@ -6680,12 +6681,12 @@
           "featured_image": null,
           "available": true,
           "price": "55.00",
-          "grams": 115,
+          "grams": 203,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231890911325,
           "created_at": "2026-09-09T15:06:50+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028466720861,
@@ -6699,12 +6700,12 @@
           "featured_image": null,
           "available": true,
           "price": "55.00",
-          "grams": 115,
+          "grams": 203,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231890911325,
           "created_at": "2026-09-09T15:06:50+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -6774,7 +6775,7 @@
       "body_html": "<p>Impact Collection</p>",
       "published_at": "2026-11-30T23:59:08+00:00",
       "created_at": "2026-09-09T15:06:49+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Crimson",
       "product_type": "Sports Bras",
       "tags": [
@@ -6803,12 +6804,12 @@
           "featured_image": null,
           "available": false,
           "price": "45.00",
-          "grams": 65,
+          "grams": 81,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231890878557,
           "created_at": "2026-09-09T15:06:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028466458717,
@@ -6822,12 +6823,12 @@
           "featured_image": null,
           "available": true,
           "price": "45.00",
-          "grams": 65,
+          "grams": 84,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231890878557,
           "created_at": "2026-09-09T15:06:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028466491485,
@@ -6841,12 +6842,12 @@
           "featured_image": null,
           "available": true,
           "price": "45.00",
-          "grams": 65,
+          "grams": 93,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231890878557,
           "created_at": "2026-09-09T15:06:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028466524253,
@@ -6860,12 +6861,12 @@
           "featured_image": null,
           "available": true,
           "price": "45.00",
-          "grams": 65,
+          "grams": 102,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231890878557,
           "created_at": "2026-09-09T15:06:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028466557021,
@@ -6879,12 +6880,12 @@
           "featured_image": null,
           "available": true,
           "price": "45.00",
-          "grams": 65,
+          "grams": 111,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231890878557,
           "created_at": "2026-09-09T15:06:49+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -6954,7 +6955,7 @@
       "body_html": "<p>Revive Collection</p>",
       "published_at": "2026-11-30T23:59:07+00:00",
       "created_at": "2026-09-09T15:06:55+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Ivory",
       "product_type": "Hoodies",
       "tags": [
@@ -6985,12 +6986,12 @@
           "featured_image": null,
           "available": false,
           "price": "72.50",
-          "grams": 550,
+          "grams": 596,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231891075165,
           "created_at": "2026-09-09T15:06:55+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467605597,
@@ -7004,12 +7005,12 @@
           "featured_image": null,
           "available": false,
           "price": "72.50",
-          "grams": 550,
+          "grams": 630,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231891075165,
           "created_at": "2026-09-09T15:06:55+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467638365,
@@ -7023,12 +7024,12 @@
           "featured_image": null,
           "available": false,
           "price": "72.50",
-          "grams": 550,
+          "grams": 658,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231891075165,
           "created_at": "2026-09-09T15:06:55+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467671133,
@@ -7042,12 +7043,12 @@
           "featured_image": null,
           "available": false,
           "price": "72.50",
-          "grams": 550,
+          "grams": 685,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231891075165,
           "created_at": "2026-09-09T15:06:55+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467703901,
@@ -7061,12 +7062,12 @@
           "featured_image": null,
           "available": true,
           "price": "72.50",
-          "grams": 550,
+          "grams": 685,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231891075165,
           "created_at": "2026-09-09T15:06:55+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -7136,7 +7137,7 @@
       "body_html": "<p>Revive Collection</p>",
       "published_at": "2026-11-30T23:59:07+00:00",
       "created_at": "2026-09-09T15:06:54+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Ivory",
       "product_type": "T-Shirts",
       "tags": [
@@ -7166,12 +7167,12 @@
           "featured_image": null,
           "available": false,
           "price": "37.50",
-          "grams": 300,
+          "grams": 245,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231891042397,
           "created_at": "2026-09-09T15:06:54+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467441757,
@@ -7185,12 +7186,12 @@
           "featured_image": null,
           "available": false,
           "price": "37.50",
-          "grams": 300,
+          "grams": 260,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231891042397,
           "created_at": "2026-09-09T15:06:54+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467474525,
@@ -7204,12 +7205,12 @@
           "featured_image": null,
           "available": false,
           "price": "37.50",
-          "grams": 300,
+          "grams": 275,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231891042397,
           "created_at": "2026-09-09T15:06:54+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467507293,
@@ -7223,12 +7224,12 @@
           "featured_image": null,
           "available": false,
           "price": "37.50",
-          "grams": 300,
+          "grams": 285,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231891042397,
           "created_at": "2026-09-09T15:06:54+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467540061,
@@ -7242,12 +7243,12 @@
           "featured_image": null,
           "available": false,
           "price": "37.50",
-          "grams": 300,
+          "grams": 295,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231891042397,
           "created_at": "2026-09-09T15:06:54+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -7317,7 +7318,7 @@
       "body_html": "<p>Revive Collection</p>",
       "published_at": "2026-11-30T23:59:06+00:00",
       "created_at": "2026-09-09T15:06:56+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Ivory",
       "product_type": "Joggers",
       "tags": [
@@ -7348,12 +7349,12 @@
           "featured_image": null,
           "available": false,
           "price": "65.00",
-          "grams": 525,
+          "grams": 494,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467769437,
@@ -7367,12 +7368,12 @@
           "featured_image": null,
           "available": false,
           "price": "65.00",
-          "grams": 525,
+          "grams": 483,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467802205,
@@ -7386,12 +7387,12 @@
           "featured_image": null,
           "available": false,
           "price": "65.00",
-          "grams": 525,
+          "grams": 515,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467834973,
@@ -7405,12 +7406,12 @@
           "featured_image": null,
           "available": false,
           "price": "65.00",
-          "grams": 525,
+          "grams": 532,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467867741,
@@ -7424,12 +7425,12 @@
           "featured_image": null,
           "available": true,
           "price": "65.00",
-          "grams": 525,
+          "grams": 551,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467900509,
@@ -7443,12 +7444,12 @@
           "featured_image": null,
           "available": false,
           "price": "65.00",
-          "grams": 525,
+          "grams": 504,
           "compare_at_price": null,
           "position": 6,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467933277,
@@ -7462,12 +7463,12 @@
           "featured_image": null,
           "available": false,
           "price": "65.00",
-          "grams": 525,
+          "grams": 535,
           "compare_at_price": null,
           "position": 7,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467966045,
@@ -7481,12 +7482,12 @@
           "featured_image": null,
           "available": false,
           "price": "65.00",
-          "grams": 525,
+          "grams": 544,
           "compare_at_price": null,
           "position": 8,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467998813,
@@ -7500,12 +7501,12 @@
           "featured_image": null,
           "available": false,
           "price": "65.00",
-          "grams": 525,
+          "grams": 538,
           "compare_at_price": null,
           "position": 9,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028468031581,
@@ -7519,12 +7520,12 @@
           "featured_image": null,
           "available": false,
           "price": "65.00",
-          "grams": 525,
+          "grams": 551,
           "compare_at_price": null,
           "position": 10,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028468064349,
@@ -7538,12 +7539,12 @@
           "featured_image": null,
           "available": false,
           "price": "65.00",
-          "grams": 525,
+          "grams": 504,
           "compare_at_price": null,
           "position": 11,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028468097117,
@@ -7557,12 +7558,12 @@
           "featured_image": null,
           "available": false,
           "price": "65.00",
-          "grams": 525,
+          "grams": 556,
           "compare_at_price": null,
           "position": 12,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028468129885,
@@ -7576,12 +7577,12 @@
           "featured_image": null,
           "available": false,
           "price": "65.00",
-          "grams": 525,
+          "grams": 577,
           "compare_at_price": null,
           "position": 13,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028468162653,
@@ -7595,12 +7596,12 @@
           "featured_image": null,
           "available": false,
           "price": "65.00",
-          "grams": 525,
+          "grams": 577,
           "compare_at_price": null,
           "position": 14,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028468195421,
@@ -7614,12 +7615,12 @@
           "featured_image": null,
           "available": false,
           "price": "65.00",
-          "grams": 525,
+          "grams": 564,
           "compare_at_price": null,
           "position": 15,
           "product_id": 8231891107933,
           "created_at": "2026-09-09T15:06:56+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -7698,7 +7699,7 @@
       "body_html": "<p>Impact Collection</p>",
       "published_at": "2026-11-30T23:59:06+00:00",
       "created_at": "2026-09-09T15:06:53+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Crimson",
       "product_type": "One Piece",
       "tags": [
@@ -7727,12 +7728,12 @@
           "featured_image": null,
           "available": true,
           "price": "89.00",
-          "grams": 290,
+          "grams": 300,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231891009629,
           "created_at": "2026-09-09T15:06:53+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467114077,
@@ -7746,12 +7747,12 @@
           "featured_image": null,
           "available": true,
           "price": "89.00",
-          "grams": 320,
+          "grams": 330,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231891009629,
           "created_at": "2026-09-09T15:06:53+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467146845,
@@ -7765,12 +7766,12 @@
           "featured_image": null,
           "available": true,
           "price": "89.00",
-          "grams": 365,
+          "grams": 380,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231891009629,
           "created_at": "2026-09-09T15:06:53+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467179613,
@@ -7784,12 +7785,12 @@
           "featured_image": null,
           "available": false,
           "price": "89.00",
-          "grams": 400,
+          "grams": 410,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231891009629,
           "created_at": "2026-09-09T15:06:53+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467212381,
@@ -7803,12 +7804,12 @@
           "featured_image": null,
           "available": true,
           "price": "89.00",
-          "grams": 435,
+          "grams": 450,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231891009629,
           "created_at": "2026-09-09T15:06:53+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467245149,
@@ -7822,12 +7823,12 @@
           "featured_image": null,
           "available": true,
           "price": "89.00",
-          "grams": 305,
+          "grams": 315,
           "compare_at_price": null,
           "position": 6,
           "product_id": 8231891009629,
           "created_at": "2026-09-09T15:06:53+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467277917,
@@ -7841,12 +7842,12 @@
           "featured_image": null,
           "available": true,
           "price": "89.00",
-          "grams": 335,
+          "grams": 345,
           "compare_at_price": null,
           "position": 7,
           "product_id": 8231891009629,
           "created_at": "2026-09-09T15:06:53+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467310685,
@@ -7860,12 +7861,12 @@
           "featured_image": null,
           "available": true,
           "price": "89.00",
-          "grams": 370,
+          "grams": 380,
           "compare_at_price": null,
           "position": 8,
           "product_id": 8231891009629,
           "created_at": "2026-09-09T15:06:53+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467343453,
@@ -7879,12 +7880,12 @@
           "featured_image": null,
           "available": false,
           "price": "89.00",
-          "grams": 405,
+          "grams": 415,
           "compare_at_price": null,
           "position": 9,
           "product_id": 8231891009629,
           "created_at": "2026-09-09T15:06:53+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028467376221,
@@ -7898,12 +7899,12 @@
           "featured_image": null,
           "available": true,
           "price": "89.00",
-          "grams": 465,
+          "grams": 455,
           "compare_at_price": null,
           "position": 10,
           "product_id": 8231891009629,
           "created_at": "2026-09-09T15:06:53+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -7981,7 +7982,7 @@
       "body_html": "<p>Accessories Collection</p>",
       "published_at": "2026-11-30T23:59:05+00:00",
       "created_at": "2026-09-09T15:06:59+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Crimson",
       "product_type": "Accessories",
       "tags": [
@@ -8009,12 +8010,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.00",
-          "grams": 10,
+          "grams": 97,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231891239005,
           "created_at": "2026-09-09T15:06:59+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -8058,7 +8059,7 @@
       "body_html": "<p>Accessories Collection</p>",
       "published_at": "2026-11-30T23:59:05+00:00",
       "created_at": "2026-09-09T15:06:58+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Midnight Black",
       "product_type": "Accessories",
       "tags": [
@@ -8086,12 +8087,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.00",
-          "grams": 10,
+          "grams": 97,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231891173469,
           "created_at": "2026-09-09T15:06:58+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -8135,7 +8136,7 @@
       "body_html": "<p>Accessories Collection</p>",
       "published_at": "2026-11-30T23:59:04+00:00",
       "created_at": "2026-09-09T15:06:59+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Ivory",
       "product_type": "Accessories",
       "tags": [
@@ -8163,12 +8164,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.00",
-          "grams": 10,
+          "grams": 97,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231891206237,
           "created_at": "2026-09-09T15:06:59+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -8212,7 +8213,7 @@
       "body_html": "<p>Accessories Collection</p>",
       "published_at": "2026-11-30T23:59:04+00:00",
       "created_at": "2026-09-09T15:06:57+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Crimson",
       "product_type": "Caps",
       "tags": [
@@ -8243,12 +8244,12 @@
           "featured_image": null,
           "available": false,
           "price": "22.50",
-          "grams": 95,
+          "grams": 15,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231891140701,
           "created_at": "2026-09-09T15:06:57+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -8303,7 +8304,7 @@
       "body_html": "<p>Underwear Collection</p>",
       "published_at": "2026-11-30T23:59:03+00:00",
       "created_at": "2026-09-09T15:07:02+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Crimson",
       "product_type": "Underwear",
       "tags": [
@@ -8331,12 +8332,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.00",
-          "grams": 25,
+          "grams": 15,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231891337309,
           "created_at": "2026-09-09T15:07:02+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028468457565,
@@ -8350,12 +8351,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.00",
-          "grams": 25,
+          "grams": 15,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8231891337309,
           "created_at": "2026-09-09T15:07:02+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028468490333,
@@ -8369,12 +8370,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.00",
-          "grams": 25,
+          "grams": 15,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8231891337309,
           "created_at": "2026-09-09T15:07:02+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028468523101,
@@ -8388,12 +8389,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.00",
-          "grams": 25,
+          "grams": 15,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8231891337309,
           "created_at": "2026-09-09T15:07:02+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45028468555869,
@@ -8407,12 +8408,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.00",
-          "grams": 25,
+          "grams": 15,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8231891337309,
           "created_at": "2026-09-09T15:07:02+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -8482,7 +8483,7 @@
       "body_html": "<p>Accessories Collection</p>",
       "published_at": "2026-11-30T23:59:03+00:00",
       "created_at": "2026-09-09T15:07:01+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Crimson",
       "product_type": "Accessories",
       "tags": [
@@ -8513,12 +8514,12 @@
           "featured_image": null,
           "available": true,
           "price": "25.00",
-          "grams": 67,
+          "grams": 150,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231891304541,
           "created_at": "2026-09-09T15:07:01+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -8562,7 +8563,7 @@
       "body_html": "<p>Accessories Collection</p>",
       "published_at": "2026-11-30T23:59:02+00:00",
       "created_at": "2026-09-09T15:07:03+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Crimson",
       "product_type": "Socks",
       "tags": [
@@ -8595,12 +8596,12 @@
           "featured_image": null,
           "available": true,
           "price": "22.50",
-          "grams": 110,
+          "grams": 163,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231891370077,
           "created_at": "2026-09-09T15:07:03+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -8644,7 +8645,7 @@
       "body_html": "<p>Accessories Collection</p>",
       "published_at": "2026-11-30T23:59:02+00:00",
       "created_at": "2026-09-09T15:07:00+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Crimson",
       "product_type": "Accessories",
       "tags": [
@@ -8675,12 +8676,12 @@
           "featured_image": null,
           "available": true,
           "price": "22.50",
-          "grams": 20,
+          "grams": 350,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8231891271773,
           "created_at": "2026-09-09T15:07:00+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -8724,7 +8725,7 @@
       "body_html": "<p>Recharge Collection</p>",
       "published_at": "2026-11-30T23:58:12+00:00",
       "created_at": "2026-09-15T13:35:30+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Crimson",
       "product_type": "Joggers",
       "tags": [
@@ -8755,12 +8756,12 @@
           "featured_image": null,
           "available": false,
           "price": "65.00",
-          "grams": 535,
+          "grams": 660,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8237891518557,
           "created_at": "2026-09-15T13:35:30+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45057357054045,
@@ -8774,12 +8775,12 @@
           "featured_image": null,
           "available": false,
           "price": "65.00",
-          "grams": 535,
+          "grams": 686,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8237891518557,
           "created_at": "2026-09-15T13:35:30+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45057357086813,
@@ -8793,12 +8794,12 @@
           "featured_image": null,
           "available": false,
           "price": "65.00",
-          "grams": 535,
+          "grams": 708,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8237891518557,
           "created_at": "2026-09-15T13:35:30+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45057357119581,
@@ -8812,12 +8813,12 @@
           "featured_image": null,
           "available": false,
           "price": "65.00",
-          "grams": 535,
+          "grams": 720,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8237891518557,
           "created_at": "2026-09-15T13:35:30+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45057357152349,
@@ -8831,12 +8832,12 @@
           "featured_image": null,
           "available": true,
           "price": "65.00",
-          "grams": 535,
+          "grams": 746,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8237891518557,
           "created_at": "2026-09-15T13:35:30+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -8906,7 +8907,7 @@
       "body_html": "<p>Underwear Collection</p>",
       "published_at": "2026-11-30T23:58:12+00:00",
       "created_at": "2026-09-11T10:22:28+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Optic White | Midnight Black",
       "product_type": "Underwear",
       "tags": [
@@ -8935,12 +8936,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.50",
-          "grams": 80,
+          "grams": 275,
           "compare_at_price": null,
           "position": 1,
           "product_id": 8233607823453,
           "created_at": "2026-09-11T10:22:28+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45042510692445,
@@ -8954,12 +8955,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.50",
-          "grams": 80,
+          "grams": 290,
           "compare_at_price": null,
           "position": 2,
           "product_id": 8233607823453,
           "created_at": "2026-09-11T10:22:28+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45042510725213,
@@ -8973,12 +8974,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.50",
-          "grams": 80,
+          "grams": 306,
           "compare_at_price": null,
           "position": 3,
           "product_id": 8233607823453,
           "created_at": "2026-09-11T10:22:28+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45042510757981,
@@ -8992,12 +8993,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.50",
-          "grams": 80,
+          "grams": 323,
           "compare_at_price": null,
           "position": 4,
           "product_id": 8233607823453,
           "created_at": "2026-09-11T10:22:28+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 45042510790749,
@@ -9011,12 +9012,12 @@
           "featured_image": null,
           "available": true,
           "price": "12.50",
-          "grams": 80,
+          "grams": 344,
           "compare_at_price": null,
           "position": 5,
           "product_id": 8233607823453,
           "created_at": "2026-09-11T10:22:28+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
@@ -9064,7 +9065,7 @@
       "body_html": "<p>Lift heavier. Train harder.</p><p>Built for your toughest sessions. The thick halter strap and built-in bra provide support, and the contour zones create structure that hugs your natural shape, so you can look and feel your most confident.</p>",
       "published_at": "2026-11-23T08:18:00+00:00",
       "created_at": "2025-08-28T10:48:11+01:00",
-      "updated_at": "2026-12-18T07:44:17+00:00",
+      "updated_at": "2026-12-19T07:26:43+00:00",
       "vendor": "Graphite",
       "product_type": "Tops",
       "tags": [
@@ -9092,12 +9093,12 @@
           "featured_image": null,
           "available": true,
           "price": "55.00",
-          "grams": 156,
+          "grams": 130,
           "compare_at_price": null,
           "position": 1,
           "product_id": 7959972315229,
           "created_at": "2025-08-28T10:48:12+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 43617503379549,
@@ -9111,12 +9112,12 @@
           "featured_image": null,
           "available": false,
           "price": "55.00",
-          "grams": 156,
+          "grams": 160,
           "compare_at_price": null,
           "position": 2,
           "product_id": 7959972315229,
           "created_at": "2025-08-28T10:48:12+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 43617503412317,
@@ -9130,12 +9131,12 @@
           "featured_image": null,
           "available": false,
           "price": "55.00",
-          "grams": 156,
+          "grams": 170,
           "compare_at_price": null,
           "position": 3,
           "product_id": 7959972315229,
           "created_at": "2025-08-28T10:48:12+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 43617503445085,
@@ -9149,12 +9150,12 @@
           "featured_image": null,
           "available": true,
           "price": "55.00",
-          "grams": 156,
+          "grams": 190,
           "compare_at_price": null,
           "position": 4,
           "product_id": 7959972315229,
           "created_at": "2025-08-28T10:48:12+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         },
         {
           "id": 43617503477853,
@@ -9168,12 +9169,12 @@
           "featured_image": null,
           "available": true,
           "price": "55.00",
-          "grams": 156,
+          "grams": 200,
           "compare_at_price": null,
           "position": 5,
           "product_id": 7959972315229,
           "created_at": "2025-08-28T10:48:12+01:00",
-          "updated_at": "2026-12-18T07:44:17+00:00"
+          "updated_at": "2026-12-19T07:26:43+00:00"
         }
       ],
       "images": [
